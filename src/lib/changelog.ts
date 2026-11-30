@@ -8,6 +8,15 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '3.19.0',
+    date: 'listopad 2026',
+    items: [
+      'Tryb gotowania krok po kroku — duży tekst, przesuwanie palcem, ekran nie gaśnie',
+      'Lista składników do odhaczenia przed gotowaniem',
+      'Minutnik jednym dotknięciem przy czasie podanym w kroku przepisu',
+    ],
+  },
+  {
     version: '3.18.0',
     date: 'listopad 2026',
     items: [

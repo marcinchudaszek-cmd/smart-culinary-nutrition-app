@@ -2,8 +2,9 @@ import { useState, useEffect } from 'react';
 import {
   ArrowLeft, Heart, BookmarkPlus, ExternalLink, Clock,
   Users, Flame, ChevronDown, ChevronUp, Check, Share2,
-  PlusCircle, Timer, Play, Pause, RotateCcw, Minus, Plus, Pencil,
+  PlusCircle, Timer, Play, Pause, RotateCcw, Minus, Plus, Pencil, ChefHat,
 } from 'lucide-react';
+import CookingMode from '../components/CookingMode';
 import { useAppStore, recipeBackTarget } from '../store/useAppStore';
 import toast from 'react-hot-toast';
 import { todayISO } from '../lib/date';
@@ -76,6 +77,7 @@ export default function RecipeDetailView() {
   const [showFull, setShowFull]           = useState(false);
   const [mealPickerOpen, setMealPickerOpen] = useState(false);
   const [multiplier, setMultiplier]       = useState(1);
+  const [cookingOpen, setCookingOpen]     = useState(false);
 
   // Minutnik — wspólny dla całej aplikacji (lib/cookingTimer): liczy od godziny końca,
   // działa po przejściu na inny ekran i dzwoni powiadomieniem przy wygaszonym telefonie.
@@ -421,6 +423,14 @@ export default function RecipeDetailView() {
         {/* ── Instructions ── */}
         <div className="bg-white rounded-2xl p-4 shadow-sm mb-4">
           <h2 className="font-bold text-gray-800 text-base mb-3 flex items-center gap-2">📋 Instrukcja</h2>
+          {instructions && (
+            <button
+              onClick={() => setCookingOpen(true)}
+              className="w-full mb-3 flex items-center justify-center gap-2 rounded-xl bg-orange-500 hover:bg-orange-600 active:scale-[0.98] text-white font-semibold py-3 shadow-sm shadow-orange-500/30 transition-all"
+            >
+              <ChefHat size={18} /> Gotuj krok po kroku
+            </button>
+          )}
           {!instructions ? (
             <div className="flex flex-col items-center py-3 gap-1 text-center">
               <span className="text-2xl">📝</span>
@@ -559,6 +569,16 @@ export default function RecipeDetailView() {
           </a>
         )}
       </div>
+
+      {cookingOpen && (
+        <CookingMode
+          name={selectedRecipe.name}
+          instructions={instructions}
+          ingredients={selectedRecipe.ingredients}
+          scaleAmount={(a) => scaleAmount(a, multiplier)}
+          onClose={() => setCookingOpen(false)}
+        />
+      )}
     </div>
   );
 }
