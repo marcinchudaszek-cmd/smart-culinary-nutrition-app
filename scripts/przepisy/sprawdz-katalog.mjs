@@ -8,7 +8,7 @@ const catalog = eval(src.slice(a, src.indexOf('\n];', a) + 2));
 
 const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ł/g, 'l').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
 const grams = (amount) => {
-  const m = String(amount).replace(',', '.').match(/([\d.]+)\s*(kg|g|ml|l)\b/i);
+  const m = String(amount).replace(',', '.').match(/^\s*([\d.]+)\s*(kg|g|ml|l)(?![a-ząćęłńóśźż])/i);
   if (!m) return null;
   const v = parseFloat(m[1]);
   return { kg: v * 1000, g: v, ml: v, l: v * 1000 }[m[2].toLowerCase()];

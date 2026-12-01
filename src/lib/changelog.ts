@@ -8,6 +8,15 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '3.20.0',
+    date: 'grudzień 2026',
+    items: [
+      '19 nowych potraw wigilijnych: sos z suszonych grzybów, kulebiak, paszteciki do barszczu, żur wigilijny, siemieniotka, pierogi z kaszą i grzybami, szczupak po żydowsku, nowe śledzie i więcej',
+      '16 nowych przepisów na Boże Narodzenie: pasztety (także z soczewicy), galantyna, polędwiczki w sosie śliwkowym, Wellington, seromakowiec, tiramisu piernikowe, trufle',
+      'Wszystkie nowe przepisy z kaloriami i makro liczonymi ze składników',
+    ],
+  },
+  {
     version: '3.19.0',
     date: 'listopad 2026',
     items: [

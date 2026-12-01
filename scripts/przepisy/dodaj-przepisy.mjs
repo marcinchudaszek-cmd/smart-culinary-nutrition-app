@@ -21,12 +21,8 @@ const THUMB = {
   kutia: '1484723091739-30a097e8f929', makowiec: '1509440159596-0249088772ff',
 };
 // Istniejące przepisy przenoszone do nowych kategorii (po nazwie — id zostają bez zmian).
-const MOVE = {
-  'Wigilia': ['Barszcz wigilijny z uszkami', 'Karp po żydowsku w galarecie', 'Śledź w śmietanie z cebulą', 'Kutia wigilijna',
-    'Kapusta z grochem wigilijna', 'Śledź pod pierzynką', 'Uszka z grzybami', 'Pierogi z kapustą i grzybami', 'Ryba po grecku',
-    'Śledzie po kaszubsku', 'Krokiety z kapustą i grzybami'],
-  'Boże Narodzenie': ['Piernik staropolski', 'Makowiec tradycyjny', 'Pierniczki świąteczne z lukrem', 'Schab pieczony ze śliwką'],
-};
+// Partia 3.15.0 przeniosła tu stare przepisy do nowych kategorii (już zrobione). Przy nowej partii zostaw pusty obiekt.
+const MOVE = {};
 const NEW_CATEGORIES = ['Wigilia', 'Boże Narodzenie', 'Wielkanoc'];
 
 const evalArray = (src, marker) => {
@@ -98,7 +94,7 @@ for (const [id, newCat] of moves) {
   if (!re.test(body)) { console.error('nie znaleziono bloku', id); process.exit(1); }
   body = body.replace(re, `$1'${newCat}'`);
 }
-const insert = `\n\n  // ── NOWE PRZEPISY (wersja 3.15.0): fit i dieta, Wigilia, Boże Narodzenie — z makro liczonym ze składników ──\n${blocks.join('\n')}`;
+const insert = `\n\n  // ── NOWE PRZEPISY (partia: ${dataFiles.map((f) => path.basename(f)).join(", ")}) — z makro liczonym ze składników ──\n${blocks.join('\n')}`;
 catalog = body + insert + catalog.slice(cat.end);
 catalog = catalog.replace("'Kuchnia regionalna', 'Świąteczne', 'Śródziemnomorska'", "'Kuchnia regionalna', 'Śródziemnomorska'")
   .replace("'Wszystkie', 'Zupy',", "'Wszystkie', 'Wigilia', 'Boże Narodzenie', 'Zupy',")

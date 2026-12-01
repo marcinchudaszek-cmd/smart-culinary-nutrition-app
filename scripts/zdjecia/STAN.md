@@ -5,9 +5,9 @@ beagleapps.pl/apps/kulinapp/zdjecia/<id>.webp, z podpisami autorów w aplikacji.
 
 ## Zrobione
 - `wybor.json`: 177 zdjęć (wydane w 3.17.0, 27.11; bez usuniętego sm2) — 171 z Wikimedia Commons (przejrzane ręcznie), 7 z AI (`ai/*.jpg`).
-- `brak.json` (`node scripts/zdjecia/brak.mjs`): 264 przepisy bez zdjęcia — do wygenerowania w Canvie.
+- `brak.json` (`node scripts/zdjecia/brak.mjs`): 299 przepisów bez zdjęcia (od 3.20.0: +35 świątecznych) — do wygenerowania w Canvie.
 - Aplikacja: `src/data/photoCredits.ts` + podpis w `RecipeDetailView.tsx` (wydane w 3.17.0).
-- **Reszta (264) po odnowieniu kredytów AI w Canvie** — potem `publikuj.py`, nowa wersja, push aplikacji i strony.
+- **Reszta (299) po odnowieniu kredytów AI w Canvie** — potem `publikuj.py`, nowa wersja, push aplikacji i strony.
 
 ## Jak generować (sprawdzone)
 1. `generate-image`, `aspectRatio: LANDSCAPE_16_9`, kolaż 3 kolumny × 2 rzędy (6 potraw, kolejność wierszami).
