@@ -266,7 +266,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 's2', name: 'Naleśniki z twarogiem', category: 'Śniadania', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1565299543923-37dd37887442?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/s2.webp',
     instructions: '1. W misce wymieszaj mąkę, jajka, mleko i szczyptę soli na gładkie ciasto bez grudek — najlepiej zmiksuj blenderem lub rózgą; ciasto powinno być rzadkie jak śmietana.\n2. Odstaw ciasto na 20 minut — odpoczęty gluten da elastyczniejsze naleśniki.\n3. Patelnię rozgrzej do temperatury średniej i posmaruj cienką warstwą masła lub oleju; wlej chochlę ciasta i rozprowadź kołysząc patelnią.\n4. Smaż naleśnik ok. 1,5 minuty, aż brzegi będą suche i lekko rumiane; odwróć i smaż jeszcze 30 sekund.\n5. Twaróg rozgnieć widelcem, wymieszaj z cukrem i wanilią; jeśli jest zbyt suchy, dodaj łyżkę śmietany.\n6. Na każdy naleśnik nałóż 2–3 łyżki farszu z twarogu, złóż boki i zawiń w rulon lub kopertę.\n7. Podawaj z łyżką śmietany lub posyp cukrem pudrem i posyp świeżymi owocami.',
     ingredients: [{ name: 'Mąka pszenna', amount: '250 g', calories: 850 }, { name: 'Mleko', amount: '500 ml', calories: 250 }, { name: 'Jajka', amount: '3 szt', calories: 234 }, { name: 'Twaróg', amount: '500 g', calories: 490 }, { name: 'Masło', amount: '30 g', calories: 215 }, { name: 'Cukier', amount: '2 łyżki', calories: 100 }, { name: 'Śmietana', amount: '4 łyżki', calories: 110 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 2249, servings: 4,
@@ -282,7 +282,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 's4', name: 'Owsianka z owocami', category: 'Śniadania', time: '10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1517673400267-0251440c45dc?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/s4.webp',
     instructions: '1. Mleko wlej do małego rondelka; dodaj płatki owsiane (użyj górskich, nie instant — mają lepszą konsystencję) i szczyptę soli.\n2. Podgrzewaj na średnim ogniu, mieszając co minutę, aż mleko się zagotuje.\n3. Zmniejsz ogień do minimum i gotuj mieszając przez 5 minut, aż płatki wchłoną mleko i owsianka zgęstnieje.\n4. Jeśli owsianka jest zbyt gęsta, dolej odrobinę mleka lub wody i wymieszaj.\n5. Zdejmij z ognia, dodaj miód do smaku i wymieszaj — nie gotuj owsianki z miodem, bo traci swoje właściwości.\n6. Banana pokrój w plasterki; inne owoce (jagody, maliny, truskawki) umyj.\n7. Przełóż owsiankę do miski; udekoruj owocami, orzechami i opcjonalnie łyżką masła orzechowego lub nasionami chia.',
     ingredients: [{ name: 'Płatki owsiane', amount: '80 g', calories: 311 }, { name: 'Mleko', amount: '250 ml', calories: 125 }, { name: 'Banan', amount: '1 szt', calories: 105 }, { name: 'Miód', amount: '1 łyżka', calories: 60 }, { name: 'Masło orzechowe', amount: '1 łyżka', calories: 95 }, { name: 'Orzechy', amount: '20 g', calories: 128 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 824, servings: 1,
@@ -298,7 +298,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 's6', name: 'Omlet z warzywami', category: 'Śniadania', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/s6.webp',
     instructions: '1. Jajka wbij do miseczki, dodaj szczyptę soli i szczyptę pieprzu; roztrzep widelcem tylko do połączenia — nie ubijaj na pianę.\n2. Paprykę pokrój w drobną kostkę; szpinak baby umyj i osusz.\n3. Na patelni rozgrzej masło na średnim ogniu; podsmaż paprykę przez 3 minuty, aż lekko zmięknie.\n4. Dodaj szpinak i smaż 1–2 minuty, aż zwiędnie; rozłóż warzywa równomiernie po patelni.\n5. Wlej roztrzepane jajka i zmniejsz ogień do minimum; nie mieszaj — czekaj aż spód się zetnie, ok. 2–3 minuty.\n6. Gdy środek jest jeszcze lekko płynny ale wierzch już nie błyszczy, delikatnie złóż omlet na pół szpatułką.\n7. Ześlizgnij na talerz; podawaj od razu z chlebem — omlet czeka na nikogo.',
     ingredients: [{ name: 'Jajka', amount: '3 szt', calories: 234 }, { name: 'Papryka', amount: '1/2 szt', calories: 20 }, { name: 'Szpinak', amount: '50 g', calories: 12 }, { name: 'Masło', amount: '15 g', calories: 108 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 374, servings: 1,
@@ -306,7 +306,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 's7', name: 'Twarożek ze szczypiorkiem', category: 'Śniadania', time: '5 min',
-    thumbnail: 'https://images.unsplash.com/photo-1509482560494-4126f8225994?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/s7.webp',
     instructions: '1. Twaróg wyjmij z lodówki 15 minut wcześniej, by osiągnął temperaturę pokojową — łatwiej go rozetrzeć.\n2. Rozgnieć widelcem lub przetrzyj przez sito na gładką masę; dodaj łyżkę śmietany dla kremowej konsystencji.\n3. Szczypiorek i koperek drobno posiekaj; rzodkiewki pokrój w cienkie plasterki lub drobną kostkę.\n4. Połącz twaróg z posiekanymi ziołami i rzodkiewkami; wymieszaj łyżką.\n5. Dopraw solą i świeżo zmielonym pieprzem do smaku; możesz dodać szczyptę czosnku granulowanego.\n6. Chleb pokrój w grube kromki; opcjonalnie lekko opiecz.\n7. Nałóż twarożek hojną warstwą na pieczywo; udekoruj plasterkiem rzodkiewki i gałązką koperku.',
     ingredients: [{ name: 'Twaróg półtłusty', amount: '200 g', calories: 196 }, { name: 'Szczypiorek', amount: '30 g', calories: 10 }, { name: 'Rzodkiewka', amount: '6 szt', calories: 15 }, { name: 'Chleb', amount: '3 kromki', calories: 240 }, { name: 'Czosnek granulowany', amount: 'szczypta', calories: 2 }, { name: 'Śmietana', amount: '1 łyżka', calories: 28 }, { name: 'Koperek', amount: 'pęczek', calories: 6 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 497, servings: 1,
@@ -314,7 +314,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 's8', name: 'Jaglanka z owocami', category: 'Śniadania', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1517673400267-0251440c45dc?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/s8.webp',
     instructions: '1. Kaszę jaglaną przepłucz pod zimną wodą kilkukrotnie — kasza ma naturalną goryczkę, którą trzeba spłukać.\n2. Opcjonalnie przelej kaszę wrzącą wodą i odcedź, a następnie zacznij gotowanie — skutecznie usuwa goryczkę.\n3. Mleko wlej do rondelka (300 ml na 80 g kaszy), zagotuj z odrobiną soli i szczyptą wanilii.\n4. Wsyp opłukaną kaszę do gotującego się mleka i gotuj na małym ogniu przez 15 minut, stale mieszając.\n5. Jeśli jaglanka jest zbyt gęsta, dodaj odrobinę mleka; zdejmij z ognia gdy konsystencja ci odpowiada.\n6. Dosłodź miodem lub syropem klonowym do smaku — nie gotuj z miodem, dodaj go na końcu.\n7. Przełóż do miseczek, udekoruj świeżymi jagodami lub innymi owocami i opcjonalnie posyp nasionami chia.',
     ingredients: [{ name: 'Kasza jaglana', amount: '80 g', calories: 284 }, { name: 'Mleko', amount: '300 ml', calories: 150 }, { name: 'Jagody', amount: '100 g', calories: 57 }, { name: 'Miód', amount: '1 łyżka', calories: 60 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 551, servings: 1,
@@ -382,7 +382,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   // ── MAKARONY ──────────────────────────────────────────────────────────────
   {
     id: 'm1', name: 'Makaron z mięsem mielonym', category: 'Makarony', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/m1.webp',
     instructions: '1. Cebulę posiekaj drobno, czosnek zetrzyj na tarce lub drobno posiekaj; zeszklij na oliwie przez 5 minut na średnim ogniu.\n2. Dodaj mielone mięso wołowe; obsmaż rozdrabniając łopatką, aż cały tłuszcz się wytopi i mięso będzie brązowe — ok. 8 minut.\n3. Odlej ewentualny nadmiar tłuszczu; dodaj koncentrat pomidorowy (2 łyżki) i smaż 2 minuty.\n4. Wlej passatę pomidorową; dodaj sól, pieprz, oregano, bazylię i szczyptę cukru.\n5. Duś na małym ogniu przez 30 minut pod przykryciem, mieszając co kilka minut; sos powinien zgęstnieć.\n6. W tym czasie ugotuj makaron spaghetti al dente (o 1 minutę krócej niż podaje opakowanie) w dużej ilości mocno osolonej wody.\n7. Odcedź makaron, wymieszaj z sosem bolońskim; podawaj od razu posypane świeżo tartym parmezanem.',
     ingredients: [{ name: 'Mięso mielone wołowe', amount: '500 g', calories: 1150 }, { name: 'Makaron spaghetti', amount: '400 g', calories: 1440 }, { name: 'Passata pomidorowa', amount: '500 ml', calories: 175 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Cukier', amount: '1 łyżeczka', calories: 20 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 3080, servings: 4,
@@ -390,7 +390,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'm2', name: 'Makaron z łososiem i śmietaną', category: 'Makarony', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/m2.webp',
     instructions: '1. Ugotuj makaron penne w dużej ilości osolonej wody — al dente, o minutę krócej niż podaje opakowanie; zachowaj szklankę wody z gotowania.\n2. Na patelni rozgrzej odrobinę masła lub oliwy na średnim ogniu; dodaj posiekany czosnek i smaż 1 minutę — nie przypal.\n3. Łososia wędzonego pokrój w paski lub kawałki i dodaj na patelnię; smaż 1–2 minuty.\n4. Wlej śmietankę kremówkę lub śmietanę 30%; wymieszaj i gotuj na małym ogniu przez 3–4 minuty aż sos zgęstnieje.\n5. Odcedzony makaron przełóż na patelnię z sosem; wymieszaj, dodając trochę wody z gotowania dla kremowej konsystencji.\n6. Dopraw świeżo zmielonym pieprzem, sokiem z cytryny i posyp dużą ilością świeżego koperku.\n7. Podawaj od razu — sos z łososia gęstnieje podczas stania.',
     ingredients: [{ name: 'Makaron penne', amount: '400 g', calories: 1440 }, { name: 'Łosoś wędzony', amount: '200 g', calories: 520 }, { name: 'Śmietana 30%', amount: '200 ml', calories: 584 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Masło', amount: '15 g', calories: 108 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Koperek', amount: 'pęczek', calories: 6 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2690, servings: 4,
@@ -398,7 +398,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'm3', name: 'Zapiekanka makaronowa z serem', category: 'Makarony', time: '50 min',
-    thumbnail: 'https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/m3.webp',
     instructions: '1. Ugotuj makaron rurki w osolonej wodzie o 2 minuty krócej niż podaje opakowanie — będzie się dopiekał w piekarniku.\n2. Sos beszamelowy: roztop masło w rondelku, dodaj mąkę i smaż 2 minuty ciągle mieszając; stopniowo wlewaj zimne mleko (500 ml), stale mieszając trzepaczką.\n3. Gotuj sos na małym ogniu przez 5–7 minut aż zgęstnieje; dopraw solą, pieprzem i gałką muszkatołową.\n4. Szynkę pokrój w kostkę; wymieszaj z odcedzonym makaronem i 2/3 sosu beszamelowego.\n5. Naczynie żaroodporne posmaruj masłem; przełóż masę makaronową, polej pozostałym sosem.\n6. Posyp obficie startym serem żółtym; opcjonalnie dodaj plasterki pomidora na wierzchu.\n7. Zapiekaj w piekarniku nagrzanym do 180°C przez 25–30 minut, aż ser będzie złotobrązowy i bąbelkujący.',
     ingredients: [{ name: 'Makaron rurki', amount: '400 g', calories: 1440 }, { name: 'Ser żółty', amount: '200 g', calories: 800 }, { name: 'Szynka', amount: '150 g', calories: 270 }, { name: 'Mleko', amount: '500 ml', calories: 250 }, { name: 'Masło', amount: '30 g', calories: 215 }, { name: 'Pomidor', amount: '1 szt', calories: 18 }, { name: 'Mąka pszenna', amount: '2 łyżki', calories: 73 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 3066, servings: 4,
@@ -424,7 +424,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   // ── WEGETARIAŃSKIE ────────────────────────────────────────────────────────
   {
     id: 'w1', name: 'Zupa krem z dyni', category: 'Wegetariańskie', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/w1.webp',
     instructions: '1. Piekarnik nagrzej do 200°C; dynię obierz (lub upiecz w skórce i wydrąż po upieczeniu), pokrój w kostkę ok. 4 cm.\n2. Dynię, cebulę przekrojoną na ćwiartki i czosnek (w łupinach) ułóż na blasze; skrop oliwą, posyp solą i pieprzem.\n3. Piecz w 200°C przez 30 minut, aż dynia będzie miękka i lekko karmelizowana na brzegach — to daje głęboki smak.\n4. Z upieczonego czosnku wyciśnij miąższ; przełóż dynię i cebulę z czosnkiem do blendera lub garnka.\n5. Wlej ciepły bulion warzywny (600 ml) i zblenduj na gładki krem; dodaj śmietankę kokosową.\n6. Dopraw świeżo startym imbirem (2 cm), szczyptą cynamonu, solą i pieprzem — smakuj i dostosuj.\n7. Podgrzej krem do temperatury serwowania; podawaj w miseczkach z pestkami dyni, oliwą i odrobiną śmietanki.',
     ingredients: [{ name: 'Dynia', amount: '1 kg', calories: 400 }, { name: 'Śmietanka kokosowa', amount: '200 ml', calories: 440 }, { name: 'Bulionu warzywny', amount: '600 ml', calories: 30 }, { name: 'Imbir', amount: '2 cm', calories: 10 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1215, servings: 4,
@@ -464,7 +464,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'w6', name: 'Naleśniki ze szpinakiem i ricottą', category: 'Wegetariańskie', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1565299543923-37dd37887442?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/w6.webp',
     instructions: '1. Przygotuj ciasto naleśnikowe z mąki, mleka, jajek i szczypty soli; smaż cienkie naleśniki na patelni z minimalną ilością tłuszczu; zostaw do ostygnięcia.\n2. Szpinak umyj (jeśli mrożony — rozmróź i mocno odciśnij); posiekaj grubo.\n3. Na patelni rozgrzej oliwę; zeszklij posiekany czosnek przez 1 minutę; dodaj szpinak i smaż 2–3 minuty aż zwiędnie.\n4. Ostudź szpinak; wymieszaj z ricottą, solą, pieprzem i szczyptą gałki muszkatołowej.\n5. Na każdy naleśnik nakładaj 2–3 łyżki farszu; zawijaj w ciasne rolady lub koperty.\n6. Układaj naleśniki w posmarowanym masłem naczyniu żaroodpornym; posyp obficie startym serem żółtym.\n7. Zapiekaj w 180°C przez 15 minut, aż ser się roztopi i lekko zarumieni; podawaj gorące z sałatką.',
     ingredients: [{ name: 'Mąka pszenna', amount: '200 g', calories: 680 }, { name: 'Szpinak', amount: '300 g', calories: 69 }, { name: 'Ricotta', amount: '250 g', calories: 425 }, { name: 'Ser żółty', amount: '100 g', calories: 400 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Mleko', amount: '250 ml', calories: 125 }, { name: 'Masło', amount: '10 g', calories: 72 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Jajka', amount: '2 szt', calories: 156 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2182, servings: 4,
@@ -482,7 +482,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'de2', name: 'Sernik klasyczny', category: 'Desery', time: '2 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/de2.webp',
     instructions: '1. Twaróg dwukrotnie zmiel przez maszynkę lub przetrzyj przez sito — gładkość masy jest kluczem do idealnego sernika.\n2. Masło utrzyj z cukrem do białości; dodawaj jajka po jednym, ciągle miksując.\n3. Dodaj zmielony twaróg, mąkę ziemniaczaną, skórkę startą z cytryny i ekstrakt waniliowy; miksuj na gładką masę.\n4. Formę tortową (ok. 24 cm) wyłóż papierem do pieczenia; dno możesz wyłożyć kruchym ciastem lub pokruszonymi herbatnikami z masłem.\n5. Przelej masę serową do formy i wyrównaj powierzchnię; uderz formą kilka razy w blat, by usunąć pęcherzyki powietrza.\n6. Piecz w 170°C (bez termoobiegu) przez 60–70 minut — sernik powinien być ścięty na brzegach, lekko drżący w środku.\n7. Wyłącz piekarnik i zostaw sernik w uchylonym piekarniku na 1 godzinę — powolne studzenie zapobiega pękaniu; chłodź jeszcze 2 godziny w lodówce.',
     ingredients: [{ name: 'Twaróg półtłusty', amount: '1 kg', calories: 980 }, { name: 'Jajka', amount: '5 szt', calories: 390 }, { name: 'Cukier', amount: '200 g', calories: 800 }, { name: 'Masło', amount: '100 g', calories: 717 }, { name: 'Mąka ziemniaczana', amount: '3 łyżki', calories: 104 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }],
     totalCalories: 3008, servings: 10,
@@ -506,7 +506,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'de5', name: 'Piernik przekładany z dżemem', category: 'Desery', time: '2 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/de5.webp',
     instructions: '1. Miód i masło podgrzej razem w rondelku na małym ogniu do roztopienia; nie gotuj — ostudź do temperatury pokojowej.\n2. Wymieszaj mąkę ze sodą oczyszczoną, kakao i przyprawami korzennymi (cynamon, goździki, kardamon, imbir — ok. 2 łyżeczki mieszanki).\n3. Do ostudzonego miodu z masłem dodaj jajka i cukier; wymieszaj; stopniowo dodawaj mąkę z przyprawami.\n4. Zagnieć gładkie, niezbyt twarde ciasto; owiń folią i wstaw do lodówki na godzinę (lub zostaw na noc).\n5. Podziel ciasto na dwie części; każdą część włóż do formy keksowej wyłożonej papierem do pieczenia.\n6. Piecz w 170°C przez 50–55 minut; sprawdź patyczkiem — musi wychodzić suchy.\n7. Ostudź, przekrój i przełóż dżemem śliwkowym lub morelowym; polej ganache z czekolady (czekolada + śmietanka 1:1); odstaw do zastygnięcia.',
     ingredients: [{ name: 'Mąka pszenna', amount: '400 g', calories: 1360 }, { name: 'Miód', amount: '200 g', calories: 608 }, { name: 'Jajka', amount: '3 szt', calories: 234 }, { name: 'Masło', amount: '100 g', calories: 717 }, { name: 'Cukier', amount: '2 łyżki', calories: 100 }, { name: 'Śmietanka 30%', amount: '100 ml', calories: 292 }, { name: 'Czekolada gorzka', amount: '100 g', calories: 540 }, { name: 'Dżem śliwkowy', amount: '100 g', calories: 240 }, { name: 'Szczypta soli', amount: 'do smaku', calories: 0 }],
     totalCalories: 4091, servings: 12,

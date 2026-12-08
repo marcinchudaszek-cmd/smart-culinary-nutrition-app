@@ -21,6 +21,11 @@ beagleapps.pl/apps/kulinapp/zdjecia/<id>.webp, z podpisami autorów w aplikacji.
 5. Gdy komplet: `python scripts/zdjecia/publikuj.py` → webp na stronie, podmiana `thumbnail`, podpisy.
    Potem podgląd, wersja 3.17.0 (79), AAB, push aplikacji i strony.
 
-Już wygenerowane, czekają na create-design: siatka 2 = media `MAHcCoITk9E`
-(s2 s4 s6 s7 s8 m1).
+8.12.2026: Canva odblokowana na chwilę — siatki 2 i 3 wycięte (s2 s4 s6 s7 s8 m1, m2 m3 w1 w6 de2 de5),
+potem znów limit po 3 generacjach. Kredyty wracają rzadko i jest ich mało: zaczynaj od siatek świątecznych.
+Już wygenerowane, czekają na create-design (eksport):
+- W1 = media `MAHdKimT2fw` → wg27 wg28 wg29 wg30 wg31 wg32
+- W2 = media `MAHdKiq6IkY` → wg33 wg34 wg35 wg36 wg37 wg38
+Do wygenerowania w pierwszej kolejności: W3 (wg39–wg44), W4 (wg45, bn17–bn21), W5 (bn22–bn27), W6 (bn28–bn32 + z13);
+prompty w historii rozmowy z 8.12 (opis każdej potrawy w polu siatki).
 Grupy po 6: `node -e "const b=require('./scripts/zdjecia/brak.json');for(let i=0;i<b.length;i+=6)console.log(b.slice(i,i+6).map(x=>x[0]+':'+x[1]).join(' | '))"`

@@ -1393,5 +1393,65 @@
   "source": "ai",
   "file": "scripts/zdjecia/ai/kr12.jpg",
   "force": true
+ },
+ "s2": {
+  "source": "ai",
+  "file": "scripts/zdjecia/ai/s2.jpg",
+  "force": true
+ },
+ "s4": {
+  "source": "ai",
+  "file": "scripts/zdjecia/ai/s4.jpg",
+  "force": true
+ },
+ "s6": {
+  "source": "ai",
+  "file": "scripts/zdjecia/ai/s6.jpg",
+  "force": true
+ },
+ "s7": {
+  "source": "ai",
+  "file": "scripts/zdjecia/ai/s7.jpg",
+  "force": true
+ },
+ "s8": {
+  "source": "ai",
+  "file": "scripts/zdjecia/ai/s8.jpg",
+  "force": true
+ },
+ "m1": {
+  "source": "ai",
+  "file": "scripts/zdjecia/ai/m1.jpg",
+  "force": true
+ },
+ "m2": {
+  "source": "ai",
+  "file": "scripts/zdjecia/ai/m2.jpg",
+  "force": true
+ },
+ "m3": {
+  "source": "ai",
+  "file": "scripts/zdjecia/ai/m3.jpg",
+  "force": true
+ },
+ "w1": {
+  "source": "ai",
+  "file": "scripts/zdjecia/ai/w1.jpg",
+  "force": true
+ },
+ "w6": {
+  "source": "ai",
+  "file": "scripts/zdjecia/ai/w6.jpg",
+  "force": true
+ },
+ "de2": {
+  "source": "ai",
+  "file": "scripts/zdjecia/ai/de2.jpg",
+  "force": true
+ },
+ "de5": {
+  "source": "ai",
+  "file": "scripts/zdjecia/ai/de5.jpg",
+  "force": true
  }
 }
