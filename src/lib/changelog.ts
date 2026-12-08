@@ -8,6 +8,14 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '3.20.1',
+    date: 'grudzień 2026',
+    items: [
+      'Uzupełnione listy składników w ponad 200 przepisach — wszystko, co pada w instrukcji (pietruszka, seler, natka, koperek, mąka do obtoczenia, ogórek, imbir i inne), jest teraz na liście i w liście zakupów',
+      'Kalorie i makro przeliczone z dopisanymi składnikami',
+    ],
+  },
+  {
     version: '3.20.0',
     date: 'grudzień 2026',
     items: [
