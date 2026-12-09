@@ -1,3 +1,12 @@
+# Zdjęcia przepisów — GOTOWE (9.12.2026)
+
+Wszystkie 476 przepisów mają zdjęcia (wersja 3.21.0): 171 Wikimedia Commons, 24 Canva, 281 Dreamina.
+**Nowe przepisy:** `node scripts/zdjecia/brak.mjs` → `node scripts/zdjecia/dreamina.mjs plan` → `run 3` (Seedream 5.0 Flash, 6 pkt za siatkę 6 zdjęć, konto Dreamina VIP, płótno w skrypcie) → `python scripts/zdjecia/publikuj.py` → push strony i aplikacji.
+Canva ma bardzo mały limit kredytów AI — nie używać do większych partii.
+
+---
+Historia:
+
 # Zdjęcia przepisów — stan prac (26.11.2026)
 
 Cel: wszystkie przepisy (441 od 3.18.0 — usunięte duplikaty kr2, sm2, gr4) z autentycznymi zdjęciami (Commons + AI z Canvy), hostowane na
