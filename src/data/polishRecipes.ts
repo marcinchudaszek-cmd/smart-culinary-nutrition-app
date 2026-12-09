@@ -514,7 +514,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'de6', name: 'Budyń domowy waniliowy', category: 'Desery', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/de6.webp',
     instructions: '1. Odlej ok. 100 ml zimnego mleka i odłóż na bok; resztę wlej do rondelka.\n2. Dodaj cukier i laskę wanilii (rozciętą, wyskrobane ziarenka) lub ekstrakt waniliowy do mleka; podgrzewaj na średnim ogniu do prawie wrzenia.\n3. W zimnym mleku (odłożone 100 ml) rozmieszaj mąkę ziemniaczaną dokładnie trzepaczką — nie może być grudek.\n4. Gdy mleko w rondelku będzie prawie gotować się, wlej mąkę ziemniaczaną cienkim strumieniem, cały czas intensywnie mieszając trzepaczką.\n5. Gotuj na małym ogniu stale mieszając przez 2–3 minuty, aż budyń wyraźnie zgęstnieje i zacznie bąbelkować.\n6. Zdejmij z ognia, wyjmij laskę wanilii; przelej do małych miseczek lub pucharków.\n7. Przykryj folią spożywczą (połóż ją bezpośrednio na powierzchni budyniu, by nie tworzył się kożuch); schłodź w lodówce 1–2 godziny.',
     ingredients: [{ name: 'Mleko', amount: '1 l', calories: 500 }, { name: 'Mąka ziemniaczana', amount: '60 g', calories: 204 }, { name: 'Cukier', amount: '80 g', calories: 320 }, { name: 'Wanilia', amount: '1 laska', calories: 10 }],
     totalCalories: 1034, servings: 4,
@@ -524,7 +524,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   // ── PRZEKĄSKI ─────────────────────────────────────────────────────────────
   {
     id: 'p1', name: 'Twarożek z rzodkiewką', category: 'Przekąski', time: '10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1509482560494-4126f8225994?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/p1.webp',
     instructions: '1. Twaróg wyjmij z lodówki 15 minut wcześniej, by osiągnął temperaturę pokojową — łatwiej się rozciera.\n2. Rozgnieć twaróg widelcem na gładką masę; dodaj łyżkę śmietany lub jogurtu naturalnego dla kremowości.\n3. Rzodkiewki umyj i pokrój w cienkie plasterki lub drobną kostkę; kilka zostaw do dekoracji.\n4. Szczypiorek drobno posiekaj; koperek oderwij od łodyżek i posiekaj.\n5. Dodaj rzodkiewki, szczypiorek i koperek do twarogu; wymieszaj łyżką.\n6. Dopraw solą morską i świeżo zmielonym pieprzem; opcjonalnie dodaj szczyptę czosnku granulowanego.\n7. Nałóż hojną porcję na świeże pieczywo; udekoruj plasterkiem rzodkiewki i gałązką koperku.',
     ingredients: [{ name: 'Twaróg', amount: '250 g', calories: 245 }, { name: 'Rzodkiewka', amount: '10 szt', calories: 20 }, { name: 'Szczypiorek', amount: '30 g', calories: 10 }, { name: 'Chleb', amount: '4 kromki', calories: 320 }, { name: 'Czosnek granulowany', amount: 'szczypta', calories: 2 }, { name: 'Śmietana', amount: '1 łyżka', calories: 28 }, { name: 'Koperek', amount: 'pęczek', calories: 6 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 631, servings: 2,
@@ -532,7 +532,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'p2', name: 'Jajka faszerowane', category: 'Przekąski', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/p2.webp',
     instructions: '1. Jajka umieść w zimnej wodzie; zagotuj i gotuj dokładnie 10 minut na twardo; zahartuj w zimnej wodzie przez 5 minut.\n2. Obierz jajka ostrożnie by nie uszkodzić białek; przekrój każde jajko równo na pół wzdłuż.\n3. Wyciśnij żółtka do miski; białka odłóż na talerzu.\n4. Żółtka rozgnieć widelcem na gładką masę; dodaj majonez (2–3 łyżki), łyżeczkę musztardy diżońskiej i posiekany szczypiorek.\n5. Dopraw solą, pieprzem i odrobiną soku z cytryny; wymieszaj na kremową pastę — można dodać łyżkę śmietany dla lekkości.\n6. Nałóż pastę do białek łyżeczką lub woreczkiem cukierniczym — ten drugi sposób daje elegancki efekt.\n7. Udekoruj każde faszerowane jajko plamką papryki, koperku lub kawioru; podawaj na liściach sałaty.',
     ingredients: [{ name: 'Jajka', amount: '8 szt', calories: 624 }, { name: 'Majonez', amount: '80 g', calories: 544 }, { name: 'Musztarda', amount: '1 łyżka', calories: 15 }, { name: 'Szczypiorek', amount: '20 g', calories: 7 }, { name: 'Śmietana', amount: '1 łyżka', calories: 28 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1235, servings: 4,
@@ -540,7 +540,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'p3', name: 'Zapiekanka z pieczarkami', category: 'Przekąski', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/p3.webp',
     instructions: '1. Bagietkę przekrój wzdłuż na dwie połowy; opcjonalnie każdą połowę przekrój jeszcze raz poprzecznie na porcje.\n2. Piekarnik nagrzej do 200°C lub ustaw grill.\n3. Pieczarki pokrój w plastry; cebulę pokrój w pióra — podsmaż razem na maśle przez 5–7 minut na złoto; dopraw solą i pieprzem.\n4. Kazdą połówkę bagietki posmaruj ketchupem lub koncentratem pomidorowym — nie żałuj.\n5. Wyłóż równomiernie podsmazone pieczarki z cebulą na chleb.\n6. Posyp hojną warstwą startego sera żółtego (żółty, mozzarella lub gouda — do wyboru).\n7. Zapiekaj w 200°C przez 8–10 minut lub pod grillem 4–5 minut, aż ser będzie roztopiony, bąbelkujący i lekko rumiany; podawaj od razu.',
     ingredients: [{ name: 'Bagietka', amount: '1 szt', calories: 540 }, { name: 'Pieczarki', amount: '300 g', calories: 75 }, { name: 'Ser żółty', amount: '150 g', calories: 600 }, { name: 'Ketchup', amount: '4 łyżki', calories: 80 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Masło', amount: '30 g', calories: 215 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1590, servings: 3,
@@ -564,7 +564,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'p6', name: 'Bruschetta z pomidorami', category: 'Przekąski', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/p6.webp',
     instructions: '1. Bagietkę pokrój ukośnie na plastry grubości ok. 2 cm; ułóż na blasze.\n2. Opiecz w piekarniku w 200°C przez 5 minut lub na patelni grillowej, aż pieczywo będzie złotobrązowe i chrupiące.\n3. Gorące grzanki natryj przekrojonym ząbkiem czosnku — w porach ciepłego chleba aromat czosnku pięknie się wchłania.\n4. Pomidory pokrój w drobną kostkę (ok. 1 cm); odcedź nadmiar soku na sicie.\n5. Wymieszaj pomidory z posiekaną świeżą bazylią, oliwą z oliwek extra virgin, solą i pieprzem.\n6. Opcjonalnie dodaj odrobinę octu balsamicznego i szczyptę cukru.\n7. Nakładaj pomidory na grzanki tuż przed podaniem — nie za wcześnie, by chleb nie nasiąkł; podawaj od razu.',
     ingredients: [{ name: 'Bagietka', amount: '1 szt', calories: 540 }, { name: 'Pomidory', amount: '4 szt', calories: 72 }, { name: 'Oliwa z oliwek', amount: '3 łyżki', calories: 360 }, { name: 'Czosnek', amount: '2 ząbki', calories: 10 }, { name: 'Cukier', amount: '1 łyżeczka', calories: 20 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1002, servings: 3,
@@ -580,7 +580,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'p8', name: 'Mini kanapki na imprezę', category: 'Przekąski', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1509482560494-4126f8225994?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/p8.webp',
     instructions: '1. Chleb tostowy lekko opiecz w tosterze lub na suchej patelni — lekko rumiany jest stabilniejszą bazą niż miękki.\n2. Każdą kromkę posmaruj cienką warstwą masła, kremowego serka lub musztardy jako spoiwa.\n3. Pokrój kromki na cztery małe kwadraty lub trójkąty — klasyczny format mini kanapek.\n4. Na każdy kawałek układaj wybraną kombinację: szynka + ser, łosoś wędzony + twaróg, pasztet + ogórek lub ser brie + szynka parmeńska.\n5. Udekoruj każdą kanapkę małym liściem sałaty, połówką pomidorka koktajlowego lub plasterkiem ogórka.\n6. Opcjonalnie umocuj topping wykałaczką z dekoracyjną końcówką — to elegancki detal.\n7. Ułóż na półmisku, udekoruj oliwkami i gałązkami natki; podawaj od razu lub przykryj folią i wstaw do lodówki na do 2 godzin.',
     ingredients: [{ name: 'Chleb tostowy', amount: '10 kromek', calories: 870 }, { name: 'Szynka', amount: '200 g', calories: 280 }, { name: 'Ser żółty', amount: '100 g', calories: 400 }, { name: 'Sałata', amount: '100 g', calories: 15 }, { name: 'Masło', amount: '30 g', calories: 215 }, { name: 'Twaróg', amount: '100 g', calories: 98 }, { name: 'Pomidorki koktajlowe', amount: '100 g', calories: 18 }, { name: 'Łosoś wędzony', amount: '100 g', calories: 180 }, { name: 'Musztarda', amount: '1 łyżka', calories: 15 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }],
     totalCalories: 2096, servings: 5,
@@ -590,7 +590,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   // ── DIETA BIAŁKOWA ────────────────────────────────────────────────────────
   {
     id: 'db1', name: 'Grillowana pierś z kurczaka z brokułami', category: 'Dieta białkowa', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db1.webp',
     instructions: '1. Pierś z kurczaka umyj i osusz; rozbij lekko tłuczkiem na równomierną grubość ok. 2 cm — dzięki temu smaży się równo.\n2. Natrzyj solą, pieprzem, słodką papryką i łyżeczką oliwy; masuj przez minutę.\n3. Patelnię grillową lub zwykłą mocno rozgrzej; połóż piersi i nie ruszaj przez 6–7 minut — pozwól wytworzyć się złotej skórce.\n4. Obróć i grilluj jeszcze 5–6 minut z drugiej strony; sprawdź gotowość — nacięty środek powinien być biały bez różowych plam.\n5. Zdejmij z patelni i odczekaj 3–4 minuty zanim pokroisz — soki pozostaną w mięsie.\n6. Brokuły podziel na różyczki; ugotuj na parze lub we wrzącej osolonej wodzie przez 5 minut — powinny być soczyście zielone i lekko chrupiące.\n7. Podawaj razem z plasterkiem cytryny do wyciśnięcia i posyp świeżym koperkiem; opcjonalnie sos musztardowy na bok.',
     ingredients: [{ name: 'Pierś z kurczaka', amount: '400 g', calories: 660 }, { name: 'Brokuły', amount: '300 g', calories: 102 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 120 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Musztarda', amount: '1 łyżka', calories: 15 }, { name: 'Koperek', amount: 'pęczek', calories: 6 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 920, servings: 2,
@@ -598,7 +598,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db2', name: 'Omlet białkowy z warzywami', category: 'Dieta białkowa', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db2.webp',
     instructions: '1. Białka oddziel od żółtek do czystej, suchej miski; dodaj szczyptę soli i ubijaj mikserem lub ręcznie do uzyskania sztywnej piany — ok. 3–4 minuty.\n2. Szpinak umyj i grubo posiekaj; paprykę i pieczarki pokrój w drobną kostkę.\n3. Na patelni z powłoką anti-stick rozgrzej odrobinę oliwy; podsmaż paprykę i pieczarki przez 4 minuty na średnim ogniu.\n4. Dodaj szpinak i smaż 1–2 minuty aż zwiędnie; dopraw solą i pieprzem; warzywa przełóż na talerz.\n5. Patelnię przetrzyj papierowym ręcznikiem; na bardzo małym ogniu wlej ubite białka i od razu rozprowadź na cienką warstwę.\n6. Gdy białka zaczną się ścinać od spodu (ok. 2 minuty), wyłóż warzywa na połowę omletu i złóż na pół.\n7. Delikatnie ześlizgnij na talerz; podawaj od razu — omlet białkowy szybko traci objętość.',
     ingredients: [{ name: 'Białka jajek', amount: '6 szt', calories: 102 }, { name: 'Szpinak', amount: '100 g', calories: 23 }, { name: 'Papryka czerwona', amount: '1 szt', calories: 37 }, { name: 'Pieczarki', amount: '150 g', calories: 38 }, { name: 'Oliwa z oliwek', amount: '1 łyżeczka', calories: 40 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 240, servings: 1,
@@ -606,7 +606,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db3', name: 'Pieczony łosoś ze szparagami', category: 'Dieta białkowa', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db3.webp',
     instructions: '1. Piekarnik nagrzej do 200°C; blachę wyłóż papierem do pieczenia.\n2. Szparagi umyj, oderwij twarde końce (zegnij — złamią się w naturalnym miejscu); ułóż na blasze i skrop oliwą, posyp solą.\n3. Piecz szparagi przez 5 minut bez ryby — potrzebują dłuższego czasu.\n4. Filety łososia osusz papierowym ręcznikiem; natrzyj solą, pieprzem i posyp posiekanym koperkiem.\n5. Ułóż filety łososia obok szparagów na blasze; skrop oliwą.\n6. Piecz razem 15–18 minut — łosoś jest gotowy gdy miąższ łatwo się rozdziela widelcem i nie jest już półprzezroczysty.\n7. Wyłóż na talerze; polej sokiem z cytryny; podawaj z plasterkiem cytryny i ewentualnie koperkowym sosem jogurtowym.',
     ingredients: [{ name: 'Filet łososia', amount: '350 g', calories: 728 }, { name: 'Szparagi', amount: '250 g', calories: 55 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 120 }, { name: 'Koperek', amount: '20 g', calories: 8 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 928, servings: 2,
@@ -614,7 +614,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db4', name: 'Bowl z tuńczykiem i brązowym ryżem', category: 'Dieta białkowa', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db4.webp',
     instructions: '1. Brązowy ryż ugotuj zgodnie z instrukcją (ok. 35–40 minut w osolonej wodzie); odcedź i zostaw pod przykryciem 5 minut.\n2. Tuńczyka z puszki dokładnie odcedź; rozdrobnij widelcem na kawałki, nie papkę.\n3. Awokado przekrój, wyjmij pestkę, obierz ze skórki i pokrój w kostkę lub plastry; skrop sokiem z limonki by nie czerniało.\n4. Ogórek pokrój w cienkie plastry lub kostkę; marchew zetrzyj lub pokrój w julienne.\n5. W miseczce ułóż porcję ryżu jako bazę; na nim ułóż estetycznie kawałki tuńczyka, awokado, ogórek i marchew w osobnych sekcjach.\n6. Skrop całość sosem sojowym (1–2 łyżki) i kilkoma kroplami oleju sezamowego.\n7. Posyp sezamem i szczypiorkiem; opcjonalnie dodaj kilka plasterków ogórka konserwowego lub marynowanego imbiru.',
     ingredients: [{ name: 'Tuńczyk w wodzie', amount: '200 g', calories: 232 }, { name: 'Brązowy ryż', amount: '150 g', calories: 519 }, { name: 'Awokado', amount: '0,5 szt', calories: 120 }, { name: 'Ogórek', amount: '1 szt', calories: 15 }, { name: 'Marchew', amount: '2 szt', calories: 50 }, { name: 'Olej sezamowy', amount: '1 łyżeczka', calories: 40 }, { name: 'Sos sojowy', amount: '2 łyżki', calories: 20 }, { name: 'Szczypiorek', amount: 'pęczek', calories: 5 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 1001, servings: 2,
@@ -622,7 +622,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db5', name: 'Kotlet z indyka na parze z kaszą', category: 'Dieta białkowa', time: '35 min',
-    thumbnail: 'https://images.unsplash.com/photo-1530554764233-e79e16c91d08?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db5.webp',
     instructions: '1. Mięso z indyka (pierś lub udo bez skóry) zmiel lub bardzo drobno posiekaj; przełóż do miski.\n2. Dodaj do mielonego indyka jajko, drobno posiekaną cebulkę, czosnek granulowany, sól, pieprz i łyżkę bułki tartej jako spoiwo.\n3. Wymieszaj masę i odstaw na 15 minut do lodówki — łatwiej się będzie formować.\n4. Wilgotnymi rękami formuj kotlety owalne grubości ok. 2 cm; układaj na naczyniu do gotowania na parze.\n5. Gotuj na parze przez 20 minut — indyk musi być całkowicie ugotowany w środku (temperatura wewnętrzna min. 74°C).\n6. Kaszę gryczaną paloną opłucz i ugotuj w osolonej wodzie przez 15–20 minut; odcedź i zostaw pod przykryciem 5 minut.\n7. Marchew i pietruszę ugotuj lub zetryj na parze; podawaj kotlety z kaszą i warzywami; opcjonalnie posoś jogurtowy z koperkiem.',
     ingredients: [{ name: 'Mięso z indyka mielone', amount: '400 g', calories: 560 }, { name: 'Kasza gryczana', amount: '150 g', calories: 515 }, { name: 'Marchew', amount: '2 szt', calories: 50 }, { name: 'Pietruszka', amount: '50 g', calories: 20 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Jajko', amount: '1 szt', calories: 78 }, { name: 'Bułka tarta', amount: '1 łyżka', calories: 40 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1318, servings: 2,
@@ -630,7 +630,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db6', name: 'Jajecznica z łososiem wędzonym', category: 'Dieta białkowa', time: '10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db6.webp',
     instructions: '1. Jajka wbij do miski, dopraw solą i pieprzem; delikatnie rozkłóć widelcem — kilka ruchów wystarczy.\n2. Łososia wędzonego pokrój w paski lub małe kawałki; szczypiorek drobno posiekaj.\n3. Na patelni rozgrzej masło na małym ogniu — nie za gorące, jajecznica lubi spokój.\n4. Wlej jajka i zacznij bardzo powoli i delikatnie składać je szpatułką od brzegów ku środkowi.\n5. Gotuj na minimalnym ogniu, mieszając spokojnie co kilka sekund przez ok. 4 minut.\n6. Gdy jajka są jeszcze lekko płynne, wyłącz ogień i dodaj łososia wędzonego; delikatnie wymieszaj — resztkowe ciepło wystarczy.\n7. Przełóż na ciepły talerz, posyp szczypiorkiem i podawaj od razu z chlebem żytnim lub tostami.',
     ingredients: [{ name: 'Jajka', amount: '3 szt', calories: 234 }, { name: 'Łosoś wędzony', amount: '100 g', calories: 180 }, { name: 'Szczypiorek', amount: '20 g', calories: 7 }, { name: 'Masło', amount: '10 g', calories: 72 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 493, servings: 1,
@@ -638,7 +638,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db7', name: 'Sałatka z grillowanym kurczakiem i komosą', category: 'Dieta białkowa', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db7.webp',
     instructions: '1. Komosę ryżową opłucz pod zimną wodą (usuwa goryczkę); ugotuj w stosunku 1:2 (komosa:woda) z odrobiną soli przez 15 minut; przykryj i odstaw 5 minut.\n2. Pierś z kurczaka natrzyj solą, pieprzem i oliwą; grilluj na rozgrzanej patelni grillowej 6–7 minut z każdej strony.\n3. Kurczaka odczekaj 3 minuty i pokrój w ukośne plasterki.\n4. Rukolę umyj i osusz; pomidorki koktajlowe przekrój na pół; ogórek pokrój w cienkie plasterki.\n5. Ostudzoną komosę wymieszaj z rukolą, pomidorkami i ogórkiem w dużej misce.\n6. Dressing: oliwa (3 łyżki), sok z cytryny (1 łyżka), łyżeczka musztardy, sól i pieprz — emulguj widelcem i polej sałatkę.\n7. Ułóż plasterki kurczaka na wierzchu; posyp pestkami dyni lub słonecznika.',
     ingredients: [{ name: 'Pierś z kurczaka', amount: '300 g', calories: 495 }, { name: 'Komosa ryżowa', amount: '100 g', calories: 368 }, { name: 'Rukola', amount: '80 g', calories: 20 }, { name: 'Pomidorki cherry', amount: '150 g', calories: 27 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Musztarda', amount: '1 łyżka', calories: 15 }, { name: 'Ogórek', amount: '1 szt', calories: 23 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1205, servings: 2,
@@ -646,7 +646,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db8', name: 'Wołowina duszona z brokułami', category: 'Dieta białkowa', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db8.webp',
     instructions: '1. Polędwicę wołową pokrój w paski grubości 1 cm w poprzek włókien — dzięki temu będzie miękka po krótkim duszeniu.\n2. Osusz paski papierowym ręcznikiem; obsmaż partiami na bardzo mocno rozgrzanej patelni z oliwą — po 2 minuty z każdej strony; przełóż na talerz.\n3. Na tej samej patelni zeszklij czosnek (3 ząbki posiekane) przez 1 minutę na średnim ogniu.\n4. Wlej sos sojowy i bulion wołowy (200 ml); zagotuj, zdrapując resztki ze dna patelni.\n5. Wróć mięso na patelnię; duś na małym ogniu przez 20–25 minut pod przykryciem.\n6. Brokuły podziel na różyczki i dodaj do patelni na ostatnie 5 minut — powinny być zielone i lekko chrupiące.\n7. Sos zagęść łyżeczką mąki kukurydzianej rozrobionej w wodzie (opcjonalnie); podawaj z ryżem lub makaronem.',
     ingredients: [{ name: 'Polędwica wołowa', amount: '400 g', calories: 720 }, { name: 'Brokuły', amount: '300 g', calories: 102 }, { name: 'Sos sojowy', amount: '3 łyżki', calories: 30 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Ryż', amount: '100 g', calories: 360 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Bulion', amount: '200 ml', calories: 24 }, { name: 'Mąka kukurydziana (do zagęszczenia)', amount: '1 łyżeczka', calories: 17 }],
     totalCalories: 1508, servings: 2,
@@ -654,7 +654,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db9', name: 'Twarożek z siemieniem lnianym i orzechami', category: 'Dieta białkowa', time: '5 min',
-    thumbnail: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db9.webp',
     instructions: '1. Twaróg chudy wyjmij z lodówki 10 minut wcześniej; rozgnieć widelcem lub przetrzyj przez sito na gładką masę.\n2. Siemię lniane zmiel w młynku do kawy lub użyj gotowego mielonego — zmielone lepiej się wchłania.\n3. Orzechy włoskie grubo posiekaj nożem na nieregularne kawałki.\n4. Połącz twaróg z mielonym siemieniem, orzechami, miodem i cynamonem; wymieszaj łyżką.\n5. Spróbuj i dostosuj słodycz miodem lub dodaj więcej cynamonu według gustu.\n6. Przełóż do miseczki lub szklanki warstwowej.\n7. Udekoruj świeżymi owocami (jagody, truskawki, plastry banana), posyp dodatkową garścią orzechów i podawaj.',
     ingredients: [{ name: 'Twaróg chudy', amount: '250 g', calories: 245 }, { name: 'Siemię lniane', amount: '2 łyżki', calories: 110 }, { name: 'Orzechy włoskie', amount: '30 g', calories: 196 }, { name: 'Miód', amount: '1 łyżka', calories: 64 }, { name: 'Banan', amount: '1 szt', calories: 105 }],
     totalCalories: 720, servings: 2,
@@ -662,7 +662,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db10', name: 'Shake bananowo-białkowy', category: 'Dieta białkowa', time: '5 min',
-    thumbnail: 'https://images.unsplash.com/photo-1623428187969-5da2dcea5ebf?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db10.webp',
     instructions: '1. Banana obierz i pokrój na kawałki; jeśli chcesz gęstszy shake, użyj zamrożonego banana.\n2. Mleko wlej do blendera jako pierwszy składnik — płyn ułatwia miksowanie.\n3. Dodaj kawałki banana, jogurt grecki i masło orzechowe.\n4. Opcjonalnie dodaj łyżkę miodu, szczyptę cynamonu lub odżywkę białkową.\n5. Blenduj przez 30–45 sekund na najwyższych obrotach do uzyskania całkowicie gładkiej i kremowej konsystencji.\n6. Spróbuj i dostosuj słodycz; jeśli shake jest zbyt gęsty, dodaj odrobinę mleka i zmiksuj krótko.\n7. Przelej do wysokiej szklanki i podawaj od razu — shake z bananem szybko traci świeżość.',
     ingredients: [{ name: 'Banan', amount: '1 szt', calories: 105 }, { name: 'Mleko 2%', amount: '300 ml', calories: 150 }, { name: 'Jogurt grecki', amount: '150 g', calories: 130 }, { name: 'Masło orzechowe', amount: '2 łyżki', calories: 190 }, { name: 'Miód', amount: '1 łyżka', calories: 60 }],
     totalCalories: 635, servings: 1,
@@ -678,7 +678,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db12', name: 'Kurczak teriyaki z ryżem', category: 'Dieta białkowa', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db12.webp',
     instructions: '1. Przygotuj marynatę teriyaki: wymieszaj sos sojowy (4 łyżki), miód (1 łyżka), starty czosnek i imbir (po 1 łyżeczce) oraz olej sezamowy (1 łyżeczka).\n2. Udka kurczaka bez skóry natnij kilka razy nożem — marynata lepiej wniknie; zalej marynatą i wstaw do lodówki na min. 30 minut (najlepiej 2–4 godziny).\n3. Wyjmij kurczaka z marynaty, zachowaj resztę marynaty.\n4. Na rozgrzanej patelni smaż udka przez 8 minut z każdej strony na średnim ogniu — skórka powinna być lakierowana i złota.\n5. Na ostatnie 2 minuty wlej pozostałą marynatę na patelnię i glazuruj mięso, obracając często.\n6. Ryż ugotuj w osolonej wodzie zgodnie z instrukcją.\n7. Podawaj udka z ryżem, posyp sezamem i posiekanym szczypiorkiem; opcjonalnie dodaj gotowaną marchew lub brokuły.',
     ingredients: [{ name: 'Udka kurczaka bez skóry', amount: '400 g', calories: 580 }, { name: 'Sos sojowy', amount: '4 łyżki', calories: 40 }, { name: 'Ryż biały', amount: '150 g', calories: 540 }, { name: 'Miód', amount: '1 łyżka', calories: 64 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Marchew', amount: '2 szt', calories: 50 }, { name: 'Olej sezamowy', amount: '1 łyżeczka', calories: 40 }, { name: 'Szczypiorek', amount: 'pęczek', calories: 5 }, { name: 'Sól', amount: 'szczypta', calories: 0 }, { name: 'Imbir świeży', amount: '2 cm', calories: 8 }],
     totalCalories: 1342, servings: 2,
@@ -686,7 +686,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db13', name: 'Pierś indycza nadziewana szpinakiem', category: 'Dieta białkowa', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1530554764233-e79e16c91d08?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db13.webp',
     instructions: '1. Piekarnik nagrzej do 185°C; blachę wyłóż papierem.\n2. Szpinak umyj, podsmaż z posiekanym czosnkiem przez 2 minuty aż zwiędnie; ostudź i grubo posiekaj.\n3. Wymieszaj szpinak z twarogiem chudym, solą, pieprzem i szczyptą gałki muszkatołowej.\n4. W piersi indyczej wzdłuż zrób głębokie nacięcie nożem, tworząc kieszonkę — nie przecinaj na wylot.\n5. Napełnij kieszonkę farszem szpinakowym łyżką lub ręką; spnij wykałaczkami lub spiń sznurkiem kuchennym.\n6. Zewnętrzną część piersi natrzyj solą, pieprzem i oliwą; opcjonalnie oprósz słodką papryką.\n7. Piecz w 185°C przez 30–35 minut; wewnętrzna temperatura powinna wynosić 74°C; przed krojeniem odstaw 5 minut.',
     ingredients: [{ name: 'Pierś indycza', amount: '500 g', calories: 650 }, { name: 'Szpinak', amount: '150 g', calories: 35 }, { name: 'Twaróg chudy', amount: '100 g', calories: 98 }, { name: 'Czosnek', amount: '2 ząbki', calories: 10 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1033, servings: 2,
@@ -702,7 +702,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db15', name: 'Steki z tuńczyka z sałatą nicejską', category: 'Dieta białkowa', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db15.webp',
     instructions: '1. Steki z tuńczyka wyjmij z lodówki 20 minut wcześniej; osusz papierowym ręcznikiem i natrzyj oliwą, solą i pieprzem.\n2. Patelnię rozgrzej do maksimum; smaż steki dokładnie 1,5–2 minuty z każdej strony — środek powinien pozostać różowy.\n3. Steki odłóż na talerz i pozwól odpocząć 3 minuty przed krojeniem.\n4. Jajka ugotuj na twardo (10 minut), zahartuj i obierz; pokrój na ćwiartki.\n5. Fasolkę szparagową zblanszuj we wrzącej osolonej wodzie przez 3–4 minuty; zahartuj w zimnej wodzie.\n6. Na talerzu ułóż sałatę, pokrojone pomidory, oliwki, jajka i fasolkę w estetycznych grupach.\n7. Na wierzchu ułóż pokrojony stek z tuńczyka; polej dressingiem z oliwy, musztardy i octu winnego.',
     ingredients: [{ name: 'Stek z tuńczyka', amount: '400 g', calories: 464 }, { name: 'Jajka', amount: '4 szt', calories: 312 }, { name: 'Fasolka szparagowa', amount: '200 g', calories: 62 }, { name: 'Sałata', amount: '100 g', calories: 15 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Pomidory', amount: '400 g', calories: 72 }, { name: 'Musztarda', amount: '1 łyżka', calories: 15 }, { name: 'Ocet', amount: '1 łyżka', calories: 3 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1183, servings: 2,
@@ -712,7 +712,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   // ── FIT I DIETA ───────────────────────────────────────────────────────────
   {
     id: 'f1', name: 'Owsianka jagodowa fit', category: 'Fit i Dieta', time: '10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1517673132405-a56a62b18caf?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f1.webp',
     instructions: '1. Płatki owsiane (górskie, nie instant) wsyp do miski lub słoika; zalej mlekiem migdałowym lub wodą w proporcji 1:1,5.\n2. Wymieszaj i dodaj nasiona chia; wymieszaj ponownie — nasiona chia wchłaniają płyn i tworzą żelową konsystencję.\n3. Opcja na zimno (overnight oats): przykryj i wstaw do lodówki na całą noc — płatki nasiąkną i będą miękkie rano.\n4. Opcja na gorąco: podgrzewaj w rondelku na średnim ogniu przez 3–4 minuty, mieszając, aż zgęstnieje.\n5. Jagody umyj; jeśli używasz mrożonych — możesz je dodać zamrożone, rozmrożą się przy kontakcie.\n6. Dodaj miód lub syrop klonowy i wymieszaj; na wierzchu ułóż jagody i posyp orzechami.\n7. Opcjonalnie posyp cynamonem i nasionami lnu; podawaj od razu lub wyjmij z lodówki tuż przed jedzeniem.',
     ingredients: [{ name: 'Płatki owsiane', amount: '80 g', calories: 311 }, { name: 'Mleko migdałowe', amount: '200 ml', calories: 52 }, { name: 'Jagody', amount: '100 g', calories: 57 }, { name: 'Nasiona chia', amount: '1 łyżka', calories: 58 }, { name: 'Miód', amount: '1 łyżka', calories: 60 }, { name: 'Orzechy', amount: '20 g', calories: 128 }],
     totalCalories: 666, servings: 1,
@@ -720,7 +720,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f2', name: 'Smoothie bowl zielone', category: 'Fit i Dieta', time: '10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f2.webp',
     instructions: '1. Szpinak baby umyj i osusz; dodaj do blendera jako pierwszy — miękki, łatwy do zblendowania składnik.\n2. Banana obierz i pokrój; dodaj do blendera razem z zamrożonym mango — mango nada gęstość i chłód.\n3. Wlej mleko migdałowe (zacznij od 150 ml i dostosuj gęstość).\n4. Blenduj przez 60–90 sekund na najwyższych obrotach, aż masa będzie idealnie gładka — żadnych kawałków szpinaku.\n5. Sprawdź konsystencję — powinna być gęstsza niż smoothie, podobna do mrożonego jogurtu; w razie potrzeby dodaj więcej mleka.\n6. Przelej do miski; kiwi obierz i pokrój w plastry, ułóż estetycznie na wierzchu.\n7. Posyp granolą, nasionami chia lub lnu i ewentualnie wiórkami kokosowymi; podawaj od razu z łyżką.',
     ingredients: [{ name: 'Szpinak baby', amount: '80 g', calories: 18 }, { name: 'Banan', amount: '1 szt', calories: 105 }, { name: 'Mrożone mango', amount: '100 g', calories: 60 }, { name: 'Granola', amount: '40 g', calories: 190 }, { name: 'Mleko migdałowe', amount: '150 ml', calories: 39 }, { name: 'Kiwi', amount: '1 szt', calories: 42 }],
     totalCalories: 454, servings: 1,
@@ -728,7 +728,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f3', name: 'Krem z dyni bez śmietany', category: 'Fit i Dieta', time: '35 min',
-    thumbnail: 'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f3.webp',
     instructions: '1. Piekarnik nagrzej do 200°C; dynię obierz i pokrój w kostkę 4 cm, marchew w plastry, cebulę w ćwiartki.\n2. Warzywa ułóż na blasze z papierem; skrop oliwą, posyp solą i pieprzem; piecz 20–25 minut aż będą miękkie i lekko karmelizowane.\n3. Upieczone warzywa z płynami z blachy przełóż do blendera lub garnka.\n4. Dodaj starty imbir (2 cm), łyżeczkę kurkumy i ciepły bulion warzywny (ok. 500 ml).\n5. Zblenduj na gładki krem; jeśli zupa jest zbyt gęsta, dolej bulion do pożądanej konsystencji.\n6. Przelej do garnka i podgrzej do temperatury serwowania; sprawdź doprawienie.\n7. Podawaj w miseczkach z prażonymi pestkami dyni, kroplą oleju lnianego i opcjonalnie kleksem jogurtu naturalnego.',
     ingredients: [{ name: 'Dynia', amount: '600 g', calories: 150 }, { name: 'Marchew', amount: '3 szt', calories: 75 }, { name: 'Bulion warzywny', amount: '500 ml', calories: 30 }, { name: 'Imbir', amount: '2 cm', calories: 8 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Olej lniany', amount: '1 łyżeczka', calories: 40 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 623, servings: 3,
@@ -736,7 +736,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f4', name: 'Wrap z warzywami i hummusem', category: 'Fit i Dieta', time: '10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f4.webp',
     instructions: '1. Tortillę razową wyjmij z lodówki i podgrzej przez 20 sekund w mikrofalówce lub na suchej patelni — ciepła jest bardziej elastyczna i nie pęka.\n2. Na środku tortilli rozsmaruj hummus grubą warstwą (ok. 3–4 łyżki), zostawiając 3 cm wolne od brzegów.\n3. Sałatę umyj i osusz; ułóż liście sałaty na hummusie jako bazę — działa jak „wodoodporna" warstwa.\n4. Paprykę pokrój w cienkie paski, ogórek w słupki, marchew zetrzyj lub pokrój w julienne; ułóż na sałacie.\n5. Dodaj kiełki, opcjonalnie ser feta lub awokado; dopraw solą i pieprzem.\n6. Zawiń tortillę ciasno: najpierw złóż boki, następnie zawijaj do przodu tworząc szczelny rulon.\n7. Pokrój ukośnie na pół lub na 4 kawałki; podawaj od razu lub owiń w folię i wstaw do lodówki.',
     ingredients: [{ name: 'Tortilla razowa', amount: '2 szt', calories: 300 }, { name: 'Hummus', amount: '80 g', calories: 200 }, { name: 'Papryka', amount: '1 szt', calories: 37 }, { name: 'Kiełki', amount: '50 g', calories: 25 }, { name: 'Marchew', amount: '2 szt', calories: 50 }, { name: 'Ser feta', amount: '50 g', calories: 132 }, { name: 'Ogórek', amount: '1 szt', calories: 23 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 767, servings: 2,
@@ -752,7 +752,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f6', name: 'Naleśniki fit z twarogiem i truskawkami', category: 'Fit i Dieta', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f6.webp',
     instructions: '1. Mąkę owsianą (lub zblendowane płatki owsiane) wymieszaj z jajkami, mlekiem i szczyptą soli w blenderze na gładkie ciasto.\n2. Odstaw ciasto na 10 minut — mąka owsiana potrzebuje czasu by wchłonąć płyn.\n3. Patelnię z powłoką anti-stick rozgrzej na średnim ogniu — nie dodawaj tłuszczu.\n4. Wlej chochlę ciasta i od razu rozprowadź obracając patelnią; smaż 1,5 minuty aż brzegi będą suche.\n5. Ostrożnie odwróć szpatułką i smaż jeszcze 30–45 sekund z drugiej strony.\n6. Twaróg chudy rozgnieć i wymieszaj ze stewią (lub miodem) i wanilią na kremową pastę.\n7. Na każdy naleśnik nałóż łyżkę twarogu i pokrojone truskawki; zawiń lub złóż na pół; posyp cukrem pudrem lub świeżą miętą.',
     ingredients: [{ name: 'Mąka owsiana', amount: '150 g', calories: 585 }, { name: 'Jajka', amount: '2 szt', calories: 156 }, { name: 'Twaróg chudy', amount: '200 g', calories: 196 }, { name: 'Truskawki', amount: '200 g', calories: 64 }, { name: 'Mleko', amount: '250 ml', calories: 125 }, { name: 'Miód', amount: '1 łyżka', calories: 60 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 1186, servings: 3,
@@ -760,7 +760,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f7', name: 'Bowl z komosą ryżową i warzywami', category: 'Fit i Dieta', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f7.webp',
     instructions: '1. Komosę ryżową opłucz i ugotuj w bulionie warzywnym (proporcja 1:2) przez 15 minut; zostaw pod przykryciem 5 minut.\n2. Ciecierzycę z puszki odsącz, osusz i wymieszaj z oliwą, solą, pieprzem, kminkiem i papryką; wyłóż na blachę.\n3. Piecz ciecierzycę w 200°C przez 20–25 minut aż będzie chrupiąca; potrząśnij blachą w połowie pieczenia.\n4. Awokado pokrój w kostkę i skrop sokiem z cytryny; ogórek pokrój w plastry; paprykę w kostkę.\n5. Sos tahini: wymieszaj tahini (2 łyżki) z sokiem z cytryny, wodą i szczyptą soli do kremowej konsystencji.\n6. W miseczkach ułóż komosę jako bazę; dodaj sekcje warzyw i chrupiącej ciecierzycy.\n7. Polej obficie sosem tahini; posyp sezamem i świeżą kolendrą lub pietruszką.',
     ingredients: [{ name: 'Komosa ryżowa', amount: '120 g', calories: 442 }, { name: 'Ciecierzyca z puszki', amount: '200 g', calories: 328 }, { name: 'Awokado', amount: '0,5 szt', calories: 120 }, { name: 'Tahini', amount: '2 łyżki', calories: 178 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Bulion', amount: '250 ml', calories: 30 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Ogórek', amount: '1 szt', calories: 23 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1378, servings: 2,
@@ -768,7 +768,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f8', name: 'Zupa minestrone z pełnoziarnistym makaronem', category: 'Fit i Dieta', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1547592180-85f173990554?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f8.webp',
     instructions: '1. Cebulę i czosnek zeszklij na oliwie przez 5 minut; dodaj marchew i seler naciowy pokrojone w kostkę i smaż 3 minuty.\n2. Dodaj pomidory krojone z puszki, bulion warzywny (800 ml) i liść laurowy; zagotuj.\n3. Dodaj fasolę z puszki (odsączoną), cukinię pokrojoną w kostkę i fasolkę szparagową; gotuj 10 minut.\n4. Makaron pełnoziarnisty dodaj do zupy i gotuj dalsze 8–10 minut aż al dente.\n5. Dopraw solą, pieprzem i hojną ilością suszonej bazylii i oregano.\n6. Jeśli zupa jest zbyt gęsta — dolej bulionu; jeśli zbyt rzadka — gotuj bez przykrycia kilka minut.\n7. Podawaj w miseczkach, posyp tartym parmezanem i skrop oliwą extra virgin; podawaj z pieczywem.',
     ingredients: [{ name: 'Cukinia', amount: '200 g', calories: 36 }, { name: 'Fasola z puszki', amount: '200 g', calories: 260 }, { name: 'Pomidory krojone', amount: '400 g', calories: 80 }, { name: 'Makaron pełnoziarnisty', amount: '100 g', calories: 340 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Marchew', amount: '2 szt', calories: 50 }, { name: 'Seler', amount: '1/4 szt', calories: 20 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Bulion', amount: '800 ml', calories: 96 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1217, servings: 4,
@@ -784,7 +784,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f10', name: 'Budyń chia z owocami', category: 'Fit i Dieta', time: '5 min + 8 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f10.webp',
     instructions: '1. Nasiona chia wsyp do słoika lub miseczki (ok. 50 g).\n2. Wlej mleko migdałowe (300 ml); dodaj miód i ekstrakt waniliowy lub ziarenka z laski.\n3. Intensywnie wymieszaj, by nasiona się nie skleiły w grudki.\n4. Po 5 minutach wymieszaj ponownie — nasiona chia wchłaniają płyn i mogą osiąść na dnie.\n5. Przykryj folią lub zakryj słoik i wstaw do lodówki na co najmniej 4 godziny, najlepiej na całą noc.\n6. Rano sprawdź konsystencję — budyń powinien być gęsty i kremowy; jeśli jest zbyt gęsty, dolej odrobinę mleka.\n7. Udekoruj świeżymi owocami (jagody, maliny, kiwi) i listkami mięty; opcjonalnie posyp granolą dla chrupkości.',
     ingredients: [{ name: 'Nasiona chia', amount: '50 g', calories: 242 }, { name: 'Mleko migdałowe', amount: '300 ml', calories: 78 }, { name: 'Jagody', amount: '100 g', calories: 57 }, { name: 'Miód', amount: '1 łyżka', calories: 64 }],
     totalCalories: 441, servings: 2,
@@ -792,7 +792,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f11', name: 'Sałatka z kaszą gryczaną i burakami', category: 'Fit i Dieta', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f11.webp',
     instructions: '1. Kaszę gryczaną paloną opłucz, wsyp do garnka z 300 ml osolonej wody; zagotuj, przykryj i gotuj na małym ogniu 15 minut; zostaw pod przykryciem 5 minut by doszła.\n2. Kasza musi całkowicie ostygnąć — ciepła zrobi sałatkę gęstą; rozsyp na blasze dla szybszego studzenia.\n3. Buraki ugotuj w całości z łupinami (45 minut) lub upiecz w folii w 200°C (1 godzina); obierz i pokrój w kostkę.\n4. Rukolę umyj i osusz; orzechy włoskie grubo posiekaj.\n5. Wymieszaj ostygniętą kaszę z burakami, rukolą i orzechami w dużej misce.\n6. Dressing: oliwa (3 łyżki), ocet balsamiczny (1 łyżka), sól i pieprz; polej sałatkę.\n7. Pokrusz fetę na wierzchu i wymieszaj delikatnie; podawaj od razu lub schłodź i podawaj w ciągu 2 godzin.',
     ingredients: [{ name: 'Kasza gryczana', amount: '150 g', calories: 515 }, { name: 'Buraki', amount: '300 g', calories: 129 }, { name: 'Feta', amount: '80 g', calories: 200 }, { name: 'Rukola', amount: '60 g', calories: 15 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Orzechy', amount: '50 g', calories: 320 }, { name: 'Ocet', amount: '1 łyżka', calories: 3 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1422, servings: 3,
@@ -800,7 +800,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f12', name: 'Krem brokułowy', category: 'Fit i Dieta', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f12.webp',
     instructions: '1. Cebulę posiekaj i zeszklij na oliwie w dużym garnku przez 5 minut.\n2. Brokuły podziel na różyczki; ziemniaka obierz i pokrój w kostkę (zagęści zupę bez dodawania śmietany).\n3. Dodaj brokuły i ziemniaka do garnka; wlej bulion warzywny (600 ml) i zagotuj.\n4. Gotuj na małym ogniu przez 15 minut, aż brokuły i ziemniak będą całkowicie miękkie.\n5. Zblenduj całość blenderem zanurzeniowym do całkowicie gładkiej konsystencji; zupa powinna być soczystożółta, nie szara — nie gotuj zbyt długo.\n6. Dopraw solą, pieprzem i gałką muszkatołową; jeśli zupa jest za gęsta, dolej bulion.\n7. Pestki słonecznika podsmaż na suchej patelni do złota; podawaj zupę z pestkami i kroplą oliwy.',
     ingredients: [{ name: 'Brokuły', amount: '500 g', calories: 170 }, { name: 'Ziemniak', amount: '1 szt', calories: 77 }, { name: 'Bulion warzywny', amount: '600 ml', calories: 40 }, { name: 'Pestki słonecznika', amount: '2 łyżki', calories: 170 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 777, servings: 3,
@@ -808,7 +808,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f13', name: 'Pieczone warzywa z hummusem', category: 'Fit i Dieta', time: '35 min',
-    thumbnail: 'https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f13.webp',
     instructions: '1. Piekarnik nagrzej do 200°C z termoobiegiem; dwie blachy wyłóż papierem do pieczenia.\n2. Batata obierz i pokrój w słupki lub kostkę 2 cm; wymaga najdłuższego pieczenia, więc daj mu start 5 minut wcześniej.\n3. Cukinię pokrój w półplasterki 1 cm, paprykę w szerokie paski, rzodkiewki w połówki.\n4. Każde warzywo ułóż na osobnej części blachy lub na osobnej blasze — zagęszczone warzywa się parują, a nie pieką.\n5. Skrop oliwą, posyp solą, pieprzem i ulubionymi ziołami (tymianek, oregano, kurkuma).\n6. Piecz w 200°C przez 25 minut, w połowie czasu obróć warzywa — powinny być miękkie i z zarumienionymi krawędziami.\n7. Ułóż na talerzu, dodaj porcję hummusu jako dip i posyp świeżą natką pietruszki; opcjonalnie polej tahini.',
     ingredients: [{ name: 'Batat', amount: '300 g', calories: 258 }, { name: 'Cukinia', amount: '200 g', calories: 36 }, { name: 'Hummus', amount: '120 g', calories: 300 }, { name: 'Papryka', amount: '2 szt', calories: 74 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 913, servings: 2,
@@ -816,7 +816,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f14', name: 'Koktajl detox zielony', category: 'Fit i Dieta', time: '5 min',
-    thumbnail: 'https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f14.webp',
     instructions: '1. Szpinak baby umyj dokładnie pod zimną wodą i osusz.\n2. Ogórek umyj i pokrój na kawałki (nie obieraj — skórka zawiera składniki odżywcze); jabłko obierz, usuń gniazdo i pokrój.\n3. Seler naciowy umyj i pokrój w kawałki; imbir obierz i zetrzyj lub pokrój (ok. 2 cm).\n4. Do blendera wlej najpierw wodę (200 ml), następnie dodaj szpinak, jabłko, ogórek, seler i imbir.\n5. Dodaj sok z połowy cytryny; blenduj przez 60–90 sekund na najwyższych obrotach do gładkiej konsystencji.\n6. Przelej przez sito jeśli wolisz płynniejszy koktajl bez grudek; spróbuj i dostosuj — więcej cytryny dla kwaskowatości.\n7. Przelej do szklanki z lodem; podawaj od razu — koktajl detox najcenniejszy jest bezpośrednio po przygotowaniu.',
     ingredients: [{ name: 'Szpinak', amount: '80 g', calories: 18 }, { name: 'Jabłko', amount: '1 szt', calories: 72 }, { name: 'Ogórek', amount: '1 szt', calories: 15 }, { name: 'Seler naciowy', amount: '2 łodygi', calories: 12 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Imbir świeży', amount: '2 cm', calories: 8 }],
     totalCalories: 142, servings: 1,
@@ -824,7 +824,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f15', name: 'Zupa z soczewicy z kurkumą', category: 'Fit i Dieta', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1547592180-85f173990554?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f15.webp',
     instructions: '1. Cebulę posiekaj i zeszklij na oliwie przez 5 minut; dodaj posiekany czosnek i smaż 1 minutę.\n2. Dodaj kurkumę (1 łyżeczka), kmin mielony (1 łyżeczka) i kolendrę mieloną (1 łyżeczka); smaż 1 minutę, stale mieszając — uwolni aromaty przypraw.\n3. Soczewicę czerwoną opłucz i wsyp do garnka; wlej bulion warzywny (800 ml) i zagotuj.\n4. Gotuj na małym ogniu przez 20 minut, mieszając od czasu do czasu — soczewica czerwona rozpada się samoczynnie i zagęszcza zupę.\n5. Wyjmij garnek z ognia; blenderem zanurzeniowym zblenduj połowę lub całość do preferowanej konsystencji.\n6. Dopraw sokiem z cytryny (2 łyżki), solą i pieprzem; ewentualnie dolej bulionu do pożądanej gęstości.\n7. Podawaj gorącą z grzankami; posyp prażonym kminem i skrop oliwą — opcjonalnie kleks jogurtu naturalnego.',
     ingredients: [{ name: 'Soczewica czerwona', amount: '250 g', calories: 875 }, { name: 'Bulion warzywny', amount: '800 ml', calories: 50 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Kurkuma', amount: '1 łyżka', calories: 24 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1261, servings: 4,
@@ -832,7 +832,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f16', name: 'Jogurt grecki z granolą i owocami', category: 'Fit i Dieta', time: '5 min',
-    thumbnail: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f16.webp',
     instructions: '1. Jogurt grecki wyjmij z lodówki chwilę wcześniej — lekko ocieplony jest bardziej kremowy.\n2. Przełóż go do ładnej miski lub szklanki warstwowej; wyrównaj powierzchnię łyżką.\n3. Truskawki umyj i pokrój w plastry; inne owoce (maliny, jagody, borówki) umyj i osusz.\n4. Na jogurcie ułóż owoce w estetyczny sposób — po jednej stronie, w rzędach lub grupach kolorystycznych.\n5. Dodaj porcję granoli po drugiej stronie miski — polana wcześniej staje się miękka.\n6. Skrop całość miodem lub syropem klonowym (cienka nić).\n7. Na końcu posyp nasionami chia lub siemieniem lnianym; podawaj od razu.',
     ingredients: [{ name: 'Jogurt grecki 0%', amount: '200 g', calories: 120 }, { name: 'Granola', amount: '40 g', calories: 190 }, { name: 'Truskawki', amount: '100 g', calories: 32 }, { name: 'Miód', amount: '1 łyżeczka', calories: 21 }],
     totalCalories: 363, servings: 1,
@@ -842,7 +842,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   // ── DIETA LOW-CARB / NISKOKALORYCZNE ─────────────────────────────────────
   {
     id: 'lc1', name: 'Sernik ze skyru bez pieczenia', category: 'Fit i Dieta', time: '15 min + 4 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/lc1.webp',
     instructions: '1. Daktyle (bez pestek) namocz w ciepłej wodzie przez 10 minut by zmiękły; odcedź.\n2. Zblenduj daktyle z orzechami nerkowca na gęstą, lepką masę; jeśli za sucha — dodaj łyżkę wody.\n3. Formę tortową (ok. 20 cm) wyłóż folią; wyłóż masę daktylową równą warstwą ok. 1 cm; ugniataj tylem łyżki; wstaw do lodówki na 15 minut.\n4. Żelatynę wsyp do 50 ml zimnej wody, odczekaj 5 minut; podgrzej delikatnie do rozpuszczenia (nie gotuj).\n5. Skyr wymieszaj z sokiem cytrynowym (2 łyżki), stewią i wanilią; dodaj przestudzoną żelatynę i wymieszaj.\n6. Wylej masę skyrową na zimny spód; wyrównaj i wstaw do lodówki na co najmniej 4 godziny.\n7. Udekoruj świeżymi owocami (truskawki, maliny, borówki) tuż przed podaniem; kroić ostrym, gorącym nożem.',
     ingredients: [{ name: 'Skyr naturalny', amount: '500 g', calories: 265 }, { name: 'Daktyle', amount: '80 g', calories: 224 }, { name: 'Orzechy nerkowca', amount: '60 g', calories: 332 }, { name: 'Żelatyna', amount: '10 g', calories: 34 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }],
     totalCalories: 872, servings: 8,
@@ -850,7 +850,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'lc2', name: 'Naleśniki ze skyru z owocami', category: 'Fit i Dieta', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/lc2.webp',
     instructions: '1. Skyr, jajka i mąkę owsianą wymieszaj w misce do uzyskania gładkiego ciasta; konsystencja powinna być podobna do ciasta naleśnikowego.\n2. Jeśli ciasto jest zbyt gęste, dodaj odrobinę mleka lub wody; odstaw na 5 minut.\n3. Patelnię z powłoką anti-stick rozgrzej na średnim ogniu — nie dodawaj tłuszczu, skyr w cieście wystarczy.\n4. Wlej niewielką ilość ciasta (mniej niż przy normalnych naleśnikach — te są grubsze) i rozprowadź okrągło.\n5. Smaż 2–3 minuty, aż brzegi będą suche i naleśnik zacznie odchodzić od patelni; ostrożnie odwróć i smaż 1–2 minuty.\n6. Nadzienie: skyr wymieszaj z miodem i wanilią; truskawki pokrój w plastry.\n7. Na każdy naleśnik nałóż łyżkę nadzienia skyrowego i kilka plasterków truskawek; zawiń i podawaj.',
     ingredients: [{ name: 'Skyr naturalny', amount: '300 g', calories: 159 }, { name: 'Jajka', amount: '2 szt', calories: 156 }, { name: 'Mąka owsiana', amount: '80 g', calories: 312 }, { name: 'Truskawki', amount: '150 g', calories: 48 }, { name: 'Mleko', amount: '50 ml', calories: 25 }, { name: 'Miód', amount: '1 łyżka', calories: 60 }],
     totalCalories: 760, servings: 2,
@@ -866,7 +866,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'lc4', name: 'Lody bananowe jednoskladnikowe', category: 'Fit i Dieta', time: '5 min + 2 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/lc4.webp',
     instructions: '1. Banany użyj dojrzałych z żółto-brązową skórką — są słodsze i kremowe po zamrożeniu.\n2. Obierz banany i pokrój w plastry grubości 2 cm; rozłóż w jednej warstwie na blasze wyłożonej papierem.\n3. Wstaw do zamrażarki na co najmniej 2 godziny (najlepiej na całą noc) — muszą być twarde jak kamień.\n4. Zamrożone kawałki banana wrzuć do mocnego blendera lub food processora; blenduj na najwyższych obrotach.\n5. Na początku masa będzie grudkowata — nie dodawaj płynu; po 2–3 minutach blendowania zmieni się w gładką, kremową masę podobną do lodów.\n6. Opcjonalnie dodaj masło orzechowe lub kakao i zblenduj jeszcze 30 sekund.\n7. Podawaj od razu (konsystencja miękkich lodów) lub przełóż do pojemnika i zamroź 30 minut dla twardszej konsystencji.',
     ingredients: [{ name: 'Banany dojrzałe', amount: '4 szt', calories: 420 }, { name: 'Masło orzechowe', amount: '1 łyżka', calories: 95 }],
     totalCalories: 515, servings: 2,
@@ -882,7 +882,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'lc6', name: 'Overnight oats z mango', category: 'Fit i Dieta', time: '5 min + noc',
-    thumbnail: 'https://images.unsplash.com/photo-1517673132405-a56a62b18caf?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/lc6.webp',
     instructions: '1. Do słoika lub miseczki wsyp płatki owsiane górskie (nie instant — mają lepszą konsystencję po namoczeniu).\n2. Dodaj nasiona chia, miód i ekstrakt waniliowy lub ziarenka wanilii.\n3. Wlej mleko migdałowe (lub inne mleko roślinne) — proporcja ok. 1:1,5 (owsiane:mleko).\n4. Wszystko dokładnie wymieszaj by nasiona chia nie osiadły w grudkach.\n5. Zamknij słoik lub przykryj folią; wstaw do lodówki na całą noc (min. 6 godzin).\n6. Rano sprawdź konsystencję — może być potrzebne dolanie odrobiny mleka i wymieszanie.\n7. Mango pokrój w kostkę; wyłóż na wierzch overnight oats razem z wiórkami kokosowymi i opcjonalnie orzechami.',
     ingredients: [{ name: 'Płatki owsiane', amount: '80 g', calories: 311 }, { name: 'Mleko migdałowe', amount: '200 ml', calories: 52 }, { name: 'Mango', amount: '150 g', calories: 90 }, { name: 'Nasiona chia', amount: '2 łyżki', calories: 116 }, { name: 'Miód', amount: '1 łyżka', calories: 60 }, { name: 'Orzechy', amount: '20 g', calories: 128 }],
     totalCalories: 757, servings: 1,
@@ -890,7 +890,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'lc7', name: 'Brownie z czarnej fasoli', category: 'Fit i Dieta', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/lc7.webp',
     instructions: '1. Piekarnik nagrzej do 175°C; formę kwadratową lub prostokątną (20 x 20 cm) wysmaruj olejem i wyłóż papierem.\n2. Fasolę czarną z puszki dokładnie opłucz i odcedź; osusz papierowym ręcznikiem.\n3. Fasolę zblenduj na gładką pastę bez grudek — jest to baza zamiast mąki.\n4. Do zblendowanej fasoli dodaj kakao ciemne (40 g), jajka, miód, olej kokosowy roztopiony i proszek do pieczenia; zblenduj lub wymieszaj mikserem.\n5. Ciasto powinno być gęste i błyszczące; opcjonalnie dodaj kawałki ciemnej czekolady i wymieszaj łyżką.\n6. Przelej do formy i wyrównaj; piecz w 175°C przez 25 minut — patyczek wbity w środek powinien mieć kilka wilgotnych okruszków.\n7. Zostaw do całkowitego ostygnięcia przed krojeniem — warm brownie jest zbyt kruche; posyp kakao lub cukrem pudrem.',
     ingredients: [{ name: 'Fasola czarna z puszki', amount: '400 g', calories: 416 }, { name: 'Kakao', amount: '40 g', calories: 140 }, { name: 'Miód', amount: '80 g', calories: 243 }, { name: 'Jajka', amount: '3 szt', calories: 234 }, { name: 'Olej kokosowy', amount: '2 łyżki', calories: 240 }],
     totalCalories: 1273, servings: 9,
@@ -898,7 +898,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'lc8', name: 'Zupa krem z cukinii ze skyrem', category: 'Fit i Dieta', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/lc8.webp',
     instructions: '1. Cebulę posiekaj i zeszklij na oliwie w garnku przez 5 minut; dodaj posiekany czosnek i smaż 1 minutę.\n2. Cukinię pokrój w plastry grubości 1 cm; dodaj do garnka i smaż razem 3 minuty.\n3. Wlej bulion warzywny (500 ml) i zagotuj; gotuj na małym ogniu przez 15 minut aż cukinia będzie bardzo miękka.\n4. Zblenduj zupę na całkowicie gładki krem blenderem zanurzeniowym lub stacjonarnym.\n5. Skyr naturalny zahartuj ciepłą zupą (wlej łyżkę zupy do skyru, wymieszaj) i dodaj do garnka; wymieszaj dokładnie.\n6. Dopraw gałką muszkatołową (świeżo starta daje najlepszy smak), solą i białym pieprzem.\n7. Podgrzej delikatnie — nie gotuj ze skyrem by się nie rozwarstwiła; podawaj z grzankami i świeżą natką.',
     ingredients: [{ name: 'Cukinia', amount: '600 g', calories: 102 }, { name: 'Skyr naturalny', amount: '150 g', calories: 80 }, { name: 'Bulion warzywny', amount: '500 ml', calories: 30 }, { name: 'Czosnek', amount: '2 ząbki', calories: 10 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 547, servings: 3,
@@ -906,7 +906,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'lc9', name: 'Sałatka z papają i krewetkami', category: 'Fit i Dieta', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/lc9.webp',
     instructions: '1. Krewetki obierz i dezynweinuj; obsmaż na oliwie z czosnkiem przez 2–3 minuty aż zmienią kolor na różowy i zawinęły się; odstaw do ostygnięcia.\n2. Papają obierz, usuń pestki (łyżką) i pokrój miąższ w kostkę 2 cm.\n3. Awokado obierz i pokrój w kostkę; natychmiast skrop sokiem z limonki by nie czerniało.\n4. Rukolę umyj i osusz; jeśli liście są duże, grubo porwij.\n5. Dressing: sok z limonki, oliwa (2 łyżki), sól i pieprz; wymieszaj widelcem na emulsję.\n6. Na talerzu ułóż rukolę, na niej papają, awokado i krewetki; polej dressingiem.\n7. Posyp świeżą kolendrą (lub pietruszką, jeśli nie lubisz kolendry) i opcjonalnie startą skórką z limonki.',
     ingredients: [{ name: 'Krewetki', amount: '200 g', calories: 190 }, { name: 'Papaja', amount: '300 g', calories: 117 }, { name: 'Rukola', amount: '80 g', calories: 20 }, { name: 'Awokado', amount: '0,5 szt', calories: 120 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 702, servings: 2,
@@ -922,7 +922,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'lc11', name: 'Tortilla z tuńczykiem i warzywami', category: 'Fit i Dieta', time: '10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/lc11.webp',
     instructions: '1. Tuńczyka z puszki (w wodzie) dokładnie odcedź i rozdrobnij widelcem na kawałki.\n2. Wymieszaj tuńczyka z jogurtem greckim (łatwiejszy zamiennik majonezu — mniej kalorii), musztardą diżońską i drobno posiekaną cebulą lub szczypiorkiem.\n3. Dopraw solą, pieprzem i sokiem z cytryny; pasta powinna być kremowa.\n4. Tortillę razową podgrzej przez 15 sekund w mikrofalówce — ciepła jest elastyczniejsza.\n5. Na środku tortilli rozsmaruj pastę tuńczykową; ułóż liść sałaty, plasterki pomidora i ogórka.\n6. Zawiń tortillę ciasno, podwijając boki — jak burrito.\n7. Pokrój na pół ukośnie i podawaj od razu lub owiń w papier śniadaniowy do zabrania na wynos.',
     ingredients: [{ name: 'Tuńczyk w wodzie', amount: '160 g', calories: 186 }, { name: 'Tortilla razowa', amount: '1 szt', calories: 150 }, { name: 'Jogurt grecki 0%', amount: '50 g', calories: 29 }, { name: 'Sałata, pomidor, ogórek', amount: '100 g', calories: 20 }, { name: 'Cebula', amount: '1/4 szt', calories: 10 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Musztarda', amount: '1 łyżka', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 427, servings: 1,
@@ -930,7 +930,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'lc12', name: 'Pieczone jabłka z cynamonem i skyrem', category: 'Fit i Dieta', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1568571780765-9276ac8b75a2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/lc12.webp',
     instructions: '1. Piekarnik nagrzej do 180°C; naczynie żaroodporne lub blachę z papierem przygotuj.\n2. Jabłka umyj; używając wydrążacza lub nożyka, wyjmij gniazda nasienne z góry nie przekrajając jabłka na wylot — stwórz kieszonkę.\n3. Nadzienie: orzechy włoskie grubo posiekaj; wymieszaj z rodzynkami (namoczonymi w ciepłej wodzie 10 min), miodem, cynamonem i odrobiną masła.\n4. Nadzień każde jabłko farszem, delikatnie ubijając łyżeczką.\n5. Ułóż jabłka w naczyniu; do dna wlej odrobinę wody lub soku jabłkowego (zapobiegnie przypaleniu).\n6. Piecz w 180°C przez 20–25 minut — jabłka powinny być miękkie, ale trzymać kształt; zbyt długo pieczone rozkiszają się.\n7. Podawaj letnie z łyżką zimnego skyru naturalnego lub lodami waniliowymi; posyp cynamonem.',
     ingredients: [{ name: 'Jabłka', amount: '4 szt', calories: 288 }, { name: 'Skyr naturalny', amount: '200 g', calories: 106 }, { name: 'Orzechy włoskie', amount: '30 g', calories: 196 }, { name: 'Miód', amount: '2 łyżeczki', calories: 43 }, { name: 'Masło', amount: '10 g', calories: 72 }, { name: 'Rodzynki', amount: '50 g', calories: 150 }],
     totalCalories: 855, servings: 4,
@@ -948,7 +948,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'z13', name: 'Krem z pieczonych pomidorów', category: 'Zupy', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/z13.webp',
     instructions: '1. Pomidory przekrój na pół, cebulę na ćwiartki; czosnek zostaw w łupinach — tak pieczony będzie słodki i łagodny.\n2. Ułóż warzywa na blasze z papierem, skrop oliwą, posyp solą i pieprzem.\n3. Piecz w 200°C przez 30–35 minut, aż pomidory będą miękkie i lekko przyrumienione na krawędziach — to karmelizowanie daje głęboki smak.\n4. Z upieczonego czosnku wyciśnij miąższ; przełóż razem z pomidorami i cebulą do blendera.\n5. Dodaj ciepły bulion warzywny (400 ml) i zblenduj na gładką, jedwabistą masę.\n6. Przelej przez sito jeśli chcesz całkowicie gładkiej zupy; dopraw bazylią, solą, pieprzem i odrobiną cukru.\n7. Podgrzej i podawaj z grzankami czosnkowymi, skropioną oliwą i listkami świeżej bazylii.',
     ingredients: [{ name: 'Pomidory', amount: '1 kg', calories: 180 }, { name: 'Czosnek', amount: '4 ząbki', calories: 20 }, { name: 'Bazylia', amount: '20 g', calories: 8 }, { name: 'Bulion warzywny', amount: '400 ml', calories: 24 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Cukier', amount: '1 łyżeczka', calories: 20 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 572, servings: 3,
@@ -974,7 +974,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   // ── WIĘCEJ DAŃ GŁÓWNYCH ───────────────────────────────────────────────────
   {
     id: 'd31', name: 'Żeberka w miodzie i czosnku', category: 'Dania główne', time: '2 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/d31.webp',
     instructions: '1. Żeberka podziel na porcje po 2–3 żeberka; natrzyj solą i pieprzem z obu stron; odczekaj 15 minut.\n2. Marynatę przygotuj: miód, sos sojowy, przeciśnięty czosnek, musztardę i łyżkę oleju wymieszaj dokładnie.\n3. Żeberka ułóż w głębokim naczyniu żaroodpornym; polej marynatą z obu stron, masuj przez chwilę by wnikała.\n4. Przykryj folią aluminiową i wstaw do lodówki na min. 2 godziny (lub na całą noc).\n5. Piecz w 160°C pod folią przez 90 minut — wolne pieczenie sprawi, że mięso będzie miękkie i odchodzić od kości.\n6. Zdejmij folię; polej żeberka wytopionym sosem z dna naczynia; zwiększ temperaturę do 200°C.\n7. Piecz bez folii kolejne 20–25 minut, glazurując co 5 minut — glazura powinna być błyszcząca i karmelizowana; podawaj z chlebem i surówką.',
     ingredients: [{ name: 'Żeberka wieprzowe', amount: '1 kg', calories: 2500 }, { name: 'Miód', amount: '4 łyżki', calories: 256 }, { name: 'Sos sojowy', amount: '4 łyżki', calories: 40 }, { name: 'Czosnek', amount: '4 ząbki', calories: 20 }, { name: 'Olej', amount: '1 łyżka', calories: 120 }, { name: 'Musztarda', amount: '1 łyżka', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2951, servings: 4,
@@ -990,7 +990,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'd17', name: 'Zrazy wieprzowe z kaszą gryczaną', category: 'Dania główne', time: '1,5 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/d17.webp',
     instructions: '1. Schab pokrój na plastry grubości 1,5 cm i rozbij tłuczkiem do grubości ok. 5 mm.\n2. Każdy plaster posmaruj musztardą; połóż pasek boczku wędzonego, plasterek ogórka kiszonego i cebulę w piórach.\n3. Zawiń ciasno w rulon od krótszego boku; spiń wykałaczkami lub sznurkiem kuchennym.\n4. Obtocz zrazy w mące i obsmaż ze wszystkich stron na rozgrzanym oleju na rumiano — ok. 5–6 minut łącznie.\n5. Zrazy przełóż do garnka; na patelni zeszklij cebulę i marchew, dodaj do garnka.\n6. Zalej wywarem lub wodą (ok. 400 ml), dodaj liść laurowy i ziele angielskie; duś pod przykryciem 60 minut.\n7. Sos przecedź i zagęść mąką rozkłóconą z wodą; kaszę gryczaną ugotuj; podawaj zrazy z kaszą i sosem.',
     ingredients: [{ name: 'Schab wieprzowy', amount: '600 g', calories: 1092 }, { name: 'Ogórek kiszony', amount: '3 szt', calories: 45 }, { name: 'Boczek', amount: '100 g', calories: 300 }, { name: 'Kasza gryczana', amount: '200 g', calories: 686 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Marchew', amount: '2 szt', calories: 50 }, { name: 'Mąka pszenna', amount: '3 łyżki', calories: 109 }, { name: 'Olej', amount: '2 łyżki', calories: 240 }, { name: 'Musztarda', amount: '1 łyżka', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2617, servings: 4,
@@ -998,7 +998,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'd18', name: 'Pstrąg z piekarnika z ziołami', category: 'Dania główne', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/d18.webp',
     instructions: '1. Pstrąga wyczyść i wypłucz w zimnej wodzie; osusz papierowym ręcznikiem wewnątrz i na zewnątrz.\n2. Na skórze zrób 2–3 ukośne nacięcia po każdej stronie — przyspieszy to pieczenie i umożliwi lepsze doprawienie.\n3. Wnętrze ryby dopraw solą i pieprzem; wstaw kilka plasterków cytryny, gałązki rozmarynu i tymianku.\n4. Zewnętrzną skórę natrzyj oliwą, solą i pieprzem.\n5. Ryby ułóż w naczyniu żaroodpornym lub na blasze z papierem; polej resztą oliwy.\n6. Piecz w piekarniku nagrzanym do 180°C przez 22–25 minut — ryba jest gotowa gdy miąższ odchodzi od kości i jest nieprzezroczysty.\n7. Podawaj od razu z plasterkami cytryny, gotowanymi ziemniakami i sałatą; polej sokami z pieczenia.',
     ingredients: [{ name: 'Pstrąg', amount: '2 szt', calories: 600 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Rozmaryn', amount: '3 gałązki', calories: 5 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Ziemniaki', amount: '600 g', calories: 462 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1324, servings: 2,
@@ -1014,7 +1014,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'd20', name: 'Kaczka pieczona z jabłkami', category: 'Dania główne', time: '2,5 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/d20.webp',
     instructions: '1. Kaczkę umyj i osusz dokładnie papierowym ręcznikiem — wewnątrz i zewnątrz; sucha skóra = chrupiąca skórka.\n2. Natrzyj kaczkę solą (obficie — w środku i zewnątrz), pieprzem i roztartym majerankiem.\n3. Jabłka pokrój w ćwiartki, cebulę w ćwiartki; nadzień kaczkę jabłkami, cebulą i gałązką tymianku; spnij wykałaczkami lub zwiąż nóżki.\n4. Ułóż kaczkę piersią do góry w głębokim naczyniu żaroodpornym; piecz w 160°C (termoobieg) przez pierwsze 30 minut.\n5. Zmniejsz temp do 150°C i piecz dalsze 1,5 godziny podlewając wytopionym tłuszczem co 30 minut.\n6. Na ostatnie 20 minut zwiększ temp do 200°C by skórka stała się chrupiąca i złota.\n7. Odstaw 10–15 minut przed krojeniem; podawaj z pieczonymi jabłkami, kluską śląską lub kaszą; polej sosem z pieczenia odtłuszczonym.',
     ingredients: [{ name: 'Kaczka', amount: '1,5 kg', calories: 3300 }, { name: 'Jabłka', amount: '4 szt', calories: 288 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Majeranek', amount: '1 łyżka', calories: 10 }, { name: 'Kasza', amount: '150 g', calories: 520 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 4198, servings: 6,
@@ -1024,7 +1024,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   // ── WIĘCEJ ŚNIADAŃ ────────────────────────────────────────────────────────
   {
     id: 's10', name: 'Grzanki francuskie z owocami', category: 'Śniadania', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/s10.webp',
     instructions: '1. W płytkim talerzu lub misce rozkłóć jajka z mlekiem, cukrem waniliowym i szczyptą cynamonu do jednolitej masy.\n2. Chleb tostowy (lub brioche, bagietka) pokrój na grube plastry — gruby chleb wchłania więcej masy i jest bardziej kremowy w środku.\n3. Każdą kromkę maczaj w masie jajecznej przez 30 sekund z każdej strony, by dobrze nasiąkła.\n4. Na patelni rozgrzej masło na średnim ogniu — masło powinno się pienić, ale nie brązowieć.\n5. Smaż maczane kromki po 3 minuty z każdej strony do złotobrązowego koloru.\n6. Truskawki lub inne owoce umyj i pokrój; opcjonalnie podsmaż 1 minutę z łyżeczką cukru.\n7. Podawaj grzanki gorące z owocami, syropem klonowym i opcjonalnie bitą śmietaną lub cukrem pudrem.',
     ingredients: [{ name: 'Chleb tostowy', amount: '4 kromki', calories: 348 }, { name: 'Jajka', amount: '2 szt', calories: 156 }, { name: 'Mleko', amount: '100 ml', calories: 50 }, { name: 'Truskawki', amount: '150 g', calories: 48 }, { name: 'Masło', amount: '30 g', calories: 215 }, { name: 'Cukier', amount: '1 łyżka', calories: 50 }],
     totalCalories: 867, servings: 2,
@@ -1032,7 +1032,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 's11', name: 'Kasza manna z malinami', category: 'Śniadania', time: '10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1517673132405-a56a62b18caf?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/s11.webp',
     instructions: '1. Mleko wlej do rondelka z grubym dnem; dodaj cukier i szczyptę soli.\n2. Podgrzewaj na średnim ogniu mieszając, aż mleko się zagotuje.\n3. Zmniejsz ogień do małego; kaszę mannę wsypuj cienkim strumieniem cały czas mieszając trzepaczką — zapobiega tworzeniu się grudek.\n4. Gotuj na małym ogniu przez 5 minut, stale mieszając — kasza będzie stopniowo gęstniała.\n5. Jeśli kasza jest zbyt gęsta, dolej odrobinę mleka i wymieszaj; zdejmij z ognia gdy osiągnie pożądaną kremową konsystencję.\n6. Przelej do miseczek; na wierzch każdej porcji połóż łyżeczkę masła — roztopi się i nada połysk.\n7. Ułóż maliny lub inne owoce na wierzchu; opcjonalnie posyp cukrem waniliowym lub skrop miodem.',
     ingredients: [{ name: 'Kasza manna', amount: '100 g', calories: 360 }, { name: 'Mleko', amount: '500 ml', calories: 250 }, { name: 'Maliny', amount: '150 g', calories: 78 }, { name: 'Masło', amount: '15 g', calories: 108 }, { name: 'Cukier', amount: '2 łyżki', calories: 100 }, { name: 'Miód', amount: '1 łyżka', calories: 60 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 956, servings: 2,
@@ -1040,7 +1040,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 's12', name: 'Szakszuka z warzywami', category: 'Śniadania', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/s12.webp',
     instructions: '1. Cebulę pokrój w piórka, paprykę w paski — podsmaż na oliwie w głębokiej patelni przez 5–7 minut na średnim ogniu.\n2. Dodaj posiekany czosnek (2 ząbki) i smaż 1 minutę; dopraw słodką papryką i kminkiem.\n3. Wrzuć pomidory z puszki (krojone); rozgnieć łyżką na gruby sos; gotuj 8–10 minut na małym ogniu aż sos zgęstnieje.\n4. Dopraw solą, pieprzem i ewentualnie szczyptą cukru; sos powinien być gęsty i aromatyczny.\n5. W sosie zrób łyżką 4 głębokie wgłębienia; do każdego ostrożnie wbij jajko.\n6. Przykryj pokrywką i gotuj na małym ogniu przez 4–6 minut — białka powinny być ścięte, żółtka runnery.\n7. Posyp posiekaną kolendrą lub pietruszką; podawaj prosto z patelni z pieczywem do maczania.',
     ingredients: [{ name: 'Jajka', amount: '4 szt', calories: 312 }, { name: 'Pomidory z puszki', amount: '400 g', calories: 80 }, { name: 'Papryka', amount: '2 szt', calories: 74 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Cukier', amount: '1 łyżeczka', calories: 20 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 781, servings: 2,
@@ -1058,7 +1058,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'z17', name: 'Zupa ziemniaczana z kiełbasą', category: 'Zupy', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1547592180-85f173990554?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/z17.webp',
     instructions: '1. Kiełbasę wiejską pokrój w plastry 1 cm; cebulę pokrój w kostkę i podsmaż razem na oleju przez 7–8 minut na złoto.\n2. Ziemniaki obierz i pokrój w kostkę 2 cm; marchew i pietruszkę pokrój w plastry.\n3. Do garnka z kiełbasą i cebulą dodaj ziemniaki, marchew i pietruszkę; wlej bulion (800 ml).\n4. Zagotuj i gotuj na małym ogniu przez 25 minut, aż ziemniaki będą w pełni miękkie.\n5. Dopraw majerankiem (1 łyżka), solą i pieprzem; opcjonalnie dodaj liść laurowy i ziele angielskie.\n6. Jeśli chcesz gęstszej zupy, rozgnieć kilka kawałków ziemniaków łyżką przy ściance garnka.\n7. Podawaj w głębokich talerzach posypaną koperkiem i z chlebem żytnim.',
     ingredients: [{ name: 'Ziemniaki', amount: '600 g', calories: 462 }, { name: 'Kiełbasa wiejska', amount: '200 g', calories: 460 }, { name: 'Marchew', amount: '2 szt', calories: 50 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Olej', amount: '2 łyżki', calories: 240 }, { name: 'Bulion', amount: '800 ml', calories: 96 }, { name: 'Pietruszka (korzeń)', amount: '1 szt', calories: 55 }, { name: 'Koperek', amount: 'pęczek', calories: 6 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1409, servings: 4,
@@ -1098,7 +1098,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'z22', name: 'Zupa botwinkowa z jajkiem', category: 'Zupy', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/z22.webp',
     instructions: '1. Botwinę (burak z liśćmi) dokładnie umyj; łodygi pokrój w kawałki 2 cm, liście posiekaj grubo.\n2. W garnku zagotuj wywar warzywny lub osoloną wodę (1,2 l); wrzuć pokrojone łodygi botwiny.\n3. Ziemniaki obierz i pokrój w kostkę; dodaj do garnka z łodygami i gotuj 15 minut.\n4. Dodaj liście botwiny i gotuj kolejne 8–10 minut — liście szybko miękną.\n5. Śmietanę zahartuj ciepłą zupą i dodaj do garnka; wymieszaj.\n6. Dopraw sokiem z cytryny (2 łyżki), solą, odrobiną cukru i pieprzem — zupa powinna być lekko kwaśno-słodka.\n7. Jajka ugotuj na twardo; podawaj zupę z połówkami jajek i pieczywem; opcjonalnie posyp koperkiem.',
     ingredients: [{ name: 'Botwina (burak z liśćmi)', amount: '500 g', calories: 150 }, { name: 'Ziemniaki', amount: '300 g', calories: 231 }, { name: 'Śmietana', amount: '150 ml', calories: 285 }, { name: 'Jajka', amount: '4 szt', calories: 312 }, { name: 'Cukier', amount: '1 łyżeczka', calories: 20 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1015, servings: 4,
@@ -1106,7 +1106,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'z23', name: 'Zupa cebulowa domowa', category: 'Zupy', time: '55 min',
-    thumbnail: 'https://images.unsplash.com/photo-1547592180-85f173990554?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/z23.webp',
     instructions: '1. Cebulę (800 g) pokrój w cienkie piórka; na dużej patelni lub w garnku roztop masło na średnim ogniu.\n2. Dodaj cebulę z szczyptą soli; smaż mieszając przez pierwszych 10 minut, następnie zmniejsz ogień i smaż kolejne 25 minut aż cebula będzie intensywnie złoto-brązowa — to karmelizacja.\n3. Posyp cebulę mąką (1 łyżka), wymieszaj i smaż 2 minuty.\n4. Wlej bulion wołowy (1 l), dodaj liść laurowy, gałązkę tymianku i pieprz; zagotuj i gotuj 15 minut.\n5. Dopraw solą; usuń liść laurowy i tymianek.\n6. Chleb pokrój na grube plastry i opiecz; posyp tartym serem żółtym lub gruyerem.\n7. Przelej zupę do żaroodpornych miseczek; połóż na wierzchu grzankę z serem; wstaw pod grill lub do piekarnika z funkcją grill na 4–5 minut do roztopienia sera.',
     ingredients: [{ name: 'Cebula', amount: '800 g', calories: 320 }, { name: 'Masło', amount: '50 g', calories: 358 }, { name: 'Bulion wołowy', amount: '1 l', calories: 80 }, { name: 'Chleb na grzanki', amount: '4 kromki', calories: 320 }, { name: 'Mąka pszenna', amount: '1 łyżka', calories: 36 }, { name: 'Ser żółty', amount: '100 g', calories: 356 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1470, servings: 4,
@@ -1116,7 +1116,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   // ── NOWE DANIA GŁÓWNE (d21–d30) ──────────────────────────────────────────
   {
     id: 'd21', name: 'Schab duszony w sosie własnym', category: 'Dania główne', time: '1,5 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/d21.webp',
     instructions: '1. Schab pokrój na plastry grubości 2 cm; rozbij lekko tłuczkiem; dopraw solą, pieprzem i majerankiem.\n2. Na rozgrzanej patelni z olejem obsmaż plastry schabu ze wszystkich stron na złotobrązowy kolor — ok. 2–3 minuty na stronę.\n3. Obsmażone mięso przełóż do głębokiego garnka; na tej samej patelni zeszklij cebulę pokrojoną w kostkę.\n4. Dodaj posiekany czosnek, liść laurowy i ziele angielskie; zalej bulionem (400 ml); zagotuj.\n5. Wlej sos do garnka z mięsem; duś pod przykryciem na małym ogniu przez godzinę — mięso musi być bardzo miękkie.\n6. Mąkę rozrób w zimnej wodzie (2 łyżki mąki na 4 łyżki wody); wlej do sosu, ciągle mieszając; gotuj 5 minut aż sos zgęstnieje.\n7. Dopraw do smaku; podawaj z gotowanymi ziemniakami, kapustą zasmażaną lub kiszoną i surówką.',
     ingredients: [{ name: 'Schab wieprzowy', amount: '800 g', calories: 1440 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Bulion', amount: '400 ml', calories: 30 }, { name: 'Mąka pszenna', amount: '2 łyżki', calories: 70 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Ziemniaki', amount: '600 g', calories: 462 }, { name: 'Olej', amount: '2 łyżki', calories: 240 }, { name: 'Kapusta', amount: '500 g', calories: 125 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2462, servings: 4,
@@ -1124,7 +1124,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'd22', name: 'Wątróbka drobiowa z cebulą', category: 'Dania główne', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/d22.webp',
     instructions: '1. Wątróbkę oczyść z błon i żółtych plam; pokrój w plastry 1 cm; namocz w mleku przez 30 minut — mleko usuwa goryczkę.\n2. Cebulę pokrój w cienkie piórka; smaż na maśle na małym ogniu przez 15 minut do miękkości i złotego koloru.\n3. Namoczoną wątróbkę odcedź i osusz papierowym ręcznikiem; obtocz w mące.\n4. Na osobnej patelni rozgrzej masło do silnego pienienia; smaż wątróbkę 2–3 minuty z każdej strony na dużym ogniu.\n5. Wątróbka nie może być zbyt długo smażona — w środku powinna być lekko różowawa; przy przekrojeniu pojawi się wyraźna wilgoć.\n6. Połącz wątróbkę z karmelizowaną cebulą; dopraw solą, pieprzem i roztartym majerankiem.\n7. Podawaj natychmiast z ziemniakami purée, kasza gryczaną lub pieczywem; opcjonalnie polej sosem z patelni.',
     ingredients: [{ name: 'Wątróbka drobiowa', amount: '500 g', calories: 590 }, { name: 'Cebula', amount: '3 szt', calories: 120 }, { name: 'Masło', amount: '40 g', calories: 286 }, { name: 'Mąka pszenna', amount: '3 łyżki', calories: 105 }, { name: 'Ziemniaki', amount: '600 g', calories: 462 }, { name: 'Mleko', amount: '250 ml', calories: 125 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1688, servings: 3,
@@ -1148,7 +1148,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'd25', name: 'Roladki wieprzowe z farszem', category: 'Dania główne', time: '1,5 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/d25.webp',
     instructions: '1. Schab pokrój na grube plastry (2 cm) i rozbij tłuczkiem na jak najcieńsze płaty (ok. 3–4 mm) — łatwiej się zwijają.\n2. Jajka ugotuj na twardo, obierz i pokrój w ćwiartki wzdłużnie; ogórek kiszony pokrój w podłużne paski.\n3. Na każdy płat schabu posmaruj musztardę; połóż pasek boczku, ćwiartki jajka i pasek ogórka kiszonego.\n4. Zawiń ciasno w roladkę od krótszego boku; spiń 2–3 wykałaczkami lub sznurkiem kuchennym.\n5. Obtocz roladki w mące; obsmaż ze wszystkich stron na rozgrzanej patelni do rumianej skórki.\n6. Ułóż w naczyniu żaroodpornym; zalej ciepłym bulionem (300 ml) i opcjonalnie 100 ml czerwonego wina; przykryj folią.\n7. Piecz w 180°C przez 50 minut; sos przecedź i zagęść; podawaj z kopytkami lub purée.',
     ingredients: [{ name: 'Schab wieprzowy', amount: '600 g', calories: 1080 }, { name: 'Jajka', amount: '3 szt', calories: 234 }, { name: 'Ogórek kiszony', amount: '2 szt', calories: 30 }, { name: 'Boczek wędzony', amount: '100 g', calories: 340 }, { name: 'Bulion', amount: '300 ml', calories: 36 }, { name: 'Wino', amount: '100 ml', calories: 85 }, { name: 'Musztarda', amount: '1 łyżka', calories: 15 }, { name: 'Mąka pszenna (do obtoczenia)', amount: '2 łyżki', calories: 69 }],
     totalCalories: 1889, servings: 4,
@@ -1156,7 +1156,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'd26', name: 'Pieczona kaczka z pomarańczą', category: 'Dania główne', time: '2,5 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/d26.webp',
     instructions: '1. Kaczkę umyj i dokładnie osusz — wewnątrz i zewnątrz; wilgoć na skórze uniemożliwia uzyskanie chrupkości.\n2. Natrzyj obficie solą morską, pieprzem i roztartym majerankiem — zarówno skórę jak i wnętrze jamy.\n3. Do wnętrza kaczki włóż plastry pomarańczy (1 pomarańcza przekrojona), ćwiartki cebuli i gałązkę tymianku; spnij wykałaczkami.\n4. Ułóż kaczkę piersią do góry w głębokim naczyniu żaroodpornym; piecz w 160°C (termoobieg) przez 2 godziny.\n5. Co 30 minut otwieraj piekarnik i polewaj kaczkę wytopionym tłuszczem — to kluczowe dla soczystości i smaku skórki.\n6. Na ostatnie 20 minut zwiększ temperaturę do 200°C — skórka powinna stać się intensywnie złota i chrupiąca.\n7. Sos: odcedź soki z pieczenia, odtłuść; dodaj świeżo wyciśnięty sok z 2 pomarańczy i 2 łyżki miodu; zagotuj i redukuj 5 minut; podawaj kaczkę z sosem i pieczonymi ziemniakami.',
     ingredients: [{ name: 'Kaczka', amount: '2 kg', calories: 4400 }, { name: 'Pomarańcza', amount: '3 szt', calories: 180 }, { name: 'Miód', amount: '2 łyżki', calories: 128 }, { name: 'Majeranek', amount: '2 łyżki', calories: 20 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Ziemniaki', amount: '600 g', calories: 462 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 5270, servings: 6,
@@ -1172,7 +1172,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'd28', name: 'Faszerowana papryka z kaszą', category: 'Dania główne', time: '1 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/d28.webp',
     instructions: '1. Papryki umyj; ostrym nożem utnij wierzchołki (zachowaj jako „czapeczki"); wydrąż gniazda nasienne i białe błony ze środka.\n2. Kaszę gryczaną opłucz i gotuj w osolonej wodzie przez 12 minut — powinna być al dente, bo jeszcze będzie się piekła; odcedź i ostudź.\n3. Cebulę drobno posiekaj i zeszklij na oleju; dodaj mięso mielone i obsmaż na rumiano przez 8 minut, rozdrabniając widelcem.\n4. Mięso wymieszaj z kaszą, solą, pieprzem, majerankiem, słodką papryką i jajkiem — masa powinna być zwarta i dobrze doprawiona.\n5. Nadziewaj papryki farszem, ubijając łyżką; przykryj „czapeczkami".\n6. Ułóż w naczyniu żaroodpornym; wlej passatę pomidorową zmieszaną z 150 ml wody lub bulionu — płyn powinien sięgać do 1/3 wysokości papryk.\n7. Przykryj folią aluminiową i piecz w 180°C przez 45 minut; zdejmij folię i piecz kolejne 10 minut do zarumienienia; podawaj z pieczywem lub purée.',
     ingredients: [{ name: 'Papryka', amount: '6 szt', calories: 222 }, { name: 'Kasza gryczana', amount: '150 g', calories: 515 }, { name: 'Mięso mielone', amount: '400 g', calories: 680 }, { name: 'Passata pomidorowa', amount: '400 ml', calories: 140 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Jajko', amount: '1 szt', calories: 78 }, { name: 'Olej', amount: '2 łyżki', calories: 240 }, { name: 'Bulion', amount: '150 ml', calories: 18 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1973, servings: 4,
@@ -1188,7 +1188,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'd30', name: 'Ryż z kurczakiem po polsku', category: 'Dania główne', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/d30.webp',
     instructions: '1. Pierś z kurczaka pokrój w kostkę 2 cm; oprósz solą, pieprzem i szczyptą kurkumy.\n2. Na oleju na dużym ogniu obsmaż kurczaka przez 5–6 minut aż każdy kawałek będzie złoty; wyjmij i odłóż.\n3. Na tej samej patelni zeszklij cebulę pokrojoną w kostkę i paprykę w paski przez 5 minut na średnim ogniu.\n4. Dodaj ryż długoziarnisty (opłukany) i smaż razem z warzywami przez 2 minuty — ziarna powinny być pokryte tłuszczem.\n5. Wlej gorący bulion drobiowy w proporcji 2:1 do ryżu (ok. 600 ml); dodaj kurkumę (1 łyżeczka) dla złotego koloru; wymieszaj i zagotuj.\n6. Zmniejsz ogień do minimum; przykryj pokrywką i gotuj 15 minut — nie podnosić pokrywki!\n7. Wróć kurczaka do garnka; dodaj groszek i kukurydzę z puszki; przykryj i gotuj jeszcze 3 minuty; wymieszaj delikatnie i podawaj posypane natką pietruszki.',
     ingredients: [{ name: 'Pierś z kurczaka', amount: '400 g', calories: 660 }, { name: 'Ryż długoziarnisty', amount: '300 g', calories: 1080 }, { name: 'Papryka czerwona', amount: '1 szt', calories: 37 }, { name: 'Groszek z puszki', amount: '150 g', calories: 120 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Olej', amount: '2 łyżki', calories: 240 }, { name: 'Bulion', amount: '600 ml', calories: 72 }, { name: 'Kukurydza z puszki', amount: '150 g', calories: 120 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2414, servings: 4,
@@ -1198,7 +1198,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   // ── NOWE ŚNIADANIA (s13–s20) ─────────────────────────────────────────────
   {
     id: 's13', name: 'Jajka w koszulce na toście', category: 'Śniadania', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/s13.webp',
     instructions: '1. Do szerokiego rondelka wlej wodę (ok. 5 cm głębokości); dodaj łyżkę octu białego lub jabłkowego — ocet pomaga białku szybko się ścinać i utrzymać kształt.\n2. Doprowadź wodę do lekkiego wrzenia (drobne bąbelki); zmniejsz ogień do minimum — woda nie powinna intensywnie wrzeć.\n3. Jajko wbij do filiżanki lub miseczki; łyżką delikatnie rozkręć wodę w kółko tworząc wir; wlej jajko do środka wiru.\n4. Gotuj bez przykrycia przez 3–3,5 minuty — białko ma być całkowicie ścięte, żółtko pozostaje runnery.\n5. Jajko wyjmij łyżką cedzakową i odsącz na papierowym ręczniku; przytnij postrzępione końce białka.\n6. Chleb tostowy opiecz do złotego koloru; opcjonalnie posmaruj awokado lub masłem.\n7. Połóż jajko w koszulce na toście; dopraw gruboziarnistą solą, świeżo zmielonym pieprzem, skrop oliwą; udekoruj kiełkami i rzodkiewką pokrojoną w plasterki.',
     ingredients: [{ name: 'Jajko', amount: '1 szt', calories: 78 }, { name: 'Chleb tostowy', amount: '2 kromki', calories: 174 }, { name: 'Kiełki', amount: '30 g', calories: 15 }, { name: 'Oliwa z oliwek', amount: '1 łyżeczka', calories: 40 }, { name: 'Masło', amount: '5 g', calories: 36 }, { name: 'Ocet', amount: '1 łyżka', calories: 3 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 346, servings: 1,
@@ -1206,7 +1206,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 's14', name: 'Tosty francuskie z cynamonem', category: 'Śniadania', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/s14.webp',
     instructions: '1. W głębokim talerzu rozkłóć jajka z mlekiem, cukrem waniliowym (lub ekstraktem waniliowym), cynamonem i szczyptą soli do jednolitej, gładkiej masy.\n2. Chleb brioche lub tostowy pokrój na grube kromki (ok. 2 cm) — grubszy chleb jest bardziej kremowy w środku.\n3. Każdą kromkę maczaj w masie jajecznej przez 30–45 sekund z każdej strony, pozwalając jej dobrze nasiąknąć.\n4. Na patelni rozgrzej masło na średnim ogniu — masło powinno się pienić, ale nie brązowieć; opcjonalnie dodaj kroplę oleju by zapobiec przypaleniu.\n5. Smaż maczane kromki przez 3–4 minuty z każdej strony do intensywnie złotobrązowego koloru — nie spiesz się, zbyt duży ogień spali zewnętrz pozostawiając środek surowy.\n6. Owoce sezonowe umyj i pokrój; opcjonalnie podgrzej 1 minutę na patelni z łyżeczką cukru trzcinowego.\n7. Podawaj tosty gorące z owocami, syropem klonowym i opcjonalnie bitą śmietaną lub cukrem pudrem przesianym przez sitko.',
     ingredients: [{ name: 'Chleb tostowy', amount: '4 kromki', calories: 348 }, { name: 'Jajka', amount: '2 szt', calories: 156 }, { name: 'Mleko', amount: '80 ml', calories: 40 }, { name: 'Cynamon', amount: '1 łyżeczka', calories: 6 }, { name: 'Masło', amount: '30 g', calories: 215 }, { name: 'Cukier', amount: '1 łyżka', calories: 50 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 815, servings: 2,
@@ -1214,7 +1214,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 's15', name: 'Kasza manna z owocami', category: 'Śniadania', time: '10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1517673132405-a56a62b18caf?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/s15.webp',
     instructions: '1. Mleko wlej do rondelka z grubym dnem; dodaj cukier (1–2 łyżki do smaku) i szczyptę soli — sól wydobywa smak i redukuje mdły posmak kaszy.\n2. Podgrzewaj na średnim ogniu do zagotowania, mieszając od czasu do czasu by mleko nie przywarło do dna.\n3. Zmniejsz ogień do małego; kaszę mannę wsypuj cienkim strumieniem STALE mieszając trzepaczką — ten krok decyduje o braku grudek.\n4. Gotuj na małym ogniu przez 5 minut bez przerwy mieszając — kasza będzie stopniowo gęstniała; jeśli jest za gęsta, dolej łyżkę ciepłego mleka.\n5. Zdejmij z ognia gdy kasza ma kremową, gładką, ale nie lejącą konsystencję — przy staniu w miseczkach jeszcze trochę zgęstnieje.\n6. Przelej do miseczek; na środek każdej porcji połóż łyżeczkę masła — roztopi się tworząc apetyczne jeziorko.\n7. Ułóż sezonowe owoce (borówki, maliny, truskawki) na wierzchu; skrop miodem i opcjonalnie posyp odrobiną cynamonu.',
     ingredients: [{ name: 'Kasza manna', amount: '100 g', calories: 360 }, { name: 'Mleko', amount: '600 ml', calories: 300 }, { name: 'Borówki', amount: '100 g', calories: 57 }, { name: 'Miód', amount: '1 łyżka', calories: 60 }, { name: 'Masło', amount: '10 g', calories: 72 }, { name: 'Cukier', amount: '2 łyżki', calories: 100 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 949, servings: 2,
@@ -1222,7 +1222,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 's16', name: 'Budyń ryżowy z cynamonem', category: 'Śniadania', time: '35 min',
-    thumbnail: 'https://images.unsplash.com/photo-1517673400267-0251440c45dc?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/s16.webp',
     instructions: '1. Ryż okrągły opłucz kilkakrotnie w zimnej wodzie — usuwa to nadmiar skrobi i zapobiega nadmiernemu sklejaniu.\n2. Wlej mleko do rondelka z grubym dnem; wsyp ryż i łyżeczkę cukru; zagotuj na średnim ogniu mieszając.\n3. Zmniejsz ogień do minimum; gotuj 25 minut mieszając co 2–3 minuty — ważne, bo ryż lubi przywierać do dna; pokrywka uchylona.\n4. Po 15 minutach dodaj cukier waniliowy lub zeskrobany miąższ z laski wanilii oraz cynamon.\n5. Gotuj do momentu gdy ryż jest w pełni miękki a masa ma kremową, ale nie za gęstą konsystencję — przy styganiu jeszcze zgęstnieje.\n6. Zdejmij z ognia; opcjonalnie wmieszaj łyżkę masła dla połysku i kremowości.\n7. Podawaj ciepły lub zimny — posyp cynamonem i polej dżemem wiśniowym lub jagodowym; dla kontrastu dodaj kleks zimnej śmietany.',
     ingredients: [{ name: 'Ryż okrągły', amount: '150 g', calories: 525 }, { name: 'Mleko', amount: '700 ml', calories: 350 }, { name: 'Cukier', amount: '3 łyżki', calories: 150 }, { name: 'Cynamon', amount: '1 łyżeczka', calories: 6 }, { name: 'Masło', amount: '15 g', calories: 108 }, { name: 'Śmietana', amount: '3 łyżki', calories: 83 }],
     totalCalories: 1222, servings: 3,
@@ -1238,7 +1238,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 's18', name: 'Zapiekanka śniadaniowa z jajkami', category: 'Śniadania', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/s18.webp',
     instructions: '1. Piekarnik nagrzej do 190°C; naczynie żaroodporne (ok. 20×30 cm) posmaruj masłem lub olejem.\n2. Ziemniaki ugotowane obierz i pokrój w plasterki 5 mm; ułóż równomiernie na dnie naczynia jako pierwszą warstwę.\n3. Szynkę gotowaną pokrój w kostkę lub paski; paprykę w kostkę — rozsyp równomiernie po ziemniakach.\n4. W miseczce rozkłóć jajka ze śmietaną, szczyptą soli, pieprzem i opcjonalnie posiekanym szczypiorkiem; wylej na warzywa i szynkę.\n5. Posyp obficie startym serem żółtym — ser tworzy apetyczną, złocistą skórkę.\n6. Piecz w 190°C przez 20–25 minut — jajka muszą być całkowicie ścięte, a ser złotobrązowy i bulgoczący.\n7. Odczekaj 5 minut przed podaniem — zapiekanka nieco ostygnie i będzie łatwiejsza do krojenia; podawaj z pieczywem i pomidorami.',
     ingredients: [{ name: 'Jajka', amount: '4 szt', calories: 312 }, { name: 'Szynka gotowana', amount: '150 g', calories: 270 }, { name: 'Ser żółty', amount: '100 g', calories: 400 }, { name: 'Ziemniaki gotowane', amount: '300 g', calories: 231 }, { name: 'Masło', amount: '10 g', calories: 72 }, { name: 'Śmietana', amount: '100 ml', calories: 184 }, { name: 'Pomidory', amount: '400 g', calories: 72 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1541, servings: 3,
@@ -1254,7 +1254,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 's20', name: 'Müsli domowe z orzechami', category: 'Śniadania', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1517673400267-0251440c45dc?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/s20.webp',
     instructions: '1. Piekarnik nagrzej do 170°C; blachę wyłóż papierem do pieczenia.\n2. W dużej misce wymieszaj płatki owsiane z grubo posiekanymi orzechami, migdałami, wiórkami kokosowymi i siemieniem lnianym.\n3. W małym rondelku roztop olej kokosowy z miodem na małym ogniu (lub podgrzej 30 sekund w mikrofalówce); dodaj szczyptę soli i opcjonalnie cynamonu.\n4. Wylej mieszaninę miodu na płatki i dokładnie wymieszaj by każdy element był pokryty — to gwarantuje równomierne przypieczenie.\n5. Rozłóż równomiernie na blasze warstwą ok. 1 cm — zbyt gęsta warstwa nie chrupie dobrze.\n6. Piecz 15 minut; w połowie (po 7–8 min) dokładnie przemieszaj by granola piekła się równomiernie.\n7. Ostudź całkowicie na blasze — granola wygląda miękka po wyjęciu ale stwardnieje przy stygnięciu; przechowuj w szczelnym słoiku; podawaj z jogurtem naturalnym i owocami.',
     ingredients: [{ name: 'Płatki owsiane', amount: '200 g', calories: 778 }, { name: 'Orzechy mieszane', amount: '80 g', calories: 520 }, { name: 'Miód', amount: '3 łyżki', calories: 180 }, { name: 'Wiórki kokosowe', amount: '30 g', calories: 195 }, { name: 'Olej kokosowy', amount: '2 łyżki', calories: 240 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 1913, servings: 6,
@@ -1272,7 +1272,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sa8', name: 'Sałatka z kaszą gryczaną', category: 'Sałatki', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sa8.webp',
     instructions: '1. Kaszę gryczaną opłucz w zimnej wodzie; ugotuj w osolonej wodzie przez 12–15 minut do miękkości; odcedź i rozłóż na talerzu lub blasze by całkowicie ostygła — ciepła kasza robi wodnistą sałatkę.\n2. Pestki dyni upraż na suchej patelni przez 3–4 minuty mieszając aż lekko zbrązowieją — uważaj, bo szybko się palą.\n3. Przygotuj dressing: w miseczce wymieszaj 3 łyżki oliwy, sok z połowy cytryny, łyżeczkę miodu i łyżeczkę musztardy; dopraw solą i pieprzem.\n4. Pomidorki cherry przekrój na pół; ogórek pokrój w ćwierćplasterki; cebulę czerwoną w cienkie piórka.\n5. W dużej misce połącz ostygniętą kaszę, pomidorki, ogórek i cebulę; polej dressingiem i wymieszaj.\n6. Dodaj rukolę i delikatnie wymieszaj — rukola szybko więdnie od ciepła, więc kasza musi być zimna.\n7. Przełóż na talerze; posyp uprażonymi pestkami dyni; opcjonalnie pokrusz fetę lub dodaj grillowanego kurczaka.',
     ingredients: [{ name: 'Kasza gryczana', amount: '150 g', calories: 515 }, { name: 'Rukola', amount: '60 g', calories: 15 }, { name: 'Pomidorki cherry', amount: '150 g', calories: 27 }, { name: 'Pestki dyni', amount: '30 g', calories: 165 }, { name: 'Cebula czerwona', amount: '1 szt', calories: 40 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Miód', amount: '1 łyżeczka', calories: 21 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Musztarda', amount: '1 łyżka', calories: 15 }, { name: 'Ogórek', amount: '1 szt', calories: 23 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1078, servings: 3,
@@ -1304,7 +1304,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sa12', name: 'Sałatka z buraka i fety', category: 'Sałatki', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sa12.webp',
     instructions: '1. Buraki ugotuj w łupinach do miękkości (ok. 40–50 minut) lub upiecz w folii aluminiowej w 200°C przez 60 minut — pieczenie daje głębszy, słodszy smak.\n2. Ostudzone buraki obierz (w rękawiczkach by nie farbowały rąk); pokrój w kostkę 2 cm lub w plasterki — jak wolisz.\n3. Orzechy włoskie grubo posiekaj i podsusz przez 2–3 minuty na suchej patelni — uprażone mają intensywniejszy smak.\n4. Dressing: w miseczce wymieszaj 3 łyżki oliwy extra virgin, łyżkę octu balsamicznego lub jabłkowego, łyżeczkę miodu, szczyptę soli i pieprzu.\n5. Rukolę umyj i osusz; ułóż jako podstawę na talerzach lub w misie.\n6. Na rukolę ułóż kawałki buraków; pokrusz fetę ręcznie na nieregularne kawałki i rozłóż po wierzchu.\n7. Posyp uprażonymi orzechami; polej dressingiem tuż przed podaniem; opcjonalnie udekoruj kiełkami lub świeżą miętą.',
     ingredients: [{ name: 'Buraki ugotowane', amount: '400 g', calories: 172 }, { name: 'Ser feta', amount: '120 g', calories: 300 }, { name: 'Rukola', amount: '80 g', calories: 20 }, { name: 'Orzechy włoskie', amount: '40 g', calories: 261 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Miód', amount: '1 łyżeczka', calories: 21 }, { name: 'Ocet', amount: '1 łyżka', calories: 3 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1017, servings: 3,
@@ -1314,7 +1314,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   // ── NOWE MAKARONY (m6–m10) ───────────────────────────────────────────────
   {
     id: 'm6', name: 'Makaron z brokułem i czosnkiem', category: 'Makarony', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/m6.webp',
     instructions: '1. W dużym garnku zagotuj osoloną wodę; makaron spaghetti gotuj al dente wg wskazówek na opakowaniu — zachowaj 150 ml wody po gotowaniu makaronu.\n2. Brokuły podziel na małe różyczki; w osobnym garnku z osoloną wodą gotuj 5 minut — mają być al dente, nie rozgotowane.\n3. Na dużej patelni rozgrzej 4 łyżki oliwy na średnim ogniu; dodaj grubo pokrojony czosnek (4 ząbki) i suszone chili (1/2 łyżeczki) — smaż 1–2 minuty do pojawienia się aromatu, nie przyrumień.\n4. Dodaj ugotowane brokuły; widelcem lub łyżką rozgnieć połowę różyczek bezpośrednio na patelni — to zagęści sos i nada kremową konsystencję.\n5. Odcedź makaron (zachowaj wodę!) i dodaj do patelni z brokułami.\n6. Dodaj kilka łyżek wody po gotowaniu makaronu; wymieszaj energicznie na dużym ogniu przez 1–2 minuty — woda skrobiowa łączy sos.\n7. Skrop dodatkową oliwą, posyp startym parmezanem i płatkami chili; podawaj natychmiast.',
     ingredients: [{ name: 'Makaron spaghetti', amount: '400 g', calories: 1440 }, { name: 'Brokuły', amount: '400 g', calories: 136 }, { name: 'Czosnek', amount: '4 ząbki', calories: 20 }, { name: 'Parmezan', amount: '60 g', calories: 240 }, { name: 'Oliwa z oliwek', amount: '4 łyżki', calories: 480 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 2316, servings: 4,
@@ -1322,7 +1322,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'm7', name: 'Farfalle z pieczarkami i śmietaną', category: 'Makarony', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/m7.webp',
     instructions: '1. Makaron farfalle gotuj al dente w dużej ilości osolonej wody; zachowaj 100 ml wody po gotowaniu.\n2. Pieczarki pokrój w plastry 5 mm; cebulę pokrój w drobną kostkę; czosnek posiekaj.\n3. Na dużej patelni rozgrzej masło i olej na dużym ogniu; dodaj pieczarki JEDNĄ WARSTWĄ i nie mieszaj przez 2–3 minuty — muszą się zarumienić, nie gotować.\n4. Kiedy pieczarki zarumienią się z jednej strony, wymieszaj; dodaj cebulę i czosnek; smaż kolejne 3–4 minuty.\n5. Zmniejsz ogień; dodaj śmietanę (200 ml) i 100 ml bulionu; wymieszaj i gotuj 5 minut aż sos zgęstnieje.\n6. Dopraw tymiankiem, solą i pieprzem; dodaj odcedzony makaron i wymieszaj; polej wodą po makaronie jeśli sos jest zbyt gęsty.\n7. Podawaj posypany hojnie posiekaną natką pietruszki i opcjonalnie startym parmezanem.',
     ingredients: [{ name: 'Makaron farfalle', amount: '400 g', calories: 1440 }, { name: 'Pieczarki', amount: '500 g', calories: 125 }, { name: 'Śmietana 18%', amount: '200 ml', calories: 380 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Masło', amount: '30 g', calories: 215 }, { name: 'Olej', amount: '1 łyżka', calories: 120 }, { name: 'Bulion', amount: '100 ml', calories: 12 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2352, servings: 4,
@@ -1330,7 +1330,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'm8', name: 'Makaron z krewetkami i czosnkiem', category: 'Makarony', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/m8.webp',
     instructions: '1. Makaron linguine gotuj al dente w mocno osolonej wodzie; zachowaj 150 ml wody po gotowaniu.\n2. Krewetki obrane oprósz solą i pieprzem; osusz papierowym ręcznikiem — wilgotne nie będą się rumienić.\n3. Na dużej patelni rozgrzej 3 łyżki oliwy na dużym ogniu; dodaj pokrojony czosnek (4 ząbki) i smaż 30–60 sekund do pojawienia się aromatu.\n4. Dodaj krewetki na rozgrzaną patelnię JEDNĄ WARSTWĄ; smaż 1,5–2 minuty z każdej strony — krewetki są gotowe gdy zmienią kolor na różowy i się zrolują; nie przesmaż!\n5. Zmniejsz ogień; wlej białe wino (100 ml) i gotuj 1 minutę odparowując alkohol; dodaj sok z cytryny.\n6. Dodaj odcedzony makaron i 3–4 łyżki wody po gotowaniu; wymieszaj na patelni przez 1 minutę.\n7. Zdejmij z ognia; posyp obficie posiekaną natką pietruszki; skrop dodatkową oliwą; podawaj z klinem cytryny i chlebem do wycierania sosu.',
     ingredients: [{ name: 'Makaron linguine', amount: '400 g', calories: 1440 }, { name: 'Krewetki obrane', amount: '400 g', calories: 380 }, { name: 'Oliwa z oliwek', amount: '4 łyżki', calories: 480 }, { name: 'Czosnek', amount: '4 ząbki', calories: 20 }, { name: 'Wino', amount: '100 ml', calories: 85 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2427, servings: 4,
@@ -1338,7 +1338,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'm9', name: 'Tagliatelle w sosie serowym', category: 'Makarony', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/m9.webp',
     instructions: '1. Makaron tagliatelle gotuj al dente w dużej ilości osolonej wody; zachowaj 200 ml wody po gotowaniu — woda skrobiowa jest kluczem do kremowego sosu.\n2. Orzechy włoskie grubo posiekaj i upraż na suchej patelni przez 3 minuty do zarumienienia; odłóż.\n3. W szerokim rondelku lub dużej patelni roztop masło na małym ogniu; nie rumieniaj.\n4. Dodaj śmietanę 30% i gorgonzolę pokruszoną ręcznie; mieszaj na małym ogniu aż ser się całkowicie roztopi i sos będzie gładki i kremowy.\n5. Odcedź makaron (zachowaj wodę!) i dodaj do sosu serowego; wymieszaj delikatnie.\n6. Jeśli sos jest zbyt gęsty, dodaj kilka łyżek wody po gotowaniu makaronu i wymieszaj — skrobia zagęści sos w odpowiedni sposób.\n7. Dopraw świeżo startą gałką muszkatołową i obfitym czarnym pieprzem; przełóż na talerze; posyp uprażonymi orzechami włoskimi i opcjonalnie dodatkową gorgonzolą.',
     ingredients: [{ name: 'Makaron tagliatelle', amount: '400 g', calories: 1440 }, { name: 'Ser gorgonzola', amount: '150 g', calories: 555 }, { name: 'Śmietana 30%', amount: '150 ml', calories: 438 }, { name: 'Orzechy włoskie', amount: '30 g', calories: 196 }, { name: 'Masło', amount: '30 g', calories: 215 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2844, servings: 4,
@@ -1364,7 +1364,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'w8', name: 'Curry dyniowe z ryżem', category: 'Wegetariańskie', time: '35 min',
-    thumbnail: 'https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/w8.webp',
     instructions: '1. Dynię (hokkaido nie trzeba obierać, inne odmiany obierz) pokrój w kostkę 3 cm; cebulę pokrój w kostkę; czosnek i imbir drobno posiekaj lub zetrzyj.\n2. W szerokim garnku lub woku rozgrzej łyżkę oleju kokosowego; zeszklij cebulę przez 5 minut na średnim ogniu.\n3. Dodaj czosnek i imbir; smaż 1 minutę; dodaj pastę curry (czerwoną lub żółtą) i smaż jeszcze minutę mieszając — aromaty muszą się uwolnić w tłuszczu.\n4. Wrzuć pokrojoną dynię i wymieszaj z pastą curry.\n5. Wlej mleko kokosowe i 100 ml wody lub bulionu warzywnego; zagotuj; zmniejsz ogień i gotuj pod przykryciem 20 minut aż dynia będzie miękka.\n6. Jeśli chcesz gęstszego curry, rozgnieć część dyni łyżką; dodaj szpinak baby i wymieszaj — zwiędnie w ciągu 1–2 minut.\n7. Dopraw solą, sokiem z limonki (1 łyżka) i cukrem (szczypta); podawaj z ryżem basmati, kolendrą i plasterkiem limonki.',
     ingredients: [{ name: 'Dynia', amount: '700 g', calories: 175 }, { name: 'Mleko kokosowe', amount: '400 ml', calories: 580 }, { name: 'Pasta curry', amount: '2 łyżki', calories: 60 }, { name: 'Ryż basmati', amount: '200 g', calories: 720 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Olej kokosowy', amount: '1 łyżka', calories: 120 }, { name: 'Cukier', amount: '1 łyżeczka', calories: 20 }, { name: 'Bulion', amount: '100 ml', calories: 12 }, { name: 'Imbir świeży', amount: '2 cm', calories: 8 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1790, servings: 4,
@@ -1380,7 +1380,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'w10', name: 'Zupa z soczewicy po polsku', category: 'Wegetariańskie', time: '35 min',
-    thumbnail: 'https://images.unsplash.com/photo-1547592180-85f173990554?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/w10.webp',
     instructions: '1. Cebulę pokrój w kostkę, marchew w plastry, seler naciowy w kawałki; podsmaż na oliwie przez 7–8 minut na średnim ogniu do miękkości.\n2. Dodaj posiekany czosnek (2 ząbki) i smaż 1 minutę; dodaj kminek (1 łyżeczka), kurkumę i majeranek — przyprawy smaż z tłuszczem 1 minutę.\n3. Soczewicę czerwoną opłucz; ziemniaki obierz i pokrój w kostkę; dodaj do garnka.\n4. Wlej bulion warzywny (1 l); zagotuj i gotuj na małym ogniu przez 20–25 minut — soczewica czerwona gotuje się szybko i rozpadnie się naturalnie zagęszczając zupę.\n5. Blenderem zanurzeniowym zblenduj 1/3 zupy bezpośrednio w garnku — daje to kremową konsystencję z kawałkami.\n6. Dopraw solą, pieprzem i sokiem z cytryny (2 łyżki — kwasowość ożywia smak soczewicy).\n7. Podawaj posypaną prażoną cebulką, skropioną oliwą i z grzankami czosnkowymi; opcjonalnie udekoruj kolendrą.',
     ingredients: [{ name: 'Soczewica czerwona', amount: '250 g', calories: 875 }, { name: 'Marchew', amount: '2 szt', calories: 50 }, { name: 'Ziemniaki', amount: '300 g', calories: 231 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Seler', amount: '1/4 szt', calories: 20 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Bulion', amount: '1 l', calories: 120 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1608, servings: 4,
@@ -1388,7 +1388,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'w11', name: 'Tarta warzywna z serem', category: 'Wegetariańskie', time: '1 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/w11.webp',
     instructions: '1. Kruche ciasto: zimne masło pokrój w kostkę i zagnieć z mąką (250 g), szczyptą soli i 2 łyżkami zimnej wody do konsystencji kruszonki, a następnie szybko zagnieć w kulę — nie wyrabiaj za długo.\n2. Ciasto zawiń w folię i schłodź w lodówce przez 30 minut; wyłóż formę do tarty (26 cm) ciastem ubijając je równomiernie po dnie i bokach.\n3. Nakłuj dno widelcem kilkanaście razy; wyłóż papierem do pieczenia i obciąż grochem lub fasolą; piecz na ślepo w 200°C przez 15 minut.\n4. Warzywa (cukinia, papryka, cebula, szpinak lub inne) pokrój i podsmaż na oliwie przez 8 minut; ostudź.\n5. Masa: rozkłóć 3 jajka ze śmietaną (150 ml), startym serem żółtym, solą, pieprzem i ziołami — wymieszaj dokładnie.\n6. Na podpieczony spód rozsyp ostudzone warzywa; wylej masę jajeczną równomiernie.\n7. Piecz w 180°C przez 30–35 minut aż masa jajeczna zetnie się i wierzchnia warstwa nabierze złotego koloru; odczekaj 10 minut przed krojeniem.',
     ingredients: [{ name: 'Mąka pszenna', amount: '250 g', calories: 850 }, { name: 'Masło', amount: '125 g', calories: 896 }, { name: 'Jajka', amount: '3 szt', calories: 234 }, { name: 'Ser żółty', amount: '150 g', calories: 600 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Śmietana', amount: '150 ml', calories: 276 }, { name: 'Cukinia', amount: '200 g', calories: 36 }, { name: 'Papryka', amount: '1 szt', calories: 37 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 3249, servings: 6,
@@ -1396,7 +1396,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'w12', name: 'Shakshuka wegetariańska', category: 'Wegetariańskie', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/w12.webp',
     instructions: '1. W głębokiej patelni (najlepiej żeliwnej) rozgrzej oliwę; cebulę pokrojoną w kostkę smaż przez 6–7 minut do miękkości i złotego koloru.\n2. Dodaj paprykę pokrojoną w kostkę; smaż kolejne 5 minut; dodaj posiekany czosnek (2 ząbki) i smaż 1 minutę.\n3. Wsyp kminek (1 łyżeczka), kurkumę (1/2 łyżeczki) i słodką paprykę (1 łyżeczka); smaż z tłuszczem przez 1 minutę aż aromaty się uwolnią.\n4. Wrzuć pomidory z puszki krojone i rozgnieć łyżką; dodaj odsączoną ciecierzycę; wymieszaj; gotuj 10 minut na średnim ogniu aż sos zgęstnieje.\n5. Dopraw solą, pieprzem i opcjonalnie ostrą papryką; sos powinien być gęsty i intensywny.\n6. Łyżką zrób 4 wgłębienia; do każdego ostrożnie wbij jajko nie rozbijając żółtka; przykryj pokrywką.\n7. Gotuj na małym ogniu 6–8 minut (ścięte białka, runnery żółtka); posyp pokruszoną fetą, kolendrą lub pietruszką; podawaj z pieczywem do maczania.',
     ingredients: [{ name: 'Jajka', amount: '4 szt', calories: 312 }, { name: 'Pomidory z puszki', amount: '400 g', calories: 80 }, { name: 'Ciecierzyca z puszki', amount: '200 g', calories: 328 }, { name: 'Feta', amount: '80 g', calories: 200 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Papryka', amount: '1 szt', calories: 45 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1300, servings: 3,
@@ -1404,7 +1404,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'w13', name: 'Quinoa z warzywami i fetą', category: 'Wegetariańskie', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/w13.webp',
     instructions: '1. Komosę ryżową opłucz w zimnej wodzie (usuwa goryczkę); ugotuj w bulionie warzywnym w proporcji 1:2 przez 15 minut na małym ogniu; zdejmij z ognia i zostaw przykrytą 5 minut — ziarna będą puszyste.\n2. Piekarnik nagrzej do 200°C; blachę wyłóż papierem.\n3. Cukinię pokrój w półplasterki, paprykę w paski, cebulę czerwoną w ćwiartki; wymieszaj z oliwą, solą i pieprzem.\n4. Rozłóż warzywa na blasze jedną warstwą; piecz 20 minut, mieszając raz w połowie — mają być lekko zrumienione na brzegach.\n5. Dressing: wymieszaj 3 łyżki oliwy, sok z połowy cytryny, szczyptę soli i pieprzu.\n6. W dużej misce połącz komosę z pieczonymi warzywami; polej dressingiem i wymieszaj.\n7. Przełóż na talerze; pokrusz fetę na wierzchu; posyp listkami mięty lub pietruszki i opcjonalnie prażonymi orzeszkami piniowymi.',
     ingredients: [{ name: 'Komosa ryżowa', amount: '200 g', calories: 736 }, { name: 'Ser feta', amount: '120 g', calories: 300 }, { name: 'Papryka', amount: '2 szt', calories: 74 }, { name: 'Cukinia', amount: '200 g', calories: 36 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Bulion', amount: '400 ml', calories: 48 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1531, servings: 4,
@@ -1412,7 +1412,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'w14', name: 'Naleśniki z bananami i orzechami', category: 'Wegetariańskie', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1565299543923-37dd37887442?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/w14.webp',
     instructions: '1. Ciasto naleśnikowe: jajka (2 szt) ubij z mlekiem (250 ml), mąką (100 g), łyżką cukru i szczyptą soli do gładkiej masy bez grudek; odstaw na 15 minut — gluten się rozluźni.\n2. Patelnię naleśnikową mocno rozgrzej; posmaruj cienko masłem lub olejem; wylej chochlę ciasta i szybko rozlej po całej patelni obracając ją.\n3. Smaż na średnim ogniu 2 minuty aż brzegi będą złote i naleśnik będzie odchodzić od patelni; obróć i smaż jeszcze minutę — smaż wszystkie naleśniki.\n4. Banany pokrój w plastry 1 cm; na małej patelni roztop łyżkę masła z łyżką brązowego cukru na średnim ogniu.\n5. Dodaj plastry banana i smaż 1,5–2 minuty z każdej strony — banany skarmelizują się; nie mieszaj za dużo, mogą się rozpaść.\n6. Na każdy naleśnik nałóż cienką warstwę masła orzechowego; ułóż skarmelizowane banany.\n7. Złóż w ćwiartki lub zawiń; posyp grubo posiekanymi orzechami włoskimi i skrop odrobiną miodu; podawaj od razu.',
     ingredients: [{ name: 'Mąka pszenna', amount: '100 g', calories: 340 }, { name: 'Banany', amount: '3 szt', calories: 315 }, { name: 'Masło orzechowe', amount: '60 g', calories: 357 }, { name: 'Orzechy włoskie', amount: '40 g', calories: 261 }, { name: 'Jajka', amount: '2 szt', calories: 156 }, { name: 'Mleko', amount: '250 ml', calories: 125 }, { name: 'Olej', amount: '1 łyżeczka', calories: 40 }, { name: 'Cukier', amount: '2 łyżki', calories: 100 }, { name: 'Miód', amount: '1 łyżka', calories: 60 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 1754, servings: 4,
@@ -1422,7 +1422,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   // ── NOWE DESERY (de7–de14) ───────────────────────────────────────────────
   {
     id: 'de7', name: 'Lody domowe waniliowe', category: 'Desery', time: '20 min + 4 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/de7.webp',
     instructions: '1. Śmietankę 36% schłodź w lodówce min. godzinę przed ubiciem — ciepła śmietanka nie ubije się na sztywno; ubij na sztywną pianę mikserem na małych obrotach początkowo, potem na dużych.\n2. Żółtka ubij z cukrem i zeskrobanym miąższem z laski wanilii na kremową, jasną, puszystą masę (ok. 5 minut mikserem).\n3. Delikatnie połącz masę żółtkową z ubitą śmietanką metodą zawijania (nie mieszaj okrężnie — spuści się powietrze).\n4. Przelej do metalowej lub plastikowej formy keksowej (wyłożonej folią spożywczą dla łatwiejszego wyjmowania).\n5. Zamroź przez 4 godziny; co godzinę wyjmij i energicznie wymieszaj widelcem lub mikserem — rozbijasz kryształki lodu, lody będą gładkie i kremowe.\n6. Po 3 godzinie możesz wmieszać kawałki czekolady, owoce lub orzechy.\n7. Przed podaniem wyjmij lody z zamrażarki na 5 minut; nabieraj specjalną łyżką do lodów i podawaj w pucharku z listkiem mięty.',
     ingredients: [{ name: 'Śmietanka 36%', amount: '400 ml', calories: 1400 }, { name: 'Żółtka jaj', amount: '4 szt', calories: 220 }, { name: 'Cukier', amount: '120 g', calories: 480 }, { name: 'Wanilia', amount: '1 laska', calories: 10 }],
     totalCalories: 2110, servings: 8,
@@ -1430,7 +1430,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'de8', name: 'Ciasto czekoladowe wilgotne', category: 'Desery', time: '1 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/de8.webp',
     instructions: '1. Piekarnik nagrzej do 170°C; formę do ciasta (24 cm) posmaruj masłem i posyp kakao lub wyłóż papierem.\n2. Czekoladę gorzką (70%) połam na kawałki; roztop razem z masłem w kąpieli wodnej (garnek z wrzącą wodą, na nim miska) mieszając do gładkości; ostudź 10 minut.\n3. Jajka ubij z cukrem mikserem przez 5–7 minut na jasną, puszystą masę — to klucz do wilgotności ciasta.\n4. Masę jajeczną wymieszaj z ostudzoną czekoladą; przesiej mąkę z proszkiem do pieczenia i kakao (2 łyżki); wymieszaj do połączenia.\n5. Przelej ciasto do formy; piecz w 170°C przez 30–35 minut — sprawdź patyczkiem; ma wyjść z drobnymi wilgotnymi okruszkami (nie surowym ciastem).\n6. Ostudź całkowicie w formie; ganache: czekoladę (100 g) połam, zalej gorącą śmietanką (100 ml), odczekaj 2 minuty i wymieszaj do gładkości.\n7. Polej ciasto ganache; odstaw do zastygnięcia; podawaj w temperaturze pokojowej z lodami waniliowymi.',
     ingredients: [{ name: 'Czekolada gorzka', amount: '300 g', calories: 1590 }, { name: 'Masło', amount: '150 g', calories: 1075 }, { name: 'Jajka', amount: '4 szt', calories: 312 }, { name: 'Mąka pszenna', amount: '150 g', calories: 510 }, { name: 'Cukier', amount: '150 g', calories: 600 }, { name: 'Śmietanka 30%', amount: '100 ml', calories: 292 }],
     totalCalories: 4379, servings: 10,
@@ -1438,7 +1438,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'de9', name: 'Muffiny bananowe', category: 'Desery', time: '35 min',
-    thumbnail: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/de9.webp',
     instructions: '1. Piekarnik nagrzej do 190°C; foremki na muffiny wyłóż papilotkami lub posmaruj masłem i oprósz mąką.\n2. Banany muszą być bardzo dojrzałe (z czarnymi plamami na skórce) — tylko takie dają intensywny smak i naturalną słodycz; rozgnieć widelcem na gładką papkę.\n3. W misce wymieszaj rozgniecione banany z roztopionym (i ostygniętym) masłem, cukrem i jajkami — wymieszaj do połączenia.\n4. Przesiej mąkę z proszkiem do pieczenia, cynamonem i szczyptą soli; dodaj do masy bananowej i wymieszaj tylko do połączenia składników — nie mieszaj za długo.\n5. Do masy możesz dodać kawałki czekolady, orzechy lub rodzynki; ciasto powinno być gęste.\n6. Nałóż ciasto do 2/3 wysokości foremek; piecz w 190°C przez 20–22 minuty.\n7. Sprawdź gotowość patyczkiem — ma wychodzić suchy; muffiny są gotowe gdy wierzch jest złotobrązowy i sprężysty w dotyku; ostudź 5 minut w formie.',
     ingredients: [{ name: 'Banany dojrzałe', amount: '3 szt', calories: 315 }, { name: 'Mąka pszenna', amount: '250 g', calories: 850 }, { name: 'Masło', amount: '100 g', calories: 717 }, { name: 'Jajka', amount: '2 szt', calories: 156 }, { name: 'Cukier', amount: '100 g', calories: 400 }, { name: 'Orzechy', amount: '50 g', calories: 320 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 2758, servings: 12,
@@ -1470,7 +1470,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'de13', name: 'Ciasteczka owsiane z orzechami', category: 'Desery', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/de13.webp',
     instructions: '1. Masło (miękkie, w temperaturze pokojowej) utrzyj z cukrem brązowym mikserem lub ręcznie przez 3–4 minuty do jasnej, kremowej masy.\n2. Dodaj jajko i ekstrakt waniliowy; wymieszaj do połączenia.\n3. Połącz płatki owsiane, mąkę pszenną (100 g), cynamon (1 łyżeczka), proszek do pieczenia i szczyptę soli; przesiej suchą mieszankę i dodaj do masła; wymieszaj do uformowania ciasta.\n4. Wmieszaj grubo posiekane orzechy i rodzynki (lub kawałki czekolady).\n5. Piekarnik nagrzej do 180°C; blachę wyłóż papierem.\n6. Mokrymi dłońmi formuj kulki wielkości orzecha włoskiego i kładź na blasze w odstępach 5 cm; lekko spłaszczaj dłonią.\n7. Piecz 11–13 minut — ciasteczka po wyjęciu będą wyglądać miękko, ale stwardnieją przy stygnięciu; nie przepiecz; ostudź 5 minut na blasze.',
     ingredients: [{ name: 'Płatki owsiane', amount: '200 g', calories: 778 }, { name: 'Masło', amount: '120 g', calories: 860 }, { name: 'Orzechy mieszane', amount: '80 g', calories: 520 }, { name: 'Cukier brązowy', amount: '100 g', calories: 380 }, { name: 'Mąka pszenna', amount: '100 g', calories: 364 }, { name: 'Jajko', amount: '1 szt', calories: 78 }, { name: 'Rodzynki', amount: '50 g', calories: 150 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 3130, servings: 24,
@@ -1504,7 +1504,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'p11', name: 'Roladki z szynką i serem', category: 'Przekąski', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1509482560494-4126f8225994?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/p11.webp',
     instructions: '1. Szynkę gotowaną rozkładaj po jednym plastrze na desce; jeśli plastry są małe, lekko zakładaj dwa na siebie dla większej powierzchni.\n2. Na każdy plaster szynki nałóż plaster sera żółtego (lub gouda, edam) — ser sprawia, że roladka się skleja.\n3. Kremowy serek lub musztardę rozsmaruj cienką warstwą po całej powierzchni szynki — klej i smak.\n4. Liść sałaty umieść przy krótszym boku; paprykę i ogórek pokrój w cienkie, podłużne paski i ułóż wzdłuż liścia sałaty.\n5. Zawijaj ciasno od strony z sałatą, naciskając delikatnie by roladka była zwarta i nie rozpadała się.\n6. Gotowe roladki połóż łączeniem do dołu na desce; schłódź w lodówce 15 minut — łatwiej się kroi po schłodzeniu.\n7. Pokrój każdą roladkę na plastry 2–3 cm; spiń wykałaczką; ułóż na półmisku i podawaj jako przekąskę lub część bufetu.',
     ingredients: [{ name: 'Szynka gotowana w plastrach', amount: '300 g', calories: 540 }, { name: 'Ser żółty w plastrach', amount: '150 g', calories: 600 }, { name: 'Papryka', amount: '1 szt', calories: 37 }, { name: 'Kremowy serek', amount: '80 g', calories: 200 }, { name: 'Musztarda', amount: '1 łyżka', calories: 15 }, { name: 'Ogórek', amount: '1 szt', calories: 23 }],
     totalCalories: 1415, servings: 6,
@@ -1520,7 +1520,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'p13', name: 'Crostini z pastą z wątróbki', category: 'Przekąski', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/p13.webp',
     instructions: '1. Bagietkę pokrój ukośnie w plastry ok. 1 cm; ułóż na blasze; skrop oliwą i opcjonalnie natrzyj przeciętym ząbkiem czosnku; opiecz w 200°C przez 7–8 minut do złotego koloru i chrupkości.\n2. Wątróbkę drobiową oczyść z błon i żółtej żółci; namocz w mleku przez 20–30 minut — usuwa goryczkę; odcedź i osusz.\n3. Na patelni roztop masło; zeszklij drobno pokrojoną cebulę (1 szt) i czosnek przez 5 minut na małym ogniu.\n4. Zwiększ ogień do dużego; dodaj wątróbkę i smaż ok. 2–3 minuty z każdej strony — w środku powinna być lekko różowawa, nie surowa; dopraw tymiankiem, solą i pieprzem.\n5. Przełóż wątróbkę z cebulą do blendera lub food processora; dodaj miękkie masło (50 g) i blenduj na gładką, jedwabistą pastę.\n6. Spróbuj i dopraw; przelej do miseczki lub słoika; wyrównaj powierzchnię i opcjonalnie zalej warstwą roztopionego masła (konserwacja).\n7. Schłodź w lodówce 1 godzinę do stężenia; nakładaj na grzanki; udekoruj kaparami, listkami tymianku i piklami.',
     ingredients: [{ name: 'Bagietka', amount: '1 szt', calories: 540 }, { name: 'Wątróbka drobiowa', amount: '200 g', calories: 236 }, { name: 'Masło', amount: '50 g', calories: 358 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 120 }, { name: 'Mleko (do namoczenia)', amount: '250 ml', calories: 0 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1309, servings: 6,
@@ -1528,7 +1528,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'p14', name: 'Kanapki z pastą jajeczną', category: 'Przekąski', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1509482560494-4126f8225994?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/p14.webp',
     instructions: '1. Jajka umieść w garnku z zimną wodą; zagotuj; gotuj na małym ogniu dokładnie 10 minut (jajka na twardo bez zielonej obwódki); przelej na zimno i ostudź całkowicie.\n2. Obierz jajka pod bieżącą zimną wodą; im świeższe jajka tym trudniej je obrać — możesz nakłuć tępym końcem i obierać od grubszego końca.\n3. Ugotowane jajka rozgnieć widelcem na gruboziarnistą masę — nie zbyt gładko, drobne kawałki żółtka dają przyjemną teksturę.\n4. Wymieszaj z majonezem (4 łyżki), musztardą (1 łyżeczka), solą, pieprzem i obfitą ilością drobno posiekanego koperku i szczypiorku.\n5. Spróbuj — pasta powinna być kremowa ale nie za mokra; opcjonalnie dodaj łyżkę śmietany dla delikatności.\n6. Chleb żytni lub razowy pokrój na grube kromki; możesz go lekko opiec dla chrupkości.\n7. Nałóż hojną warstwę pasty jajecznej; udekoruj plasterkiem rzodkiewki, kiełkami i listkiem koperku; podawaj od razu.',
     ingredients: [{ name: 'Jajka', amount: '5 szt', calories: 390 }, { name: 'Majonez', amount: '60 g', calories: 408 }, { name: 'Koperek', amount: '20 g', calories: 7 }, { name: 'Chleb żytni', amount: '4 kromki', calories: 390 }, { name: 'Śmietana', amount: '1 łyżka', calories: 28 }, { name: 'Musztarda', amount: '1 łyżka', calories: 15 }, { name: 'Szczypiorek', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1243, servings: 4,
@@ -1546,7 +1546,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db17', name: 'Kurczak w ziołach z kaszą bulgur', category: 'Dieta białkowa', time: '35 min',
-    thumbnail: 'https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db17.webp',
     instructions: '1. Piersi z kurczaka wyjmij z lodówki 15 minut przed pieczeniem; osusz papierowym ręcznikiem.\n2. Marynatę przygotuj: oliwa (2 łyżki), przeciśnięty czosnek (3 ząbki), drobno posiekany rozmaryn, tymianek, sól i pieprz; natrzyj piersi z obu stron.\n3. Opcjonalnie schłodź marynowanego kurczaka w lodówce 30 minut lub dłużej — więcej czasu = więcej smaku.\n4. Piekarnik nagrzej do 190°C; ułóż kurczaka w naczyniu żaroodpornym lub na blasze.\n5. Piecz przez 22–25 minut (zależnie od grubości); sprawdź gotowość termometrem — 75°C w najgrubszym miejscu; lub nakłucie — soki mają być klarowne.\n6. Kaszę bulgur wsyp do miseczki; zalej wrzącym bulionem warzywnym (1:1,5); przykryj pokrywką lub folią i odstaw na 15 minut; rozluzuj widelcem.\n7. Podawaj kurczaka pokrojonego w plastry z kaszą, grillowanymi pomidorkami cherry i świeżą bazylią; skrop oliwą.',
     ingredients: [{ name: 'Pierś z kurczaka', amount: '400 g', calories: 660 }, { name: 'Kasza bulgur', amount: '150 g', calories: 525 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Pomidorki cherry', amount: '150 g', calories: 27 }, { name: 'Bulion', amount: '250 ml', calories: 30 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1497, servings: 2,
@@ -1554,7 +1554,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db18', name: 'Makaron razowy z tuńczykiem', category: 'Dieta białkowa', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db18.webp',
     instructions: '1. Makaron razowy gotuj al dente w mocno osolonej wodzie — czas gotowania razowego makaronu jest zazwyczaj 2–3 minuty dłuższy niż białego; zachowaj 100 ml wody.\n2. Tuńczyka w wodzie odcedź na sicie i delikatnie odciśnij — zbyt mokry rozcieńczy sos.\n3. Na patelni rozgrzej 2 łyżki oliwy na małym ogniu; dodaj posiekany czosnek (2–3 ząbki) i smaż 1 minutę — nie rumieniaj.\n4. Dodaj pomidorki cherry przekrojone na pół; zwiększ ogień do średniego i smaż 3–4 minuty aż pomidorki lekko zmiękną i puszczą sok.\n5. Dodaj oliwki pokrojone w plasterki i odcedzonego tuńczyka; wymieszaj delikatnie by nie rozdrobnić tuńczyka za bardzo.\n6. Dodaj odcedzony makaron i kilka łyżek wody po gotowaniu; wymieszaj na patelni przez 1 minutę.\n7. Dopraw solą, pieprzem i sokiem z cytryny (2 łyżki — ożywia smak); posyp obficie posiekaną natką pietruszki i podawaj.',
     ingredients: [{ name: 'Makaron razowy', amount: '300 g', calories: 1050 }, { name: 'Tuńczyk w wodzie', amount: '200 g', calories: 232 }, { name: 'Pomidorki cherry', amount: '150 g', calories: 27 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1586, servings: 3,
@@ -1562,7 +1562,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db19', name: 'Ryba z piekarnika z cytryną', category: 'Dieta białkowa', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db19.webp',
     instructions: '1. Piekarnik nagrzej do 180°C; naczynie żaroodporne wyłóż papierem lub posmaruj oliwą.\n2. Filety z dorsza osusz papierowym ręcznikiem — wilgotna ryba paruje zamiast się piec i wychodzi gumowata.\n3. Ułóż filety w naczyniu; skrop oliwą z obu stron; posyp solą, pieprzem i suszonym koprem lub koperkiem.\n4. Na wierzchu każdego fileta ułóż 2–3 cienkie plastry cytryny i ewentualnie gałązkę świeżego koperku lub tymianku.\n5. Wokół ryby możesz ułożyć cienkie plastry cytryny — pieczą się razem z rybą nadając jej cytrusowy aromat.\n6. Piecz w 180°C przez 18–22 minuty zależnie od grubości filetów — ryba jest gotowa gdy biały miąższ jest nieprzezroczysty i odchodzi w płatach przy nakłuciu widelcem.\n7. Brokuły gotuj na parze 5–7 minut do miękkości al dente; podawaj rybę z brokułami, plasterkiem cytryny i opcjonalnie sosem jogurtowym z koperkiem.',
     ingredients: [{ name: 'Filet z dorsza', amount: '600 g', calories: 564 }, { name: 'Cytryna', amount: '2 szt', calories: 34 }, { name: 'Brokuły', amount: '300 g', calories: 102 }, { name: 'Oliwa', amount: '2 łyżki', calories: 240 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 940, servings: 3,
@@ -1570,7 +1570,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db20', name: 'Miso z łososiem', category: 'Dieta białkowa', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db20.webp',
     instructions: '1. Marynatę miso przygotuj: wymieszaj 2 łyżki pasty miso z łyżką miodu, łyżką sosu sojowego i łyżeczką oleju sezamowego do gładkiej masy.\n2. Filety z łososia osusz; posmaruj marynatą z obu stron (szczególnie dokładnie po stronie skóry); odstaw na 15–30 minut.\n3. Opcja grillowanie: grilluj łososia skórą do dołu przez 5 minut na rozgrzanym grillu; obróć i grilluj 3–4 minuty — marynata miso lubi się palić, kontroluj ogień.\n4. Opcja pieczenie: ułóż na blasze z papierem; piecz w 200°C przez 12–14 minut (filety 2 cm grubości).\n5. Zupa miso: zagotuj dashi (lub wodę z proszkiem dashi, 500 ml); zdejmij z ognia; rozpuść 2–3 łyżki pasty miso (NIE gotuj miso — traci probiotyki i aromat).\n6. Dodaj tofu pokrojone w kostkę (1 cm) i wodorosty wakame (namoczone); opcjonalnie pieczarki shitake.\n7. Nalej zupę miso do miseczek; ułóż filet z łososia; posyp drobno pokrojonym szczypiorkiem; podawaj z ryżem.',
     ingredients: [{ name: 'Filet z łososia', amount: '400 g', calories: 832 }, { name: 'Pasta miso', amount: '3 łyżki', calories: 90 }, { name: 'Tofu twarde', amount: '200 g', calories: 160 }, { name: 'Ryż', amount: '150 g', calories: 525 }, { name: 'Olej sezamowy', amount: '1 łyżeczka', calories: 40 }, { name: 'Grzyby shiitake', amount: '50 g', calories: 17 }, { name: 'Miód', amount: '1 łyżka', calories: 60 }, { name: 'Szczypiorek', amount: 'pęczek', calories: 5 }],
     totalCalories: 1729, servings: 2,
@@ -1578,7 +1578,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db21', name: 'Pancakes białkowe bananowe', category: 'Dieta białkowa', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1565299543923-37dd37887442?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db21.webp',
     instructions: '1. Banany muszą być bardzo dojrzałe (żółte z brązowymi plamami) — dają naturalną słodycz; rozgnieć widelcem na gładką papkę.\n2. W misce połącz rozgniecione banany z jajkami; wymieszaj widelcem lub trzepaczką do jednolitej masy.\n3. Dodaj odżywkę białkową (waniliową lub naturalną), proszek do pieczenia (1/4 łyżeczki) i opcjonalnie szczyptę cynamonu; wymieszaj.\n4. Ciasto będzie rzadsze niż tradycyjne — to normalne; odstaw na 2 minuty by składniki się połączyły.\n5. Patelnię nieprzywierającą rozgrzej na średnim ogniu bez tłuszczu (lub minimalną ilością oleju kokosowego); wylej łyżkę ciasta na placuszek.\n6. Smaż 2 minuty aż brzegi będą suche i pojawią się bąbelki; obróć i smaż 1–2 minuty — te placuszki są delikatniejsze od tradycyjnych, obracaj ostrożnie.\n7. Podawaj gorące z jogurtem greckim, świeżymi owocami (banany, jagody, truskawki) i kroplą syropu klonowego.',
     ingredients: [{ name: 'Banan', amount: '2 szt', calories: 210 }, { name: 'Jajka', amount: '3 szt', calories: 234 }, { name: 'Odżywka białkowa', amount: '30 g', calories: 120 }, { name: 'Jogurt grecki', amount: '150 g', calories: 130 }, { name: 'Olej kokosowy', amount: '1 łyżeczka', calories: 40 }],
     totalCalories: 734, servings: 2,
@@ -1594,7 +1594,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db23', name: 'Indyk z warzywami w sosie curry', category: 'Dieta białkowa', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1530554764233-e79e16c91d08?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db23.webp',
     instructions: '1. Pierś z indyka pokrój w kostkę 2–3 cm; oprósz solą i pieprzem — indyk ma tendencję do bycia mdłym, warto dobrze doprawić.\n2. Na oliwie w szerokim garnku obsmaż indyka partiami na dużym ogniu do złotego koloru ze wszystkich stron; wyjmij i odłóż.\n3. Na tej samej patelni zmniejsz ogień; zeszklij cebulę pokrojoną w kostkę przez 5 minut; dodaj czosnek i imbir — smaż 1 minutę.\n4. Dodaj pastę curry (2 łyżki) i smaż przez 2 minuty mieszając — aromaty pastry muszą się uwolnić w tłuszczu, to fundament smaku.\n5. Wróć indyka do garnka; dodaj paprykę w kostkę, cukinię w półplasterki i groszek mrożony.\n6. Wlej mleko kokosowe i 200 ml bulionu drobiowego; wymieszaj; zagotuj i duś pod częściowym przykryciem na małym ogniu przez 20 minut.\n7. Dopraw solą, sokiem z limonki i ewentualnie brązowym cukrem (balansuje kwaśność); podawaj z ryżem basmati lub kaszą jaglaną, posypany kolendrą.',
     ingredients: [{ name: 'Pierś z indyka', amount: '500 g', calories: 650 }, { name: 'Mleko kokosowe', amount: '200 ml', calories: 290 }, { name: 'Pasta curry', amount: '2 łyżki', calories: 60 }, { name: 'Warzywa mieszane', amount: '400 g', calories: 120 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Ryż', amount: '100 g', calories: 360 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Cukier', amount: '1 łyżeczka', calories: 20 }, { name: 'Bulion', amount: '200 ml', calories: 24 }, { name: 'Groszek mrożony', amount: '100 g', calories: 80 }, { name: 'Imbir świeży', amount: '2 cm', calories: 8 }, { name: 'Papryka', amount: '1 szt', calories: 45 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1992, servings: 3,
@@ -1602,7 +1602,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db24', name: 'Pstrąg pieczony z rozmarynem', category: 'Dieta białkowa', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db24.webp',
     instructions: '1. Pstrąga wyczyść i wypłucz w zimnej wodzie; osusz dokładnie papierowym ręcznikiem wewnątrz i zewnętrznie.\n2. Nożem zrób 2–3 ukośne nacięcia po każdej stronie ryby przez skórę do ości — umożliwia lepsze doprawienie i przyspiesza pieczenie.\n3. Do wnętrza pstrąga włóż 2 gałązki rozmarynu, 3–4 plasterki cytryny i 2 lekko zgniecione ząbki czosnku (w łupinach — tak są łagodniejsze).\n4. Zewnętrzną skórę i nacięcia natrzyj oliwą, obficie solą morską i pieprzem; opcjonalnie posyp suszonym tymiankiem.\n5. Ułóż pstrągi w naczyniu żaroodpornym lub na blasze z papierem; polej pozostałą oliwą.\n6. Piecz w piekarniku nagrzanym do 190°C przez 20–22 minuty — miąższ przy ościach ma być nieprzezroczysty i odchodzić od kości przy lekkim nacisku.\n7. Podawaj od razu z gotowanymi ziemniakami (opcjonalnie z koperkiem), świeżymi warzywami i plasterkiem cytryny; polej sosami z pieczenia.',
     ingredients: [{ name: 'Pstrąg tęczowy', amount: '600 g', calories: 708 }, { name: 'Rozmaryn', amount: '4 gałązki', calories: 5 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Ziemniaki', amount: '600 g', calories: 462 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1447, servings: 2,
@@ -1610,7 +1610,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db25', name: 'Sałatka z grillowanym łososiem', category: 'Dieta białkowa', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db25.webp',
     instructions: '1. Filety z łososia wyjmij z lodówki 15 minut wcześniej; osusz papierowym ręcznikiem — wilgotny łosoś paruje zamiast się grillować.\n2. Natrzyj oliwą, solą i pieprzem z obu stron; opcjonalnie dodaj odrobinę sosu sojowego i miodu dla glazury.\n3. Patelnię grillową lub grill rozgrzej do bardzo wysokiej temperatury; lekko naoliwij; ułóż łososia skórą do dołu.\n4. Grilluj przez 4 minuty nie ruszając — skóra stanie się chrupiąca i ryba sama odejdzie od grilla gdy będzie gotowa; obróć delikatnie i grilluj jeszcze 3–4 minuty.\n5. Dressing: wymieszaj 3 łyżki oliwy, sok z połowy limonki, łyżeczkę miodu, sól i pieprz; emulguj widelcem.\n6. Mieszankę sałat umyj i osusz; ułóż w miseczkach; dodaj pokrojone awokado skropione limonką (nie ciemnieje), pomidorki cherry, cienkie plastry ogórka i czerwoną cebulę w piórach.\n7. Połóż grillowanego łososia na sałacie; polej dressingiem; posyp sezamem i plasterkami avocado; podawaj od razu.',
     ingredients: [{ name: 'Filet z łososia', amount: '400 g', calories: 832 }, { name: 'Awokado', amount: '1 szt', calories: 240 }, { name: 'Sałata mieszana', amount: '150 g', calories: 25 }, { name: 'Pomidorki cherry', amount: '150 g', calories: 27 }, { name: 'Cebula czerwona', amount: '1/2 szt', calories: 20 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Miód', amount: '1 łyżeczka', calories: 21 }, { name: 'Ogórek', amount: '1 szt', calories: 23 }, { name: 'Sezam', amount: '1 łyżka', calories: 57 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1485, servings: 2,
@@ -1628,7 +1628,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f18', name: 'Kasza jaglana fit z warzywami', category: 'Fit i Dieta', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1517673132405-a56a62b18caf?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f18.webp',
     instructions: '1. Kaszę jaglaną opłucz w gorącej wodzie — usuwa goryczkę (saponiny); opcjonalnie podsusz przez 2 minuty na suchej patelni.\n2. Ugotuj kaszę w bulionie warzywnym (1:2) — zagotuj, zmniejsz ogień, gotuj 15 minut pod przykryciem; zdejmij z ognia i zostaw 5 minut.\n3. Nasiona słonecznika upraż na suchej patelni przez 3–4 minuty mieszając do złotego koloru; odłóż.\n4. Cukinię pokrój w półplasterki, paprykę w paski, cebulę w kostkę; podsmaż kolejno na oliwie na średnim ogniu przez 8 minut.\n5. Dodaj kurkumę (1 łyżeczka), sól i pieprz do warzyw; smaż jeszcze 1 minutę — kurkuma powinna się wchłonąć w tłuszcz.\n6. Wymieszaj ugotowaną kaszę z podsmażonymi warzywami; dopraw do smaku; opcjonalnie dodaj posiekany świeży koperek lub natkę pietruszki.\n7. Przełóż na talerze; posyp prażonymi nasionami słonecznika i ziołami; skrop oliwą; podawaj ciepłe lub letnie.',
     ingredients: [{ name: 'Kasza jaglana', amount: '200 g', calories: 710 }, { name: 'Cukinia', amount: '200 g', calories: 36 }, { name: 'Papryka', amount: '1 szt', calories: 37 }, { name: 'Pestki słonecznika', amount: '30 g', calories: 170 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Bulion', amount: '400 ml', calories: 48 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1281, servings: 3,
@@ -1636,7 +1636,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f19', name: 'Zupa detox warzywna', category: 'Fit i Dieta', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f19.webp',
     instructions: '1. Cebulę pokrój w kostkę, czosnek i imbir posiekaj; podsmaż na łyżce oliwy przez 5 minut na średnim ogniu.\n2. Dodaj kurkumę (1 łyżeczka) i smaż 1 minutę — kurkuma musi się podsmażyć w oleju by uwolnić aktywne składniki i smak.\n3. Brokuły podziel na różyczki, marchew pokrój w plastry, seler w kawałki; wrzuć wszystko do garnka.\n4. Wlej bulion warzywny (750 ml); zagotuj i gotuj na małym ogniu przez 15 minut aż warzywa będą miękkie.\n5. Dodaj szpinak baby w ostatnich 2 minutach gotowania — szybko więdnie i traci kolor przy długim gotowaniu.\n6. Zblenduj całość na kremową, gładką zupę blenderem zanurzeniowym lub przelej do blendera; dopraw solą, pieprzem cayenne i sokiem z cytryny.\n7. Podawaj gorącą w miseczkach; na wierzchu posyp prażonymi pestkami słonecznika, skrop oliwą i dodaj plasterek cytryny — ta zupa doskonale smakuje każdego dnia jako detoks.',
     ingredients: [{ name: 'Brokuły', amount: '400 g', calories: 136 }, { name: 'Szpinak', amount: '100 g', calories: 23 }, { name: 'Marchew', amount: '2 szt', calories: 50 }, { name: 'Imbir', amount: '3 cm', calories: 12 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Seler', amount: '1/4 szt', calories: 20 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 120 }, { name: 'Bulion', amount: '750 ml', calories: 90 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 563, servings: 3,
@@ -1652,7 +1652,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f21', name: 'Sałatka z jabłkiem i orzechami', category: 'Fit i Dieta', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f21.webp',
     instructions: '1. Jabłko przekrój, usuń gniazdo nasienne i pokrój w cienkie plastry lub półplasterki; od razu skrop sokiem z cytryny — zapobiega ciemnieniu.\n2. Orzechy włoskie grubo posiekaj nożem; upraż na suchej patelni przez 3 minuty mieszając aż lekko zbrązowieją — uprażone mają intensywniejszy smak.\n3. Dressing: w miseczce wymieszaj 3 łyżki oliwy extra virgin, łyżkę octu jabłkowego lub winnego, łyżeczkę miodu, sól i pieprz do emulsji.\n4. Rukolę umyj i dokładnie osusz; zbyt mokra rozcieńczy dressing.\n5. W misce połącz rukolę z plasterkami jabłka; polej 3/4 dresingiem i delikatnie wymieszaj.\n6. Przełóż na talerze; rozłóż uprażone orzechy po sałatce.\n7. Pokrusz gorgonzolę ręcznie na nieregularne kawałki (nie kroj nożem — pokruszona ma lepszą teksturę); polej pozostałym dressingiem i podawaj natychmiast.',
     ingredients: [{ name: 'Jabłko', amount: '1 szt', calories: 72 }, { name: 'Rukola', amount: '100 g', calories: 25 }, { name: 'Orzechy włoskie', amount: '50 g', calories: 327 }, { name: 'Gorgonzola', amount: '60 g', calories: 222 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Miód', amount: '1 łyżeczka', calories: 21 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Ocet', amount: '1 łyżka', calories: 3 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 927, servings: 2,
@@ -1676,7 +1676,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f24', name: 'Miseczka açaí z owocami', category: 'Fit i Dieta', time: '10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f24.webp',
     instructions: '1. Mrożone borówki (lub pulpę açaí jeśli dostępną) wyjmij z zamrażarki 2 minuty przed blendowaniem — nie za długo, muszą być jeszcze zmrożone dla gęstej konsystencji.\n2. Do blendera wrzuć borówki, banana (pokrojonego w kawałki) i 100 ml mleka migdałowego lub kokosowego.\n3. Blenduj do gładkiej, kremowej masy — konsystencja powinna być dużo gęstsza niż smoothie (jak miękkie lody); jeśli jest za rzadka, dodaj więcej mrożonych owoców; jeśli za gęsta, łyżkę mleka.\n4. Przelej do głębokiej miseczki — masa powinna trzymać kształt i nie rozlewać się natychmiast.\n5. Na wierzchu ułóż plastry świeżego banana, przekrojone truskawki lub maliny, porzuczone jagody.\n6. Posyp hojnie granolą dla chrupkości i nasionami chia dla wartości odżywczych.\n7. Skrop miodem lub syropem z agawy; jedz od razu — przy czekaniu miseczka staje się rzadka; to śniadanie trzeba jeść szybko.',
     ingredients: [{ name: 'Mrożone borówki', amount: '200 g', calories: 114 }, { name: 'Banan', amount: '1 szt', calories: 105 }, { name: 'Granola', amount: '50 g', calories: 238 }, { name: 'Mleko migdałowe', amount: '100 ml', calories: 26 }, { name: 'Miód', amount: '1 łyżeczka', calories: 21 }],
     totalCalories: 504, servings: 1,
@@ -1692,7 +1692,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f26', name: 'Ryżowe z warzywami po azjatycku', category: 'Fit i Dieta', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1517673132405-a56a62b18caf?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f26.webp',
     instructions: '1. Ryż basmati ugotuj dzień wcześniej (lub min. kilka godzin wcześniej) i schłodź w lodówce — zimny ryż nie lepi się i daje lepszy smażony ryż; świeżo ugotowany będzie papkowaty.\n2. Warzywa pokrój: paprykę w paski, brokuły na małe różyczki, marchew w cienkie plasterki, cukinię w półplasterki.\n3. W woku lub dużej patelni rozgrzej olej sezamowy na bardzo dużym ogniu; dodaj czosnek i imbir i smaż 30 sekund — szybko, mocne ciepło.\n4. Dodaj twardsze warzywa (marchew, brokuły) i smaż 3 minuty mieszając ciągle; dodaj paprykę i cukinię i smaż 2 minuty — warzywa mają być al dente.\n5. Zrób miejsce na środku patelni; wbij jajko i mieszaj szybko widelcem — posiekaj je na kawałki; wymieszaj z warzywami.\n6. Dodaj zimny ryż; rozłóż po całej patelni; smaż bez mieszania 1 minutę (ryż się zarumieni od spodu), następnie wymieszaj; polej sosem sojowym.\n7. Smaż jeszcze 2–3 minuty na dużym ogniu ciągle mieszając; podawaj posypany sezamem i drobno pokrojonym szczypiorkiem.',
     ingredients: [{ name: 'Ryż basmati', amount: '200 g', calories: 720 }, { name: 'Warzywa mieszane', amount: '400 g', calories: 120 }, { name: 'Jajko', amount: '1 szt', calories: 78 }, { name: 'Sos sojowy', amount: '2 łyżki', calories: 20 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Marchew', amount: '2 szt', calories: 50 }, { name: 'Olej', amount: '2 łyżki', calories: 240 }, { name: 'Szczypiorek', amount: 'pęczek', calories: 5 }, { name: 'Imbir świeży', amount: '2 cm', calories: 8 }, { name: 'Papryka', amount: '1 szt', calories: 45 }, { name: 'Olej sezamowy', amount: '1 łyżka', calories: 88 }],
     totalCalories: 1389, servings: 2,
@@ -1701,7 +1701,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   // ── GRILLOWANE ────────────────────────────────────────────────────────────
   {
     id: 'gr1', name: 'Grillowany kurczak z ziołami', category: 'Grillowane', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/gr1.webp',
     instructions: '1. Kurczaka (całe udka lub piersi) umyj i osusz papierowym ręcznikiem — suche mięso lepiej się rumieni i wchłania marynatę.\n2. Przygotuj marynatę: wymieszaj oliwę (4 łyżki), sok z cytryny (2 łyżki), rozgnieciony czosnek (4 ząbki), posiekany rozmaryn i tymianek, sól i pieprz.\n3. Kurczaka natnij głęboko nożem w kilku miejscach — marynata wniknie głębiej; natryj dokładnie ze wszystkich stron.\n4. Marynuj minimum 2 godziny w lodówce, a najlepiej całą noc; im dłużej, tym lepszy smak.\n5. Grill rozgrzej do wysokiej temperatury (ok. 220°C); ruszt posmaruj olejem lub natryj połówką cebuli — mięso nie przykleji się.\n6. Grilluj udka 35–40 minut obracając co 10 minut; piersi 20–25 minut; mięso gotowe gdy nakłute przy kości wypuszcza przezroczysty sok.\n7. Zdejmij z grilla, przykryj folią aluminiową i odpocznij 5 minut przed podaniem — soki się rozłożą równomiernie; podawaj z grillowaną papryką i pieczywem.',
     ingredients: [{ name: 'Kurczak', amount: '1,2 kg', calories: 1980 }, { name: 'Oliwa z oliwek', amount: '4 łyżki', calories: 480 }, { name: 'Cytryna', amount: '1 szt', calories: 20 }, { name: 'Czosnek', amount: '4 ząbki', calories: 20 }, { name: 'Olej', amount: '1 łyżeczka', calories: 40 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2540, servings: 4,
@@ -1709,7 +1709,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'gr2', name: 'Żeberka BBQ', category: 'Grillowane', time: '3 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/gr2.webp',
     instructions: '1. Żeberka wieprzowe (ok. 1,5 kg) oczyść z błonki z wewnętrznej strony — podważ nożem przy kości i ściągnij — bez tej czynności żeberka będą twarde.\n2. Przygotuj rub: wymieszaj brązowy cukier (2 łyżki), słodką paprykę (2 łyżki), czosnek w proszku, cebulę w proszku, kminek, sól i cayenne; natrzyj żeberka ze wszystkich stron.\n3. Owiń szczelnie folią aluminiową i wstaw do piekarnika 150°C na 2 godziny — wstępne pieczenie sprawia że mięso odpada od kości.\n4. Przygotuj sos BBQ: zeszklij cebulę, dodaj ketchup, ocet jabłkowy, brązowy cukier, sos Worcestershire i wędzoną paprykę; gotuj 15 minut.\n5. Wyjmij żeberka z folii; posmaruj obficie sosem BBQ z obu stron.\n6. Połóż na gorącym grillu (lub grill pan) na 10–15 minut, obracając i smarując sosem co 3–4 minuty — chcemy skarmelizowaną, lekko przypalona glazurę.\n7. Podawaj z frytkami lub kukurydzą z grilla i dodatkowym sosem BBQ do maczania.',
     ingredients: [{ name: 'Żeberka wieprzowe', amount: '1,5 kg', calories: 3750 }, { name: 'Ketchup', amount: '200 g', calories: 220 }, { name: 'Brązowy cukier', amount: '3 łyżki', calories: 135 }, { name: 'Ocet', amount: '1 łyżka', calories: 3 }, { name: 'Przyprawy BBQ', amount: '30 g', calories: 60 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }],
     totalCalories: 4223, servings: 4,
@@ -1725,7 +1725,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'gr5', name: 'Grillowany łosoś z cytryną i koperkiem', category: 'Grillowane', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/gr5.webp',
     instructions: '1. Filety z łososia (4 × 150 g) osusz papierowym ręcznikiem; skóra musi być sucha — mokra klei się do rusztu.\n2. Skrop oliwą obie strony; posól i popieprz; na wierzch połóż cienkie plasterki cytryny i gałązki koperku.\n3. Grill rozgrzej do 200°C; ruszt posmaruj olejem lub użyj koszyka na ryby — łosoś jest delikatny i łatwo się rozpada.\n4. Połóż filety skórą do dołu; grilluj 4–5 minut bez ruszania — skóra stanie się chrupiąca.\n5. Delikatnie obróć szeroką łopatką; grilluj jeszcze 3–4 minuty od strony miąższu — mięso gotowe gdy jest nieprzezroczyste i łatwo się rozdziela widelcem.\n6. Sprawdź wnętrze: środek może być lekko różowy (medium) — łosoś nie musi być w pełni suchy, lepszy smak ma lekko niedopieczony.\n7. Podawaj z plasterkiem cytryny, masłem koperkowym i ryżem lub grillowanymi szparagami.',
     ingredients: [{ name: 'Filet z łososia', amount: '600 g', calories: 1236 }, { name: 'Cytryna', amount: '1 szt', calories: 20 }, { name: 'Koperek', amount: '1 pęczek', calories: 10 }, { name: 'Oliwa', amount: '2 łyżki', calories: 240 }, { name: 'Ryż', amount: '100 g', calories: 360 }, { name: 'Masło', amount: '30 g', calories: 215 }, { name: 'Olej', amount: '1 łyżeczka', calories: 40 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2121, servings: 4,
@@ -1733,7 +1733,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'gr6', name: 'Burger wołowy z grilla', category: 'Grillowane', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/gr6.webp',
     instructions: '1. Mięso mielone wołowe (20% tłuszczu — tłustsze = soczystsze) delikatnie wymieszaj z solą i pieprzem; nie wyrabiaj zbyt mocno — burger będzie twardy.\n2. Formuj kotlety: podziel na porcje po 180–200 g; uformuj kulę i spłaszcz do grubości ok. 2 cm; zrób wgłębienie kciukiem na środku — burger nie wypucha podczas grillowania.\n3. Schłódź burgery 15 minut w lodówce — utrzymają kształt na grillu.\n4. Grill rozgrzej bardzo mocno (240°C+); połóż burgery i grilluj 3 minuty bez ruszania — poruszanie = brak karmelizacji.\n5. Obróć raz; grilluj 3 minuty; 1 minutę przed końcem połóż plaster sera (cheddar lub gouda) — stopnieje.\n6. Bułki przekrój i lekko zgrilluj od strony miąższu 1 minutę.\n7. Składaj: sos (majonez+ketchup+musztarda), sałata, pomidor, ogórek kiszony, burger, cebula karamelizowana; jedz od razu.',
     ingredients: [{ name: 'Mielona wołowina 20%', amount: '720 g', calories: 1800 }, { name: 'Bułki do burgerów', amount: '4 szt', calories: 800 }, { name: 'Ser cheddar', amount: '100 g', calories: 400 }, { name: 'Sałata i warzywa', amount: '200 g', calories: 40 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Pomidor', amount: '1 szt', calories: 18 }, { name: 'Majonez', amount: '2 łyżki', calories: 180 }, { name: 'Musztarda', amount: '1 łyżka', calories: 15 }, { name: 'Ogórek kiszony', amount: '2 szt', calories: 18 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 3351, servings: 4,
@@ -1741,7 +1741,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'gr7', name: 'Grillowane warzywa z halloumi', category: 'Grillowane', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/gr7.webp',
     instructions: '1. Pokrój warzywa: cukinię w ukośne plastry 1 cm, paprykę w ćwiartki, bakłażana w plastry 1 cm, cebulę czerwoną w ósemki, szparagi całe.\n2. Skrop oliwą i wymieszaj; dopraw solą, pieprzem i suszonymi ziołami (oregano, bazylia, tymianek).\n3. Ser halloumi pokrój w plastry 1 cm; osusz papierowym ręcznikiem — wilgotny będzie się kleić.\n4. Grill rozgrzej do 200°C; warzywa grilluj na ruszcie 3–4 minuty z każdej strony aż pojawią się wyraźne ślady grilla i zmiękną.\n5. Halloumi połóż na bardzo gorący grill; grilluj 2–3 minuty z każdej strony — ser się nie roztopi (wysoka temperatura topnienia), ale powstanie złota skórka.\n6. Warzywa i halloumi ułóż na półmisku; posyp listkami świeżej bazylii lub mięty.\n7. Skrop oliwą extra virgin i sokiem z cytryny; podawaj z ciabattą lub pitą.',
     ingredients: [{ name: 'Ser halloumi', amount: '250 g', calories: 750 }, { name: 'Warzywa mieszane', amount: '600 g', calories: 180 }, { name: 'Oliwa z oliwek', amount: '3 łyżki', calories: 360 }, { name: 'Zioła i przyprawy', amount: '10 g', calories: 15 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Papryka', amount: '1 szt', calories: 45 }],
     totalCalories: 1447, servings: 3,
@@ -1749,7 +1749,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'gr8', name: 'Szaszłyki wieprzowe z cebulą', category: 'Grillowane', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1529563021893-cc83c992d75d?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/gr8.webp',
     instructions: '1. Karkówkę lub szynkę wieprzową (600 g) pokrój w sześcianki 3×3 cm; przełóż do miski.\n2. Marynata: olej (3 łyżki), ocet jabłkowy (2 łyżki), majeranek, czosnek, słodka papryka, kminek, sól i pieprz; marynuj 2–4 godziny.\n3. Cebulę pokrój w ósemki lub grube krążki, paprykę w kwadraty — podobnej wielkości co mięso.\n4. Moczzone patyczki (30 min w wodzie) nabijaj naprzemiennie: mięso, cebula, papryka, mięso.\n5. Grill rozgrzej do 200°C; szaszłyki układaj na ruszcie; grilluj 15–20 minut obracając co 5 minut.\n6. Sprawdź wypieczenie: mięso gotowe gdy jest białe w środku (65–70°C wewnętrzna temp.) — wieprzowina musi być w pełni ugotowana.\n7. Podawaj z chlebem, sosem czosnkowym i surówką z kapusty białej.',
     ingredients: [{ name: 'Karkówka wieprzowa', amount: '600 g', calories: 1620 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Papryka', amount: '2 szt', calories: 60 }, { name: 'Olej i przyprawy', amount: '40 g', calories: 250 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Kapusta', amount: '500 g', calories: 125 }, { name: 'Ocet', amount: '1 łyżka', calories: 3 }],
     totalCalories: 2153, servings: 3,
@@ -1757,7 +1757,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'gr9', name: 'Skrzydełka z grilla w sosie miodowo-czosnkowym', category: 'Grillowane', time: '50 min',
-    thumbnail: 'https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/gr9.webp',
     instructions: '1. Skrzydełka (1 kg) umyj, osusz i odetnij końcówki skrzydła; możesz podzielić w stawie na 2 części.\n2. Gotuj skrzydełka w osolonej wodzie 15 minut — wstępne gotowanie skraca czas grillowania i sprawia że środek jest na pewno ugotowany.\n3. Wyjmij, osusz; sos: miód (3 łyżki), sos sojowy (2 łyżki), czosnek (4 ząbki starty), imbir, papryczka chili; wymieszaj.\n4. Zanurz skrzydełka w sosie i marynuj 30 minut.\n5. Grill rozgrzej do 200°C; skrzydełka połóż i grilluj 6–8 minut z każdej strony smarując pozostałym sosem.\n6. Ostatnie 2 minuty podnieś temperaturę — sos skarmelizuje się i zrobi się lepka glazura.\n7. Podawaj z sosem niebieskiego sera lub rancz do maczania, z selerem naciowym i marchewką.',
     ingredients: [{ name: 'Skrzydełka kurczaka', amount: '1 kg', calories: 2300 }, { name: 'Miód', amount: '3 łyżki', calories: 180 }, { name: 'Sos sojowy', amount: '2 łyżki', calories: 20 }, { name: 'Czosnek', amount: '4 ząbki', calories: 20 }, { name: 'Marchew', amount: '2 szt', calories: 50 }, { name: 'Sól', amount: 'szczypta', calories: 0 }, { name: 'Imbir świeży', amount: '2 cm', calories: 8 }],
     totalCalories: 2578, servings: 4,
@@ -1765,7 +1765,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'gr10', name: 'Grillowana kukurydza z masłem ziołowym', category: 'Grillowane', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1551754655-cd27e38d2076?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/gr10.webp',
     instructions: '1. Kolby kukurydzy (4 szt) obierz z liści i wąsów; opcjonalnie możesz moczyć w zimnej wodzie 30 minut — liście bardziej soczyste.\n2. Masło ziołowe: miękkie masło (100 g) wymieszaj z posiekaną natką pietruszki, czosnkiem (2 ząbki), sokiem z limonki i solą; uformuj w rulonik w folii, wstaw do lodówki.\n3. Grill rozgrzej do 200°C; kukurydzę posmaruj oliwą lub roztopionym masłem.\n4. Połóż kolby na grillu; grilluj 15–18 minut obracając co 3–4 minuty — ziarna powinny zrobić się złote z brązowymi plamkami.\n5. Gdy kukurydza jest gotowa (ziarna miękkie po nakłuciu), zdejmij z grilla.\n6. Od razu połóż plaster zimnego masła ziołowego na gorącą kukurydzę — stopnieje tworząc aromatyczny sos.\n7. Posyp solą morską; opcjonalnie startym parmezanem i chili; podawaj natychmiast.',
     ingredients: [{ name: 'Kukurydza', amount: '4 kolby', calories: 480 }, { name: 'Masło', amount: '100 g', calories: 720 }, { name: 'Natka pietruszki', amount: '1 pęczek', calories: 20 }, { name: 'Czosnek', amount: '2 ząbki', calories: 10 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 120 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1350, servings: 4,
@@ -1775,7 +1775,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   // ── KUCHNIA REGIONALNA ────────────────────────────────────────────────────
   {
     id: 'kr1', name: 'Bigos myśliwski', category: 'Kuchnia regionalna', time: '3 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/kr1.webp',
     instructions: '1. Kapustę kiszoną (1 kg) odciśnij z nadmiaru soku; grubo posiekaj — jeśli bardzo kwaśna, przepłucz raz zimną wodą; świeżą kapustę (500 g) szatkuj.\n2. Mięsa pokrój w kostkę: boczek wędzony (200 g), kiełbasę myśliwską (300 g), resztki mięs pieczonych lub gulaszowych (300 g).\n3. Na głębokiej patelni obsmaż boczek na złoto; dodaj kiełbasę i obsmaż; wyjmij mięsa, zostaw tłuszcz.\n4. Na tym tłuszczu zeszklij cebulę; dodaj obie kapusty i duś mieszając 10 minut.\n5. Przełóż do garnka; dodaj mięsa, namoczone i ugotowane grzyby suszone (50 g) z wodą z moczenia przecedzoną przez gazę, liść laurowy, ziele angielskie, pieprz, majeranek.\n6. Duś pod przykryciem na małym ogniu 1,5–2 godziny mieszając co 30 minut; dodaj kieliszek czerwonego wina lub śliwowicy.\n7. Dopraw do smaku; najlepszy jest następnego dnia — bigos odgrzewany kilkukrotnie nabiera głębi; podawaj z ciemnym chlebem.',
     ingredients: [{ name: 'Kapusta kiszona', amount: '1 kg', calories: 100 }, { name: 'Kiełbasa myśliwska', amount: '300 g', calories: 900 }, { name: 'Boczek wędzony', amount: '200 g', calories: 680 }, { name: 'Grzyby suszone', amount: '50 g', calories: 117 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Wino', amount: '100 ml', calories: 85 }, { name: 'Kapusta biała', amount: '500 g', calories: 125 }, { name: 'Resztki mięs pieczonych', amount: '300 g', calories: 750 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2837, servings: 6,
@@ -1799,7 +1799,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'kr5', name: 'Żurek śląski z jajkiem i kiełbasą', category: 'Kuchnia regionalna', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/kr5.webp',
     instructions: '1. Przygotuj wywar: wstaw do garnka żebro lub kawałek boczku wędzonego, zalej 1,5 l zimnej wody; dodaj marchew, pietruszkę, cebulę; gotuj 30 minut.\n2. Kiełbasę białą wstaw i gotuj razem przez ostatnie 15 minut — wchłonie aromaty wywaru.\n3. Wyjmij mięsa; wywar przecedź; kiełbasę pokrój w plastry.\n4. Do wywaru wlej zakwas żytni (500 ml — śląski żurek jest gęstszy od staropolskiego); dodaj starty czosnek i majeranek.\n5. Zagotuj; zrób zasmażkę: łyżkę masła roztop, dodaj łyżkę mąki, mieszaj 1 minutę; wlej do zupy mieszając — zagęści.\n6. Dopraw do smaku; do każdego talerza włóż pokrojone plastry kiełbasy i połówkę ugotowanego na twardo jajka.\n7. Podawaj gorący z chlebem lub w wydrążonej bułce chlebowej jako "chlebku".',
     ingredients: [{ name: 'Zakwas żytni', amount: '500 ml', calories: 160 }, { name: 'Biała kiełbasa', amount: '400 g', calories: 880 }, { name: 'Jajka', amount: '4 szt', calories: 312 }, { name: 'Boczek wędzony', amount: '150 g', calories: 510 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Marchew', amount: '2 szt', calories: 50 }, { name: 'Mąka pszenna', amount: '1 łyżka', calories: 36 }, { name: 'Masło', amount: '15 g', calories: 108 }, { name: 'Pietruszka (korzeń)', amount: '1 szt', calories: 55 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2206, servings: 4,
@@ -1807,7 +1807,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'kr6', name: 'Oscypek z grilla z żurawiną', category: 'Kuchnia regionalna', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/kr6.webp',
     instructions: '1. Oscypek (250 g) pokrój w plastry grubości ok. 1 cm — za cienkie się rozpadną, za grube nie nagrzeją w środku.\n2. Patelnia grillowa lub grill: rozgrzej MOCNO na dużym ogniu bez tłuszczu — ser będzie się grillować na suchej powierzchni.\n3. Plastry oscypka połóż na gorącą patelnię; grilluj 2–3 minuty bez ruszania — powstanie złota, lekko przypalona skórka.\n4. Delikatnie odwróć szeroką łopatką; grilluj drugą stronę 1–2 minuty — oscypek nie stopnieje dzięki swojej zwartej strukturze.\n5. Sos żurawinowy: dżem żurawinowy (3 łyżki) podgrzej z łyżką wody i odrobiną soku z pomarańczy do konsystencji sosu.\n6. Ułóż grillowane plastry oscypka na talerzu.\n7. Polej sosem żurawinowym; udekoruj listkami świeżej mięty; podawaj z ciepłym pieczywem lub samodzielnie jako przekąska.',
     ingredients: [{ name: 'Oscypek', amount: '250 g', calories: 875 }, { name: 'Dżem żurawinowy', amount: '100 g', calories: 260 }, { name: 'Zioła', amount: '10 g', calories: 5 }],
     totalCalories: 1140, servings: 3,
@@ -1815,7 +1815,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'kr7', name: 'Czernina (zupa z kaczki)', category: 'Kuchnia regionalna', time: '2 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1547592180-85f173990554?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/kr7.webp',
     instructions: '1. Podroby z kaczki (szyja, skrzydła, żołądek, serce) zalej 2 l zimnej wody; zagotuj, zbieraj szumowiny przez 10 minut.\n2. Dodaj włoszczyznę (marchew, pietruszka, seler, cebula), liść laurowy, ziele angielskie i pieprz; gotuj na małym ogniu 1,5 godziny.\n3. Osobno namocz śliwki i morele suszone (po 100 g) przez 30 minut; ugotuj do miękkości z łyżką cukru.\n4. Wywar przecedź przez gęste sito; mięso z podrobów obierz z kości i pokrój drobno.\n5. Do wywaru dodaj krew kacza (150 ml) wymieszaną z łyżką octu — ocet zapobiega ścięciu krwi; gotuj na małym ogniu stale mieszając.\n6. Dodaj ugotowane owoce z sokiem, drobno posiekane mięso; dopraw cukrem, octem i solą do smaku — zupa powinna być kwaśno-słodka.\n7. Zagęść łyżką mąki rozrobionej w zimnej śmietanie; podawaj z kluskami lub łazankami.',
     ingredients: [{ name: 'Podroby z kaczki', amount: '600 g', calories: 780 }, { name: 'Krew kacza', amount: '150 ml', calories: 90 }, { name: 'Śliwki suszone', amount: '100 g', calories: 240 }, { name: 'Morele suszone', amount: '100 g', calories: 241 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Marchew', amount: '2 szt', calories: 50 }, { name: 'Seler', amount: '1/4 szt', calories: 20 }, { name: 'Mąka pszenna', amount: '1 łyżka', calories: 36 }, { name: 'Cukier', amount: '2 łyżki', calories: 100 }, { name: 'Śmietana', amount: '100 ml', calories: 184 }, { name: 'Pietruszka (korzeń)', amount: '1 szt', calories: 55 }, { name: 'Ocet', amount: '1 łyżka', calories: 3 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1879, servings: 4,
@@ -1823,7 +1823,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'kr8', name: 'Potrawa grzybowa z leśnych grzybów', category: 'Kuchnia regionalna', time: '1 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/kr8.webp',
     instructions: '1. Grzyby suszone (50 g) namocz na noc lub min. 2 godziny w ciepłej wodzie; świeże grzyby leśne (400 g) — podgrzybki, prawdziwki — oczyść i pokrój w grubsze plastry.\n2. Cebulę (2 szt) pokrój w piórka; smaż na maśle (30 g) na średnim ogniu 10 minut do złota i miękkości.\n3. Dodaj świeże grzyby; smaż na dużym ogniu 5–7 minut aż odparuje woda — grzyby mają tendencję do puszczania dużo wody.\n4. Dodaj namoczone i pokrojone grzyby suszone z wodą z moczenia (przecedzoną przez gazę by usunąć piasek).\n5. Wlej śmietanę 30% (150 ml); duś razem 10 minut; dodaj tymianek, majeranek, sól i pieprz.\n6. Sos zagęść jeśli potrzeba — łyżka mąki rozrobiona w zimnej wodzie, wmieszaj i gotuj 3 minuty; sos powinien lekko oblewać łyżkę.\n7. Podawaj z kaszą gryczaną, ziemniakami lub kluskami śląskimi; posyp natką pietruszki.',
     ingredients: [{ name: 'Grzyby leśne świeże', amount: '400 g', calories: 120 }, { name: 'Grzyby suszone', amount: '50 g', calories: 117 }, { name: 'Śmietana 30%', amount: '150 ml', calories: 390 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Kasza', amount: '150 g', calories: 520 }, { name: 'Mąka pszenna', amount: '1 łyżka', calories: 36 }, { name: 'Masło', amount: '30 g', calories: 215 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1483, servings: 3,
@@ -1841,7 +1841,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sw2', name: 'Karp po żydowsku w galarecie', category: 'Wigilia', time: '2 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sw2.webp',
     instructions: '1. Karpia (1,5 kg całego) wypatroszonego pokrój w dzwonka grubości 3–4 cm; skrop sokiem z cytryny i solą; odłóż na 30 minut.\n2. Cebulę (3 szt) pokrój w grube krążki; marchew w plastry; natrzyj patelnię cebulą.\n3. W głębokiej patelni lub rondlu ułóż naprzemiennie warstwę cebuli, marchwi i kawałki ryby; wlej tyle wody by prawie przykryła rybę.\n4. Dodaj cukier (1–2 łyżki — danie powinno być słodkawe), rodzynki (50 g), migdały (30 g), liść laurowy, pieprz, sól; zagotuj.\n5. Gotuj na małym ogniu pod przykryciem 40 minut — ryba powinna być miękka i odchodzić od ości.\n6. Ostrożnie wyjmij kawałki ryby i ułóż w głębokim naczyniu; wywar z warzywami przelej na rybę; wstaw do lodówki na minimum 4 godziny.\n7. Podawaj zimny karp w stężałej galarecie; tradycyjnie na Wigilię z chrzanem lub sosem chrzanowym.',
     ingredients: [{ name: 'Karp', amount: '1,5 kg', calories: 1800 }, { name: 'Cebula', amount: '3 szt', calories: 120 }, { name: 'Marchew', amount: '2 szt', calories: 50 }, { name: 'Rodzynki', amount: '50 g', calories: 150 }, { name: 'Cukier', amount: '2 łyżki', calories: 100 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Migdały', amount: '30 g', calories: 174 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2411, servings: 6,
@@ -1849,7 +1849,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sw3', name: 'Śledź w śmietanie z cebulą', category: 'Wigilia', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1502741338009-cac2772e18bc?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sw3.webp',
     instructions: '1. Płaty śledziowe (350 g) — użyj filetów w zalewie — namocz w zimnej wodzie przez 1–2 godziny zmieniając wodę raz; odsól do odpowiedniego smaku — nie za słone.\n2. Cebulę (2 szt) pokrój w bardzo cienkie piórka lub krążki; opcjonalnie na 10 minut zalej łyżką octu jabłkowego i łyżką cukru — stanie się łagodniejsza.\n3. Śmietana kwaśna (200 ml) + majonez (2 łyżki) = sos; wymieszaj; dopraw solą, białym pieprzem i szczyptą cukru.\n4. Śledzie osusz, pokrój w kawałki 3–4 cm.\n5. Wymieszaj śledzie z odciśniętą cebulą i sosem śmietanowym; delikatnie, by kawałki się nie rozpadły.\n6. Przełóż do salaterki, przykryj folią, wstaw do lodówki na minimum 2 godziny — smaki się połączą.\n7. Podawaj jako przystawkę na Wigilię lub Nowy Rok z ciemnym pieczywem; posyp koperkiem lub natką pietruszki.',
     ingredients: [{ name: 'Filety śledziowe', amount: '350 g', calories: 630 }, { name: 'Śmietana kwaśna', amount: '200 ml', calories: 300 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Majonez', amount: '2 łyżki', calories: 180 }, { name: 'Cukier', amount: '1 łyżka', calories: 50 }, { name: 'Ocet', amount: '1 łyżka', calories: 3 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1243, servings: 4,
@@ -1857,7 +1857,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sw4', name: 'Piernik staropolski', category: 'Boże Narodzenie', time: '2 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sw4.webp',
     instructions: '1. Miód (300 g) i masło (150 g) podgrzej w rondelku na małym ogniu tylko do rozpuszczenia; wymieszaj, ostudź do temperatury pokojowej — gorące zabije drożdże i trudniej będzie wyrobieniu ciasto.\n2. Wymieszaj suche składniki: mąkę (500 g), sodę (1 łyżeczka), kakao (2 łyżki) i mieszankę piernikową (2 łyżki — cynamon, imbir, goździki, kardamon, gałka).\n3. Dodaj ostudzone miód-masło, 2 jajka; wyrób gładkie ciasto; w razie potrzeby dodaj łyżkę mleka.\n4. Ciasto owiń w folię i wstaw do lodówki na minimum 12 godzin (najlepiej 24 h) — ciasto "dojrzewa" i staje się aromatyczne.\n5. Następnego dnia piekarnik nagrzej do 180°C; ciasto rozwałkuj na 5 mm; wycinaj kształty foremkami lub przełóż do formy keksowej.\n6. Piecz 20–25 minut (foremki) lub 40–50 minut (keks); piernik gotowy gdy patyczek wychodzi suchy.\n7. Ostudź całkowicie; polej lukrem (cukier puder + sok z cytryny) lub czekoladą; piernik smakuje najlepiej po 2–3 dniach.',
     ingredients: [{ name: 'Mąka pszenna', amount: '500 g', calories: 1700 }, { name: 'Miód', amount: '300 g', calories: 900 }, { name: 'Masło', amount: '150 g', calories: 1080 }, { name: 'Mieszanka piernikowa', amount: '20 g', calories: 50 }, { name: 'Jajka', amount: '2 szt', calories: 156 }, { name: 'Mleko', amount: '1 łyżka', calories: 8 }, { name: 'Cukier', amount: '2 łyżki', calories: 100 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }],
     totalCalories: 4011, servings: 15,
@@ -1865,7 +1865,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sw5', name: 'Makowiec tradycyjny', category: 'Boże Narodzenie', time: '3 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sw5.webp',
     instructions: '1. Mak (400 g) zalej wrzątkiem, odstaw 15 minut; odcedź dokładnie przez gazę ściskając — wilgotny mak rozmaknie ciasto.\n2. Zmiel mak w maszynce lub blenderze do konsystencji pasty; dodaj miód (4 łyżki), cukier (100 g), rodzynki (100 g), namoczone w rumie, skórkę pomarańczową, posiekane orzechy i migdały, cynamon, kardamon.\n3. Ciasto drożdżowe: mąkę (600 g) wymieszaj z drożdżami (25 g świeżych), ciepłym mlekiem (200 ml), cukrem (50 g), jajkami (3 szt), masłem (100 g) i szczyptą soli; wyrób i odstaw do wyrośnięcia na 1 godzinę.\n4. Wyrośnięte ciasto rozwałkuj na prostokąt 30×40 cm grubości ok. 8 mm.\n5. Rozsmaruj nadzienie makowe równomiernie zostawiając 2 cm margines; zroluj ciasno od dłuższego boku; końce zakryj.\n6. Przełóż do formy keksowej złączeniem do dołu; odstaw do wyrośnięcia 30 minut; piecz 180°C przez 45–50 minut.\n7. Ostudź w formie 15 minut; wyjmij i polej lukrem lub polewą czekoladową.',
     ingredients: [{ name: 'Mak mielony', amount: '400 g', calories: 1720 }, { name: 'Mąka pszenna', amount: '600 g', calories: 2040 }, { name: 'Miód i cukier', amount: '100 g + 150 g', calories: 904 }, { name: 'Rodzynki i orzechy', amount: '200 g', calories: 660 }, { name: 'Jajka', amount: '3 szt', calories: 234 }, { name: 'Mleko', amount: '200 ml', calories: 100 }, { name: 'Masło', amount: '100 g', calories: 717 }, { name: 'Drożdże', amount: '25 g', calories: 25 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 6400, servings: 16,
@@ -1873,7 +1873,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sw6', name: 'Kutia wigilijna', category: 'Wigilia', time: '2 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sw6.webp',
     instructions: '1. Pszenicę kutia (400 g) namocz przez noc; gotuj w osolonej wodzie przez 1,5–2 godziny do miękkości — ziarna muszą być miękkie ale nie rozpadające się.\n2. Mak (200 g) zalej wrzątkiem, odstaw 15 minut; odcedź i zmiel przez maszynkę lub zblenduj; wymieszaj z miodem (4 łyżki) i cukrem (2 łyżki).\n3. Orzechy włoskie (100 g) posiekaj grubo; migdały (50 g) zblanszuj i posiekaj; rodzynki (100 g) namocz w ciepłej wodzie lub rumie na 20 minut.\n4. Ugotowaną pszenicę odcedź i schłodź; wymieszaj z masy makową.\n5. Dodaj orzechy, migdały, rodzynki; wymieszaj; dopraw miodem do smaku — kutia powinna być wyraźnie słodka.\n6. Opcjonalnie dodaj skórkę pomarańczową, kardamon i cynamon.\n7. Przełóż do miseczek; wstaw na 2 godziny do lodówki; podawaj schłodzoną jako jeden z wigilijnych potraw.',
     ingredients: [{ name: 'Pszenica kutia', amount: '400 g', calories: 1320 }, { name: 'Mak', amount: '200 g', calories: 860 }, { name: 'Miód', amount: '4 łyżki', calories: 240 }, { name: 'Orzechy, migdały i rodzynki', amount: '250 g', calories: 1244 }, { name: 'Cukier', amount: '2 łyżki', calories: 100 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 3764, servings: 10,
@@ -1897,7 +1897,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sw9', name: 'Żurek wielkanocny z jajkiem i kiełbasą', category: 'Wielkanoc', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sw9.webp',
     instructions: '1. Wywar wielkanocny: biała kiełbasa (500 g), kawałek wędzonki i włoszczyzna; zalej 2 l zimnej wody; gotuj 30 minut; wyjmij kiełbasę, kiełbasę pokrój w plastry.\n2. Wywar przecedź; wlej zakwas żytni (600 ml) — świąteczny żurek jest wydatny i treściwy.\n3. Dodaj czosnek (4 ząbki starty), majeranek (łyżka), chrzan (łyżka tartego) — wielkanocny żurek ma intensywny smak.\n4. Zagotuj mieszając; dopraw solą, pieprzem; zagęść jeśli potrzeba łyżką mąki w śmietanie.\n5. Jajka ugotowane na twardo (6 szt) pokrój na połówki.\n6. Do każdego talerza wrzuć plastry kiełbasy i połówkę jajka; zalej gorącym żurkiem.\n7. Podawaj z chrzanem, świeżym pieczywem lub w wydrążonym chlebie; tradycyjnie jako świąteczne śniadanie wielkanocne.',
     ingredients: [{ name: 'Biała kiełbasa', amount: '500 g', calories: 1100 }, { name: 'Zakwas żytni', amount: '600 ml', calories: 192 }, { name: 'Jajka', amount: '6 szt', calories: 468 }, { name: 'Chrzan', amount: '30 g', calories: 30 }, { name: 'Czosnek', amount: '4 ząbki', calories: 20 }, { name: 'Mąka pszenna', amount: '1 łyżka', calories: 36 }, { name: 'Śmietana', amount: '3 łyżki', calories: 83 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1929, servings: 5,
@@ -1923,7 +1923,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sm3', name: 'Łosoś z cytryną i ziołami', category: 'Śródziemnomorska', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sm3.webp',
     instructions: '1. Piekarnik rozgrzej do 200°C; blachę wyłóż papierem do pieczenia.\n2. Filety z łososia osusz papierowym ręcznikiem — wilgoć przeszkadza w równomiernym pieczeniu.\n3. W miseczce wymieszaj oliwę z oliwek (2 łyżki), sok z cytryny, starty czosnek, posiekaną natkę pietruszki, sól i pieprz.\n4. Każdy filet posmaruj marynatą z obu stron; ułóż skórą do dołu na blasze.\n5. Na wierzchu ułóż cienkie plasterki cytryny i gałązki świeżego tymianku lub rozmarynu.\n6. Piecz 12–15 minut — łosoś jest gotowy, gdy widelec wchodzi bez oporu, a środek jest jeszcze lekko różowy.\n7. Podawaj natychmiast z sałatką śródziemnomorską lub gotowanymi warzywami; skrop resztą soku z cytryny.',
     ingredients: [{ name: 'Filet z łososia', amount: '600 g', calories: 1236 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Czosnek', amount: '2 ząbki', calories: 10 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1508, servings: 4,
@@ -1931,7 +1931,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sm4', name: 'Dorsz z oliwkami i kaparami', category: 'Śródziemnomorska', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sm4.webp',
     instructions: '1. Filety z dorsza osusz, posolś i popieprz z obu stron; posyp skórką z cytryny.\n2. Na głębokiej patelni rozgrzej oliwę (2 łyżki) na średnim ogniu; usmaż rybę po 3–4 min z każdej strony do złotego koloru.\n3. Rybę wyjmij i odłóż; na tej samej patelni zeszklij drobno posiekaną cebulę (5 min).\n4. Dodaj starty czosnek (2 ząbki), pomidory z puszki (400 g), oliwki czarne (80 g) i kapary (2 łyżki).\n5. Duś sos 10 minut, mieszając co jakiś czas, aż lekko zgęstnieje.\n6. Przełóż filety z dorsza z powrotem do sosu; przykryj i podgrzewaj 3–4 minuty.\n7. Posyp świeżą pietruszką i podawaj z ryżem basmati lub ciabattą do wylizywania sosu.',
     ingredients: [{ name: 'Filet z dorsza', amount: '600 g', calories: 588 }, { name: 'Oliwki czarne', amount: '80 g', calories: 96 }, { name: 'Pomidory z puszki', amount: '400 g', calories: 80 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 240 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Czosnek', amount: '2 ząbki', calories: 10 }, { name: 'Ryż', amount: '100 g', calories: 360 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1436, servings: 4,
@@ -1955,7 +1955,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sm7', name: 'Bakłażan pieczony z fetą', category: 'Śródziemnomorska', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sm7.webp',
     instructions: '1. Bakłażan przekrój wzdłuż na pół; natnij miąższ w kratkę nożem (nie przecinając skóry) — ułatwi pieczenie i wchłonięcie przypraw.\n2. Posól przekrojone połówki i odstaw na 20 minut; otrzyj sól i sok papierowym ręcznikiem (usuwa gorycz).\n3. Każdą połówkę natrzyj oliwą, czosnkiem i oregano; ułóż miąższem do góry na blasze wyłożonej papierem.\n4. Piecz w 200°C przez 25–30 minut, aż miąższ będzie miękki i lekko złocisty.\n5. Na każdą połówkę rozkrusz fetę, dodaj ćwiartki pomidorków cherry i posyp kaparami.\n6. Piecz jeszcze 10 minut, aż feta lekko się przyrumieni.\n7. Podawaj gorący lub w temperaturze pokojowej, posypany świeżą bazylią i skropiony oliwą.',
     ingredients: [{ name: 'Bakłażan', amount: '2 szt', calories: 100 }, { name: 'Feta', amount: '150 g', calories: 375 }, { name: 'Oliwa z oliwek', amount: '3 łyżki', calories: 360 }, { name: 'Pomidorki cherry', amount: '200 g', calories: 36 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 886, servings: 4,
@@ -1979,7 +1979,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sm10', name: 'Sałatka z soczewicą i fetą', category: 'Śródziemnomorska', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sm10.webp',
     instructions: '1. Soczewicę zieloną opłucz i gotuj w lekko osolonej wodzie 20 minut — ma być miękka, ale nie rozpadająca się.\n2. Odcedź i przelej zimną wodą; ostudź do temperatury pokojowej.\n3. Paprykę czerwoną pokrój w drobną kostkę; cukinię zetrzyj na grubej tarce lub pokrój cienko.\n4. Szpinak baby dodaj w całości; cebulę czerwoną pokrój w cieniutkie piórka.\n5. W dużej misce połącz soczewicę ze szpinakiem, papryką, cukinią i cebulą.\n6. Dressing: 3 łyżki oliwy + sok z cytryny + łyżeczka musztardy dijon + sól + pieprz; wymieszaj trzepaczką.\n7. Polej sałatkę dressingiem, wymieszaj; rozkrusz na wierzchu fetę i posyp orzechami włoskimi.',
     ingredients: [{ name: 'Soczewica zielona', amount: '250 g', calories: 875 }, { name: 'Feta', amount: '100 g', calories: 250 }, { name: 'Szpinak baby', amount: '100 g', calories: 23 }, { name: 'Oliwa z oliwek', amount: '3 łyżki', calories: 360 }, { name: 'Cebula czerwona', amount: '1 szt', calories: 40 }, { name: 'Orzechy', amount: '50 g', calories: 320 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Musztarda', amount: '1 łyżka', calories: 15 }, { name: 'Papryka', amount: '1 szt', calories: 45 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1945, servings: 4,
@@ -2005,7 +2005,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk3', name: 'Omlet ze szpinakiem i pomidorami', category: 'Niskokaloryczne', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk3.webp',
     instructions: '1. W misce roztrzep 3 jajka i 2 białka z odrobiną soli i pieprzu — białka dodają objętości bez kalorii.\n2. Patelnię (26 cm) skrop olejem lub spryskaj olejem w sprayu; rozgrzej na średnim ogniu.\n3. Szpinak (garść) wrzuć na chwilę i podduś 1–2 minuty aż zwiędnie; odsącz.\n4. Wlej masę jajeczną; gotuj bez mieszania, aż brzegi zaczną się ściągać (ok. 2 min).\n5. Na połowę omletu nałóż szpinak, pokrojone pomidorki cherry i ewentualnie łyżkę serka cottage.\n6. Złóż omlet na pół — delikatnie podsuń szpatułkę pod jeden brzeg i przełóż na drugą stronę.\n7. Smaż jeszcze 1 minutę; wyłóż na talerz i podawaj z kromką chleba razowego.',
     ingredients: [{ name: 'Jajka', amount: '3 szt', calories: 234 }, { name: 'Szpinak', amount: '80 g', calories: 18 }, { name: 'Pomidorki cherry', amount: '100 g', calories: 18 }, { name: 'Olej w sprayu', amount: '2 porcje', calories: 14 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 284, servings: 2,
@@ -2013,7 +2013,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk4', name: 'Sałatka z tuńczykiem i fasolką', category: 'Niskokaloryczne', time: '10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk4.webp',
     instructions: '1. Tuńczyk w wodzie odsącz na sitku; podziel widelcem na kawałki — nie mieszaj zbyt intensywnie, żeby zachować strukturę.\n2. Fasolkę szparagową ugotuj w osolonej wodzie 5 minut (lub użyj z puszki); odcedź i przelej zimną wodą.\n3. Pomidory pokrój w ósemki; cebulę czerwoną cienko w piórka; sałatę porwij na kawałki.\n4. Jajka ugotowane na twardo (7 minut) obierz i pokrój w ćwiartki.\n5. Na talerzu ułóż sałatę; na niej rozłóż kolejno tuńczyka, fasolkę, pomidory, cebulę i jajka.\n6. Dressing: 1 łyżka oliwy + sok z cytryny + łyżeczka musztardy + sól + pieprz; wymieszaj.\n7. Polej sałatkę dressingiem tuż przed podaniem; posyp świeżą natką lub koperkiem.',
     ingredients: [{ name: 'Tuńczyk w wodzie', amount: '200 g', calories: 182 }, { name: 'Fasolka szparagowa', amount: '200 g', calories: 44 }, { name: 'Jajka', amount: '2 szt', calories: 156 }, { name: 'Oliwa', amount: '1 łyżka', calories: 120 }, { name: 'Cebula czerwona', amount: '1/2 szt', calories: 20 }, { name: 'Pomidory', amount: '200 g', calories: 36 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Musztarda', amount: '1 łyżka', calories: 15 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 595, servings: 2,
@@ -2021,7 +2021,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk5', name: 'Kurczak cytrynowy pieczony', category: 'Niskokaloryczne', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk5.webp',
     instructions: '1. Filety z kurczaka (4 szt) umyj, osusz i nakłuj widelcem — marynata lepiej wniknie.\n2. Marynata: sok z 2 cytryn, 1 łyżka oliwy, 3 ząbki czosnku startego, tymianek, oregano, sól, pieprz; zmieszaj.\n3. Kurczaka umieść w zamykanym woreczku lub misce z marynatą; odstaw minimum 30 minut (najlepiej na noc).\n4. Piekarnik rozgrzej do 200°C; formę żaroodporną skrop olejem w sprayu.\n5. Kurczaka ułóż w formie; wokół rozłóż plasterki cytryny i czosnek.\n6. Piecz 25–30 minut, w połowie obracając; kurczak jest gotowy gdy sok przy nakłuciu jest przezroczysty.\n7. Podawaj z gotowanymi warzywami lub sałatką — bez dodatku tłuszczowego garne danie ma tylko ok. 280 kcal/porcję.',
     ingredients: [{ name: 'Filet z kurczaka', amount: '600 g', calories: 990 }, { name: 'Cytryna', amount: '2 szt', calories: 34 }, { name: 'Oliwa', amount: '1 łyżka', calories: 120 }, { name: 'Czosnek', amount: '3 ząbki', calories: 15 }, { name: 'Olej w sprayu', amount: '2 porcje', calories: 14 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1173, servings: 4,
@@ -2029,7 +2029,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk6', name: 'Sałatka z grillowanym kurczakiem', category: 'Niskokaloryczne', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk6.webp',
     instructions: '1. Filet z kurczaka posolš, popieprz i natrzyj papryką wędzoną; grilluj na suchej patelni grillowej 4–5 min z każdej strony.\n2. Kurczaka odstaw na 5 minut, a następnie pokrój w paski lub kostkę — odpoczynek zachowuje soczystość.\n3. Rukolę umyj i osusz; ogórka pokrój w plasterki; rzodkiewki w cienkie krążki.\n4. Pomidorki cherry przekrój na pół; awokado obierz i pokrój w plastry.\n5. W misce wyłóż rukolę, na niej ułóż warzywa i kawałki kurczaka.\n6. Dressing light: 1 łyżka oliwy + sok z cytryny + łyżeczka miodu + sól + pieprz.\n7. Polej sałatkę dressingiem i podawaj natychmiast — rukola więdnie szybko po polaniu.',
     ingredients: [{ name: 'Filet z kurczaka', amount: '300 g', calories: 495 }, { name: 'Rukola', amount: '80 g', calories: 20 }, { name: 'Awokado', amount: '1/2 szt', calories: 120 }, { name: 'Oliwa', amount: '1 łyżka', calories: 120 }, { name: 'Pomidorki cherry', amount: '150 g', calories: 27 }, { name: 'Miód', amount: '1 łyżeczka', calories: 21 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Ogórek', amount: '1 szt', calories: 23 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 843, servings: 2,
@@ -2037,7 +2037,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk7', name: 'Pieczone warzywa z fetą', category: 'Niskokaloryczne', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk7.webp',
     instructions: '1. Piekarnik rozgrzej do 220°C; blaszkę wyłóż papierem do pieczenia.\n2. Cukinię, paprykę czerwoną i żółtą, bakłażana i cebulę czerwoną pokrój w podobnie duże kawałki (2–3 cm).\n3. Warzywa wrzuć do miski; polej 2 łyżkami oliwy, posyp oregano, solą i pieprzem; wymieszaj rękoma.\n4. Rozłóż równomiernie na blasze w jednej warstwie — nałożone na siebie będą się dusić, nie piec.\n5. Piecz 25–30 minut, w połowie odwracając; warzywa mają być miękkie i lekko skarmelizowane na brzegach.\n6. Na gorące warzywa rozkrusz fetę (100 g); wróć do piekarnika na 5 minut.\n7. Posyp świeżą bazylią lub tymiankiem; podawaj z pieczywem razowym lub jako dodatek do białka.',
     ingredients: [{ name: 'Cukinia', amount: '1 szt', calories: 50 }, { name: 'Papryka', amount: '2 szt', calories: 60 }, { name: 'Bakłażan', amount: '1 szt', calories: 50 }, { name: 'Feta', amount: '100 g', calories: 250 }, { name: 'Oliwa', amount: '2 łyżki', calories: 240 }, { name: 'Cebula czerwona', amount: '1 szt', calories: 40 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 690, servings: 4,
@@ -2045,7 +2045,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk8', name: 'Wrap z tuńczykiem i warzywami', category: 'Niskokaloryczne', time: '10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk8.webp',
     instructions: '1. Tuńczyk w wodzie odsącz dokładnie; wymieszaj z łyżką jogurtu greckiego, sokiem z cytryny, solą i pieprzem — kremowe wiązanie bez majonezu.\n2. Papryczkę, ogórka i pomidory pokrój w drobną kostkę; odsącz na ręczniku kuchennym.\n3. Awokado rozgnieć widelcem z sokiem z limonki i solą — prosty guacamole.\n4. Tortillę podgrzej 30 sekund na suchej patelni lub w mikrofalówce — ciepła jest bardziej elastyczna i nie pęka.\n5. Na środku tortilli rozsmaruj guacamole, na nim nałóż tuńczyka i warzywa; dodaj garść rukoli lub sałaty.\n6. Zwiń ciasno: najpierw złóż dolny brzeg, następnie oba boki, a na końcu zwiń do góry.\n7. Przekrój na pół po skosie i podawaj; możesz zawinąć w folię, żeby nie rozpadł się przy jedzeniu.',
     ingredients: [{ name: 'Tuńczyk w wodzie', amount: '160 g', calories: 146 }, { name: 'Tortilla pszenna', amount: '2 szt', calories: 280 }, { name: 'Awokado', amount: '1/2 szt', calories: 120 }, { name: 'Jogurt grecki 0%', amount: '50 g', calories: 29 }, { name: 'Pomidor', amount: '1 szt', calories: 18 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Ogórek', amount: '1 szt', calories: 23 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 633, servings: 2,
@@ -2061,7 +2061,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk10', name: 'Dorsz pieczony na parze z warzywami', category: 'Niskokaloryczne', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk10.webp',
     instructions: '1. Filety z dorsza osusz, posolş i popieprz; skrop sokiem z cytryny i posyp koperkiem.\n2. W garnku zagotuj wodę (ok. 3 cm); wstaw koszyczek do parowania lub sitko.\n3. Marchew i seler pokrój w słupki; brokuły na różyczki; fasolkę szparagową zostaw w całości.\n4. Na koszyczku ułóż najpierw twardsze warzywa (marchew, seler), po 3 minutach dodaj brokuły i fasolkę.\n5. Na warstwę warzyw ułóż filety z dorsza; przykryj pokrywką i gotuj na parze 8–10 minut.\n6. Ryba jest gotowa gdy łatwo się rozdziela widelcem i jest biała przez całą grubość.\n7. Podawaj warzywa i rybę na talerzu; skrop sokiem z cytryny i oliwą (1 łyżeczka); dopraw solą i koperkiem.',
     ingredients: [{ name: 'Filet z dorsza', amount: '500 g', calories: 490 }, { name: 'Brokuły', amount: '200 g', calories: 68 }, { name: 'Marchew', amount: '2 szt', calories: 50 }, { name: 'Oliwa', amount: '1 łyżeczka', calories: 40 }, { name: 'Seler', amount: '1/4 szt', calories: 20 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Koperek', amount: 'pęczek', calories: 6 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 691, servings: 3,
@@ -2070,7 +2070,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
 
   {
     id: 'f27', name: 'Jogurt z granolą i owocami leśnymi', category: 'Fit i Dieta', time: '5 min',
-    thumbnail: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f27.webp',
     instructions: '1. Jogurt grecki 2% wyjmij z lodówki 5 minut przed podaniem — w temperaturze pokojowej jest kremowszy i lepiej smakuje.\n2. Przełóż jogurt do miseczki lub szerokiej szklanki; łyżką lub szpatułką wygładź powierzchnię.\n3. Owoce leśne (borówki, maliny, truskawki, jeżyny) umyj i osusz; truskawki pokrój na połówki.\n4. Granolę rozsyp na jogurcie równomiernie — na środku i przy brzegach; granola dodaje chrupkość, więc nie mieszaj z jogurtem przed podaniem.\n5. Ułóż owoce leśne na granoli w dekoracyjny sposób — miseczka ma wyglądać apetycznie.\n6. Skrop miodem lub syropem z agawy cienkim strumieniem.\n7. Na koniec posyp nasionami chia lub mielonym siemieniem lnianym dla dodatkowych wartości odżywczych; podawaj natychmiast, granola wchłania wilgoć z jogurtu.',
     ingredients: [{ name: 'Jogurt grecki 2%', amount: '200 g', calories: 146 }, { name: 'Granola', amount: '50 g', calories: 238 }, { name: 'Owoce leśne mieszane', amount: '150 g', calories: 75 }, { name: 'Miód', amount: '1 łyżeczka', calories: 21 }],
     totalCalories: 480, servings: 1,
@@ -2144,7 +2144,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'pp9', name: 'Bitki wołowe w sosie własnym', category: 'Dania główne', time: '2 godz 30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/pp9.webp',
     instructions: '1. Wołowinę pokrój w plastry grubości 1,5 cm w poprzek włókien i rozbij tłuczkiem na grubość ok. 7 mm.\n2. Plastry posmaruj cienko musztardą, oprósz solą i pieprzem, a następnie obtocz w mące.\n3. Obsmaż mięso na rozgrzanym oleju po 2 minuty z każdej strony i przełóż do garnka z grubym dnem.\n4. Na tej samej patelni zeszklij na maśle pokrojoną w półplasterki cebulę.\n5. Cebulę dodaj do mięsa, wlej ok. 500 ml gorącej wody, dorzuć liście laurowe i ziele angielskie.\n6. Duś pod przykryciem na małym ogniu 1,5–2 godziny, aż bitki będą miękkie; w razie potrzeby dolewaj wody.\n7. Sos zagęści się mąką z panierki; dopraw go solą i pieprzem i podawaj z ulubionym dodatkiem.',
     ingredients: [{ name: 'Wołowina (zrazowa górna)', amount: '800 g', calories: 1200 }, { name: 'Musztarda', amount: '1 łyżka', calories: 15 }, { name: 'Mąka pszenna', amount: '3 łyżki', calories: 164 }, { name: 'Olej', amount: '3 łyżki', calories: 265 }, { name: 'Masło', amount: '20 g', calories: 147 }, { name: 'Cebula', amount: '3 szt', calories: 120 }, { name: 'Przyprawy (sól, pieprz, liście laurowe, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1911, servings: 4,
@@ -2152,7 +2152,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'pp10', name: 'Pieczeń rzymska z jajkiem', category: 'Dania główne', time: '1 godz 30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/pp10.webp',
     instructions: '1. Dwa jajka ugotuj na twardo przez 10 minut, zahartuj zimną wodą i obierz.\n2. Bułkę namocz w mleku, a potem dobrze odciśnij.\n3. Cebulę pokrój drobno, zeszklij na oleju i przestudź; czosnek przeciśnij przez praskę.\n4. W misce połącz mięso mielone, odciśniętą bułkę, cebulę, czosnek, surowe jajko, sól, pieprz i majeranek; wyrabiaj ręką 3–4 minuty.\n5. Połowę masy ułóż w keksówce wysmarowanej olejem i wysypanej bułką tartą, na środku połóż jajka na twardo i przykryj resztą mięsa.\n6. Wierzch posyp bułką tartą i piecz w 180°C przez 60–70 minut, aż sok wypływający z mięsa będzie przejrzysty.\n7. Odstaw na 10 minut przed krojeniem — plastry nie będą się rozpadać.',
     ingredients: [{ name: 'Mięso mielone wieprzowo-wołowe', amount: '800 g', calories: 2000 }, { name: 'Bułka pszenna', amount: '1 szt', calories: 160 }, { name: 'Mleko', amount: '100 ml', calories: 50 }, { name: 'Jajka', amount: '3 szt', calories: 210 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Czosnek', amount: '2 ząbki', calories: 8 }, { name: 'Bułka tarta', amount: '3 łyżki', calories: 115 }, { name: 'Olej', amount: '1 łyżka', calories: 88 }, { name: 'Przyprawy (sól, pieprz, majeranek)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2671, servings: 6,
@@ -2168,7 +2168,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'pp12', name: 'Kaszanka z cebulą i jabłkiem', category: 'Dania główne', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/pp12.webp',
     instructions: '1. Cebulę pokrój w grube półplasterki, a jabłko w cząstki (bez gniazda nasiennego).\n2. Na patelni rozgrzej olej i smaż cebulę na średnim ogniu 8–10 minut, aż się skarmelizuje.\n3. Dodaj jabłko i smaż jeszcze 3 minuty, aż lekko zmięknie; przełóż na talerz.\n4. Kaszankę pokrój w plastry grubości 2 cm lub zdejmij osłonkę i pokrusz.\n5. Smaż kaszankę na tej samej patelni po 3–4 minuty z każdej strony, aż się zarumieni.\n6. Dodaj z powrotem cebulę z jabłkiem i podgrzewaj razem 2 minuty.\n7. Dopraw pieprzem i majerankiem, podawaj od razu, na gorąco.',
     ingredients: [{ name: 'Kaszanka', amount: '600 g', calories: 1680 }, { name: 'Cebula', amount: '3 szt', calories: 120 }, { name: 'Jabłko', amount: '1 szt', calories: 70 }, { name: 'Olej', amount: '2 łyżki', calories: 177 }, { name: 'Przyprawy (pieprz, majeranek)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2047, servings: 4,
@@ -2184,7 +2184,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'pp14', name: 'Dorsz w panierce', category: 'Dania główne', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/pp14.webp',
     instructions: '1. Filety z dorsza rozmroź (jeśli są mrożone), osusz ręcznikiem papierowym i pokrój na porcje.\n2. Rybę skrop sokiem z połówki cytryny, oprósz solą i pieprzem, odstaw na 10 minut.\n3. Przygotuj trzy talerze: z mąką, roztrzepanymi jajkami i bułką tartą.\n4. Każdy kawałek ryby obtocz kolejno w mące, jajku i bułce tartej, dociskając panierkę.\n5. Rozgrzej olej na patelni — ryba włożona do zimnego tłuszczu nasiąknie nim i straci chrupkość.\n6. Smaż po 4 minuty z każdej strony na średnim ogniu, aż panierka będzie złota.\n7. Odsącz na ręczniku papierowym i podawaj z cząstkami drugiej połówki cytryny.',
     ingredients: [{ name: 'Filet z dorsza', amount: '600 g', calories: 480 }, { name: 'Cytryna', amount: '1 szt', calories: 17 }, { name: 'Mąka pszenna', amount: '3 łyżki', calories: 164 }, { name: 'Jajka', amount: '2 szt', calories: 140 }, { name: 'Bułka tarta', amount: '100 g', calories: 385 }, { name: 'Olej', amount: '6 łyżek', calories: 530 }, { name: 'Przyprawy (sól, pieprz)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1716, servings: 4,
@@ -2192,7 +2192,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'pp15', name: 'Kurczak słodko-kwaśny z ryżem', category: 'Dania główne', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/pp15.webp',
     instructions: '1. Pierś z kurczaka pokrój w kostkę, wymieszaj z jajkiem, łyżką sosu sojowego i skrobią ziemniaczaną.\n2. Ryż ugotuj według instrukcji na opakowaniu.\n3. Kurczaka smaż partiami na 3 łyżkach rozgrzanego oleju, aż będzie złoty i chrupiący; odłóż na talerz.\n4. Na pozostałym oleju podsmaż pokrojoną cebulę i paprykę w kostkę przez 3 minuty — warzywa mają zostać chrupkie.\n5. Sos: wymieszaj ketchup, ocet, cukier, resztę sosu sojowego, 100 ml soku z ananasa i 100 ml wody.\n6. Wlej sos na patelnię z warzywami, dodaj kawałki ananasa i gotuj 2 minuty, aż zgęstnieje.\n7. Wrzuć kurczaka, wymieszaj, żeby oblepił się sosem, i od razu podawaj z ryżem.',
     ingredients: [{ name: 'Pierś z kurczaka', amount: '600 g', calories: 660 }, { name: 'Jajko', amount: '1 szt', calories: 70 }, { name: 'Skrobia ziemniaczana', amount: '3 łyżki', calories: 100 }, { name: 'Sos sojowy', amount: '3 łyżki', calories: 30 }, { name: 'Olej', amount: '4 łyżki', calories: 354 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Papryka (czerwona i zielona)', amount: '2 szt', calories: 90 }, { name: 'Ananas z puszki (z sokiem)', amount: '400 g', calories: 240 }, { name: 'Ketchup', amount: '4 łyżki', calories: 70 }, { name: 'Ocet', amount: '3 łyżki', calories: 5 }, { name: 'Cukier', amount: '2 łyżki', calories: 120 }, { name: 'Ryż', amount: '300 g', calories: 1050 }],
     totalCalories: 2829, servings: 4,
@@ -2208,7 +2208,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'pp17', name: 'Tortilla z kurczakiem gyros (domowy kebab)', category: 'Dania główne', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/pp17.webp',
     instructions: '1. Pierś z kurczaka pokrój w cienkie paski, wymieszaj z łyżką oleju i przyprawą gyros; odstaw na 20 minut.\n2. Sos czosnkowy: jogurt wymieszaj z przeciśniętym czosnkiem, szczyptą soli i pieprzu; wstaw do lodówki.\n3. Sałatę porwij, pomidory i ogórek pokrój w kostkę, a cebulę w cienkie piórka.\n4. Kurczaka smaż na rozgrzanej patelni z pozostałym olejem przez 6–8 minut, aż się zarumieni.\n5. Tortille podgrzej na suchej patelni po 20 sekund z każdej strony — staną się elastyczne i nie popękają.\n6. Na środek każdej tortilli nałóż warzywa i kurczaka, polej sosem czosnkowym.\n7. Zawiń ciasno, zakładając dół do środka, i przekrój ukośnie na pół.',
     ingredients: [{ name: 'Pierś z kurczaka', amount: '500 g', calories: 550 }, { name: 'Olej', amount: '2 łyżki', calories: 177 }, { name: 'Tortilla pszenna', amount: '4 szt', calories: 720 }, { name: 'Jogurt naturalny', amount: '150 g', calories: 90 }, { name: 'Czosnek', amount: '1 ząbek', calories: 4 }, { name: 'Sałata lodowa', amount: '150 g', calories: 21 }, { name: 'Pomidory', amount: '2 szt', calories: 54 }, { name: 'Ogórek', amount: '1 szt', calories: 30 }, { name: 'Cebula czerwona', amount: '1 szt', calories: 40 }, { name: 'Przyprawy (gyros, sól, pieprz)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1686, servings: 4,
@@ -2232,7 +2232,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'pp20', name: 'Ziemniaki opiekane z czosnkiem i rozmarynem', category: 'Wegetariańskie', time: '50 min',
-    thumbnail: 'https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/pp20.webp',
     instructions: '1. Ziemniaki dokładnie umyj (można nie obierać) i pokrój w ćwiartki lub grube cząstki.\n2. Wrzuć je do osolonego wrzątku na 5 minut — podgotowane będą w środku miękkie, a na zewnątrz chrupiące.\n3. Odcedź i potrząśnij garnkiem, żeby brzegi lekko się poszarpały.\n4. Wymieszaj ziemniaki z oliwą, przeciśniętym czosnkiem, rozmarynem, solą i pieprzem.\n5. Rozłóż w jednej warstwie na blasze wyłożonej papierem do pieczenia.\n6. Piecz w 220°C przez 35–40 minut, przewracając w połowie.\n7. Podawaj od razu, posypane świeżym rozmarynem.',
     ingredients: [{ name: 'Ziemniaki', amount: '1 kg', calories: 770 }, { name: 'Oliwa z oliwek', amount: '3 łyżki', calories: 265 }, { name: 'Czosnek', amount: '3 ząbki', calories: 12 }, { name: 'Przyprawy (sól, pieprz, rozmaryn)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1047, servings: 4,
@@ -2240,7 +2240,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'pp21', name: 'Buraczki zasmażane', category: 'Wegetariańskie', time: '1 godz 10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/pp21.webp',
     instructions: '1. Buraki ugotuj w mundurkach do miękkości (ok. 50 minut) lub upiecz w folii; wystudź i obierz.\n2. Zetrzyj buraki na grubej tarce.\n3. Cebulę posiekaj drobno i zeszklij na maśle.\n4. Dosyp mąkę i smaż 1–2 minuty, mieszając, aż powstanie zasmażka.\n5. Dodaj buraki, wymieszaj i podgrzewaj 5 minut.\n6. Dopraw sokiem z cytryny, cukrem, solą i pieprzem — smak ma być słodko-kwaśny.\n7. Na koniec wmieszaj śmietanę i podgrzej, nie doprowadzając do wrzenia.',
     ingredients: [{ name: 'Buraki', amount: '800 g', calories: 344 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Masło', amount: '20 g', calories: 147 }, { name: 'Mąka pszenna', amount: '1 łyżka', calories: 36 }, { name: 'Cytryna', amount: '1/2 szt', calories: 10 }, { name: 'Cukier', amount: '1 łyżeczka', calories: 20 }, { name: 'Śmietana 18%', amount: '100 ml', calories: 186 }, { name: 'Przyprawy (sól, pieprz)', amount: 'do smaku', calories: 0 }],
     totalCalories: 783, servings: 4,
@@ -2264,7 +2264,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'pp24', name: 'Zupa koperkowa', category: 'Zupy', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1547592180-85f173990554?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/pp24.webp',
     instructions: '1. Marchew, pietruszkę i seler obierz, pokrój w kostkę, zalej 1,5 l wody i gotuj 15 minut.\n2. Dodaj ziemniaki pokrojone w kostkę i gotuj, aż będą miękkie (ok. 15 minut).\n3. Koperek umyj i drobno posiekaj — łodyżki zwiąż i wrzuć do zupy na czas gotowania.\n4. Na patelni roztop masło, dodaj połowę koperku i podsmaż 1 minutę — uwolni pełny aromat.\n5. Wyjmij łodyżki koperku, a podsmażony koperek przełóż do garnka.\n6. Śmietanę wymieszaj z mąką, zahartuj gorącą zupą i wlej do garnka; zagotuj.\n7. Dopraw solą i pieprzem, dodaj resztę świeżego koperku tuż przed podaniem.',
     ingredients: [{ name: 'Ziemniaki', amount: '400 g', calories: 308 }, { name: 'Marchew', amount: '2 szt', calories: 50 }, { name: 'Pietruszka (korzeń)', amount: '1 szt', calories: 30 }, { name: 'Seler', amount: '1/4 szt', calories: 20 }, { name: 'Koperek', amount: '1 pęczek', calories: 20 }, { name: 'Masło', amount: '20 g', calories: 147 }, { name: 'Śmietana 18%', amount: '200 ml', calories: 372 }, { name: 'Mąka pszenna', amount: '1 łyżka', calories: 36 }, { name: 'Przyprawy (sól, pieprz)', amount: 'do smaku', calories: 0 }],
     totalCalories: 983, servings: 4,
@@ -2288,7 +2288,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'pp27', name: 'Zupa serowa z porem i mięsem mielonym', category: 'Zupy', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/pp27.webp',
     instructions: '1. Na oleju w dużym garnku podsmaż posiekaną cebulę i czosnek.\n2. Dodaj mięso mielone i smaż 10 minut, rozbijając grudki, aż się zarumieni.\n3. Wrzuć pieczarki w plasterkach i smaż, aż odparuje woda.\n4. Pory przekrój wzdłuż, dokładnie opłucz z piasku i pokrój w półplasterki; dodaj do garnka.\n5. Wlej 1,5 l wody, dodaj ziemniaki pokrojone w kostkę i gotuj 20 minut.\n6. Zmniejsz ogień i dodawaj po kawałku serek topiony, mieszając, aż całkowicie się rozpuści.\n7. Dopraw solą i pieprzem — ostrożnie z solą, bo serki są słone — i nie doprowadzaj już do wrzenia.',
     ingredients: [{ name: 'Olej', amount: '1 łyżka', calories: 88 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Czosnek', amount: '2 ząbki', calories: 8 }, { name: 'Mięso mielone wieprzowe', amount: '300 g', calories: 780 }, { name: 'Pieczarki', amount: '250 g', calories: 55 }, { name: 'Por', amount: '2 szt', calories: 124 }, { name: 'Ziemniaki', amount: '300 g', calories: 231 }, { name: 'Serek topiony', amount: '200 g', calories: 560 }, { name: 'Przyprawy (sól, pieprz)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1886, servings: 6,
@@ -2312,7 +2312,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'pp30', name: 'Murzynek', category: 'Desery', time: '1 godz 15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/pp30.webp',
     instructions: '1. W garnku roztop masło z cukrem, mlekiem i kakao, mieszając, aż składniki się połączą; odlej 5 łyżek masy na polewę.\n2. Pozostałą masę całkowicie przestudź.\n3. Jajka dodawaj pojedynczo, za każdym razem dokładnie mieszając.\n4. Wsyp mąkę przesianą z proszkiem do pieczenia i wymieszaj tylko do połączenia.\n5. Przelej ciasto do keksówki wyłożonej papierem do pieczenia.\n6. Piecz w 180°C przez 45–50 minut, do suchego patyczka.\n7. Wystudzone ciasto polej odlaną wcześniej masą czekoladową.',
     ingredients: [{ name: 'Masło', amount: '200 g', calories: 1470 }, { name: 'Cukier', amount: '200 g', calories: 800 }, { name: 'Mleko', amount: '125 ml', calories: 63 }, { name: 'Kakao', amount: '3 łyżki', calories: 70 }, { name: 'Jajka', amount: '4 szt', calories: 280 }, { name: 'Mąka pszenna', amount: '250 g', calories: 910 }, { name: 'Proszek do pieczenia', amount: '2 łyżeczki', calories: 10 }],
     totalCalories: 3603, servings: 12,
@@ -2336,7 +2336,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'pp33', name: 'Brownie czekoladowe', category: 'Desery', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/pp33.webp',
     instructions: '1. Czekoladę połam i roztop z masłem w misce ustawionej nad garnkiem z gorącą wodą; przestudź.\n2. Jajka ubij z cukrem przez 3–4 minuty, aż masa będzie jasna i gęsta.\n3. Do jajek wlej czekoladę z masłem i delikatnie wymieszaj.\n4. Wsyp mąkę przesianą z kakao i szczyptą soli; mieszaj szpatułką tylko do połączenia.\n5. Przelej do formy 20 × 30 cm wyłożonej papierem do pieczenia.\n6. Piecz w 175°C przez 22–25 minut — patyczek ma wyjść z wilgotnymi okruszkami, nie suchy.\n7. Całkowicie wystudź w formie, a dopiero potem pokrój na kwadraty.',
     ingredients: [{ name: 'Czekolada gorzka', amount: '200 g', calories: 1080 }, { name: 'Masło', amount: '180 g', calories: 1323 }, { name: 'Jajka', amount: '4 szt', calories: 280 }, { name: 'Cukier', amount: '200 g', calories: 800 }, { name: 'Mąka pszenna', amount: '100 g', calories: 364 }, { name: 'Kakao', amount: '2 łyżki', calories: 46 }, { name: 'Szczypta soli', amount: 'do smaku', calories: 0 }],
     totalCalories: 3893, servings: 16,
@@ -2392,7 +2392,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'pp40', name: 'Sałatka makaronowa z kurczakiem', category: 'Sałatki', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/pp40.webp',
     instructions: '1. Makaron ugotuj al dente w osolonej wodzie, przelej zimną wodą i odsącz.\n2. Pierś z kurczaka oprósz solą i pieprzem, usmaż na oleju, wystudź i pokrój w kostkę.\n3. Ser żółty i ogórki konserwowe pokrój w kostkę, a paprykę w drobne paseczki.\n4. Kukurydzę odsącz z zalewy.\n5. Majonez wymieszaj z jogurtem, solą, pieprzem i posiekanym szczypiorkiem.\n6. W dużej misce połącz wszystkie składniki z sosem.\n7. Schłodź przez godzinę przed podaniem.',
     ingredients: [{ name: 'Makaron świderki', amount: '250 g', calories: 900 }, { name: 'Pierś z kurczaka', amount: '300 g', calories: 330 }, { name: 'Olej', amount: '1 łyżka', calories: 88 }, { name: 'Ser żółty', amount: '150 g', calories: 525 }, { name: 'Ogórki konserwowe', amount: '3 szt', calories: 17 }, { name: 'Papryka czerwona', amount: '1 szt', calories: 45 }, { name: 'Kukurydza konserwowa', amount: '200 g', calories: 160 }, { name: 'Majonez', amount: '100 g', calories: 700 }, { name: 'Jogurt naturalny', amount: '100 g', calories: 60 }, { name: 'Szczypiorek', amount: '2 łyżki', calories: 3 }, { name: 'Przyprawy (sól, pieprz)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2828, servings: 8,
@@ -2400,7 +2400,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'pp41', name: 'Śledzie po kaszubsku', category: 'Wigilia', time: '30 min + 12 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/pp41.webp',
     instructions: '1. Śledzie wymocz w zimnej wodzie przez godzinę, jeśli są bardzo słone; osusz i pokrój w kawałki.\n2. Cebulę pokrój w półplasterki i podsmaż na oleju na złoty kolor.\n3. Dodaj koncentrat pomidorowy, ziele angielskie, liść laurowy i 100 ml wody; duś 5 minut.\n4. Dopraw sos octem, cukrem i pieprzem — ma być wyraźnie słodko-kwaśny.\n5. Przestudź sos do temperatury pokojowej.\n6. W słoiku lub misce układaj warstwami śledzie i sos z cebulą.\n7. Schłodź co najmniej 12 godzin, żeby śledzie przeszły smakiem.',
     ingredients: [{ name: 'Śledzie matjasy', amount: '400 g', calories: 1000 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Olej', amount: '3 łyżki', calories: 265 }, { name: 'Koncentrat pomidorowy', amount: '3 łyżki', calories: 60 }, { name: 'Ocet', amount: '1 łyżka', calories: 3 }, { name: 'Cukier', amount: '1 łyżeczka', calories: 20 }, { name: 'Przyprawy (pieprz, ziele angielskie, liść laurowy)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1428, servings: 6,
@@ -2408,7 +2408,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'pp42', name: 'Pasta z wędzonej makreli', category: 'Przekąski', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1509482560494-4126f8225994?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/pp42.webp',
     instructions: '1. Jajka ugotuj na twardo (10 minut), zahartuj i obierz.\n2. Makrelę obierz ze skóry i dokładnie wyjmij wszystkie ości.\n3. Rybę rozgnieć widelcem razem z twarogiem.\n4. Jajka, ogórek kiszony i cebulę posiekaj bardzo drobno.\n5. Połącz wszystko w misce z majonezem.\n6. Dopraw pieprzem i posiekanym szczypiorkiem — soli zwykle nie trzeba.\n7. Schłodź 30 minut przed podaniem.',
     ingredients: [{ name: 'Makrela wędzona', amount: '300 g', calories: 690 }, { name: 'Twaróg półtłusty', amount: '200 g', calories: 266 }, { name: 'Jajka', amount: '2 szt', calories: 140 }, { name: 'Ogórek kiszony', amount: '1 szt', calories: 10 }, { name: 'Cebula', amount: '1/2 szt', calories: 20 }, { name: 'Majonez', amount: '2 łyżki', calories: 210 }, { name: 'Szczypiorek', amount: '2 łyżki', calories: 3 }, { name: 'Przyprawy (pieprz)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1339, servings: 6,
@@ -2416,7 +2416,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'pp43', name: 'Pancakes (naleśniki amerykańskie) z borówkami', category: 'Śniadania', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1565299543923-37dd37887442?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/pp43.webp',
     instructions: '1. Masło roztop i przestudź.\n2. W misce wymieszaj mąkę, proszek do pieczenia, cukier i szczyptę soli.\n3. W drugiej misce roztrzep jajka z mlekiem i roztopionym masłem.\n4. Połącz mokre i suche składniki — mieszaj krótko; małe grudki są w porządku, a przemieszane ciasto da twarde placki.\n5. Rozgrzej patelnię na średnim ogniu i nakładaj po 3 łyżki ciasta na placek.\n6. Smaż, aż na powierzchni pojawią się pęcherzyki (ok. 2 minuty), przewróć i smaż jeszcze minutę.\n7. Podawaj stosem, z borówkami i syropem klonowym.',
     ingredients: [{ name: 'Mąka pszenna', amount: '200 g', calories: 728 }, { name: 'Proszek do pieczenia', amount: '2 łyżeczki', calories: 10 }, { name: 'Cukier', amount: '1 łyżka', calories: 60 }, { name: 'Jajka', amount: '2 szt', calories: 140 }, { name: 'Mleko', amount: '300 ml', calories: 150 }, { name: 'Masło', amount: '30 g', calories: 220 }, { name: 'Borówki', amount: '150 g', calories: 86 }, { name: 'Syrop klonowy', amount: '4 łyżki', calories: 208 }, { name: 'Szczypta soli', amount: 'do smaku', calories: 0 }],
     totalCalories: 1602, servings: 4,
@@ -2434,7 +2434,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   // ── NOWE PRZEPISY (wersja 3.13.0) ─────────────────────────────────────────
   {
     id: 'kr9', name: 'Prażonki (kociołek) z boczkiem', category: 'Kuchnia regionalna', time: '1,5 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/kr9.webp',
     instructions: '1. Dno grubego garnka (najlepiej żeliwnego kociołka) wyłóż plastrami boczku — to on nada potrawie dymny smak i nie pozwoli jej się przypalić.\n2. Ziemniaki obierz i pokrój w grube plastry, cebulę w krążki, marchew w plasterki, kapustę w paski, kiełbasę w półplasterki.\n3. Układaj warstwami: ziemniaki, cebula, kiełbasa, marchew, kapusta — każdą warstwę lekko posól, popieprz i posyp majerankiem.\n4. Na wierzch połóż resztę boczku i zalej całość szklanką wody lub piwa.\n5. Przykryj szczelnie pokrywką i duś na małym ogniu ok. 1 godziny — nie mieszaj, garnkiem możesz tylko delikatnie potrząsnąć.\n6. Prażonki są gotowe, gdy ziemniaki są miękkie; podawaj prosto z kociołka z kwaśnym mlekiem lub kefirem.',
     ingredients: [{ name: 'Ziemniaki', amount: '1,5 kg', calories: 1155 }, { name: 'Boczek wędzony', amount: '200 g', calories: 680 }, { name: 'Kiełbasa', amount: '300 g', calories: 900 }, { name: 'Cebula', amount: '3 szt', calories: 120 }, { name: 'Marchew', amount: '3 szt', calories: 103 }, { name: 'Kapusta biała', amount: '500 g', calories: 125 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 3083, servings: 6,
@@ -2474,7 +2474,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'gr11', name: 'Szaszłyki z łososia i cukinii', category: 'Grillowane', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/gr11.webp',
     instructions: '1. Łososia bez skóry pokrój w kostkę 3×3 cm, cukinię w grube półplastry, cebulę czerwoną w ósemki.\n2. Marynata: oliwa, sok i skórka z cytryny, przeciśnięty czosnek, koperek, sól i pieprz — zamarynuj rybę na 15 minut.\n3. Drewniane patyczki namocz w wodzie na 20 minut, żeby się nie spaliły.\n4. Nabijaj na przemian łososia, cukinię i cebulę.\n5. Grilluj na rozgrzanym ruszcie 3–4 minuty z każdej strony — ryba powinna być w środku soczysta.\n6. Podawaj z sosem jogurtowym z koperkiem i ćwiartką cytryny.',
     ingredients: [{ name: 'Łosoś świeży', amount: '600 g', calories: 1200 }, { name: 'Cukinia', amount: '2 szt', calories: 85 }, { name: 'Cebula czerwona', amount: '1 szt', calories: 40 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 176 }, { name: 'Cytryna', amount: '1 szt', calories: 29 }, { name: 'Jogurt naturalny', amount: '150 g', calories: 90 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Koperek', amount: 'pęczek', calories: 6 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1641, servings: 4,
@@ -2482,7 +2482,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'gr12', name: 'Krewetki z grilla z czosnkiem i limonką', category: 'Grillowane', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/gr12.webp',
     instructions: '1. Krewetki rozmroź, obierz z pancerzy (zostaw ogonki) i usuń ciemne jelito nacinając grzbiet.\n2. Wymieszaj oliwę, przeciśnięty czosnek, sok i skórkę z limonki, płatki chili, sól i posiekaną kolendrę lub natkę.\n3. Zamarynuj krewetki na 10 minut — nie dłużej, bo kwas z limonki zacznie je „ścinać”.\n4. Nabij na szpadki lub ułóż w koszyku do grilla.\n5. Grilluj na mocnym ogniu po 2 minuty z każdej strony, aż zmienią kolor na różowy.\n6. Podawaj od razu z bagietką do maczania w soku.',
     ingredients: [{ name: 'Krewetki surowe', amount: '400 g', calories: 360 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 176 }, { name: 'Czosnek', amount: '3 ząbki', calories: 23 }, { name: 'Limonka', amount: '1 szt', calories: 21 }, { name: 'Bagietka', amount: '100 g', calories: 270 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 850, servings: 2,
@@ -2490,7 +2490,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'gr13', name: 'Pieczarki faszerowane z grilla', category: 'Grillowane', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/gr13.webp',
     instructions: '1. Duże pieczarki oczyść, wykręć nóżki i drobno je posiekaj.\n2. Nóżki podsmaż z cebulą i czosnkiem na łyżce oleju, aż odparuje woda.\n3. Wymieszaj z serem feta, posiekaną natką pietruszki i pieprzem.\n4. Kapelusze napełnij farszem i posyp startym serem żółtym.\n5. Ułóż na tacce aluminiowej lub w koszyku i grilluj pod przykryciem ok. 10–12 minut, aż ser się roztopi.\n6. Podawaj jako przystawkę albo dodatek do mięsa z grilla.',
     ingredients: [{ name: 'Pieczarki duże', amount: '600 g', calories: 132 }, { name: 'Ser feta', amount: '150 g', calories: 398 }, { name: 'Ser żółty', amount: '60 g', calories: 210 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Olej', amount: '1 łyżka', calories: 88 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 888, servings: 4,
@@ -2498,7 +2498,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'gr14', name: 'Grillowany bakłażan z jogurtem czosnkowym', category: 'Grillowane', time: '35 min',
-    thumbnail: 'https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/gr14.webp',
     instructions: '1. Bakłażany pokrój wzdłuż w plastry grubości 1 cm, posól i odstaw na 20 minut, by puściły gorzki sok; osusz ręcznikiem.\n2. Posmaruj plastry oliwą wymieszaną z wędzoną papryką.\n3. Grilluj po 3–4 minuty z każdej strony, aż będą miękkie i ładnie przypieczone.\n4. Jogurt wymieszaj z przeciśniętym czosnkiem, solą i posiekaną miętą lub koperkiem.\n5. Ułóż bakłażany na półmisku, polej jogurtem i posyp pestkami granatu lub prażonym sezamem.\n6. Świetnie smakują na ciepło i na zimno.',
     ingredients: [{ name: 'Bakłażan', amount: '2 szt', calories: 175 }, { name: 'Oliwa z oliwek', amount: '3 łyżki', calories: 264 }, { name: 'Jogurt grecki', amount: '200 g', calories: 240 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Sezam', amount: '1 łyżka', calories: 57 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 751, servings: 4,
@@ -2506,7 +2506,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'gr15', name: 'Kiełbaski z grilla z cebulą i musztardą', category: 'Grillowane', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/gr15.webp',
     instructions: '1. Kiełbaski natnij płytko w kratkę — dzięki temu nie pękną i lepiej się przypieką.\n2. Cebulę pokrój w grube krążki, posmaruj olejem i posól.\n3. Kiełbaski grilluj na średnim ogniu ok. 10–12 minut, często obracając.\n4. Obok na tacce grilluj krążki cebuli, aż zmiękną i się skarmelizują.\n5. Podgrzej na ruszcie przekrojone bułki.\n6. Podawaj kiełbaski w bułkach z cebulą, musztardą i ogórkiem kiszonym.',
     ingredients: [{ name: 'Kiełbasa śląska', amount: '600 g', calories: 1680 }, { name: 'Cebula', amount: '3 szt', calories: 120 }, { name: 'Olej', amount: '1 łyżka', calories: 88 }, { name: 'Bułki', amount: '4 szt', calories: 784 }, { name: 'Musztarda', amount: '4 łyżki', calories: 60 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 2732, servings: 4,
@@ -2514,7 +2514,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk11', name: 'Cukinia faszerowana indykiem', category: 'Niskokaloryczne', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1530554764233-e79e16c91d08?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk11.webp',
     instructions: '1. Cukinie przekrój wzdłuż i łyżeczką wydrąż miąższ, zostawiając ścianki grubości 1 cm; miąższ posiekaj.\n2. Na łyżce oliwy podsmaż cebulę, dodaj mielonego indyka i smaż, rozbijając grudki, 6–7 minut.\n3. Dodaj posiekany miąższ cukinii, pokrojone pomidory, czosnek, oregano, sól i pieprz; duś 5 minut.\n4. Napełnij łódeczki z cukinii farszem i ułóż w naczyniu żaroodpornym.\n5. Posyp odrobiną startego parmezanu i piecz 25 minut w 190°C.\n6. Podawaj z sałatą — porcja ma mało kalorii, a dużo białka.',
     ingredients: [{ name: 'Cukinia', amount: '2 duże', calories: 136 }, { name: 'Indyk mielony', amount: '400 g', calories: 560 }, { name: 'Pomidory', amount: '2 szt', calories: 45 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Parmezan', amount: '30 g', calories: 120 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 88 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1004, servings: 4,
@@ -2522,7 +2522,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk12', name: 'Dorsz w pomidorach z ziołami', category: 'Niskokaloryczne', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk12.webp',
     instructions: '1. Na łyżce oliwy zeszklij posiekaną cebulę i czosnek.\n2. Dodaj pomidory z puszki, łyżeczkę suszonego oregano, szczyptę cukru, sól i pieprz; duś 10 minut.\n3. Filety dorsza pokrój na porcje, osusz i lekko posól.\n4. Ułóż rybę w sosie, przykryj i gotuj na małym ogniu 8–10 minut, aż mięso będzie się rozwarstwiać.\n5. Na koniec dodaj kapary i posiekaną natkę pietruszki.\n6. Podawaj z kaszą bulgur lub dużą porcją sałaty.',
     ingredients: [{ name: 'Filet z dorsza', amount: '600 g', calories: 480 }, { name: 'Pomidory z puszki', amount: '400 g', calories: 80 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Kapary', amount: '1 łyżka', calories: 4 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 88 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Cukier', amount: 'szczypta', calories: 12 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 724, servings: 4,
@@ -2538,7 +2538,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk14', name: 'Leczo z cukinii i indyka', category: 'Niskokaloryczne', time: '35 min',
-    thumbnail: 'https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk14.webp',
     instructions: '1. Pierś z indyka pokrój w kostkę, posól i obsmaż na łyżce oleju na złoto.\n2. Dodaj pokrojoną cebulę i paprykę, smaż 5 minut.\n3. Wrzuć pokrojoną w kostkę cukinię i duś 10 minut pod przykryciem.\n4. Dodaj pomidory z puszki, słodką i wędzoną paprykę, czosnek, sól i pieprz.\n5. Gotuj bez przykrycia 10 minut, aż sos zgęstnieje.\n6. Podawaj posypane natką — samodzielnie albo z łyżką kaszy.',
     ingredients: [{ name: 'Pierś z indyka', amount: '400 g', calories: 420 }, { name: 'Cukinia', amount: '1 szt', calories: 68 }, { name: 'Papryka', amount: '2 szt', calories: 90 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Pomidory z puszki', amount: '400 g', calories: 80 }, { name: 'Olej', amount: '1 łyżka', calories: 88 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 806, servings: 4,
@@ -2546,7 +2546,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk15', name: 'Sałatka z ogórkiem, rzodkiewką i jogurtem', category: 'Niskokaloryczne', time: '10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk15.webp',
     instructions: '1. Ogórki pokrój w cienkie plasterki, rzodkiewki w ćwiartki.\n2. Szczypiorek i koperek drobno posiekaj.\n3. Jogurt wymieszaj z łyżeczką soku z cytryny, solą i pieprzem.\n4. Połącz warzywa z sosem tuż przed podaniem — ogórki szybko puszczają wodę.\n5. Posyp ziołami.\n6. Idealna jako lekka kolacja albo dodatek do obiadu.',
     ingredients: [{ name: 'Ogórki', amount: '2 szt', calories: 60 }, { name: 'Rzodkiewki', amount: '1 pęczek', calories: 24 }, { name: 'Jogurt naturalny', amount: '150 g', calories: 90 }, { name: 'Szczypiorek i koperek', amount: '1 pęczek', calories: 6 }, { name: 'Cytryna (sok)', amount: '1/2 szt', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 195, servings: 2,
@@ -2562,7 +2562,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sm12', name: 'Kurczak po prowansalsku z oliwkami', category: 'Śródziemnomorska', time: '1 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sm12.webp',
     instructions: '1. Udka z kurczaka natrzyj solą, pieprzem i ziołami prowansalskimi.\n2. Obsmaż skórą do dołu na łyżce oliwy, aż skóra będzie chrupiąca; przełóż do naczynia żaroodpornego.\n3. Na tłuszczu z kurczaka podsmaż cebulę w piórkach i czosnek.\n4. Dodaj pomidory z puszki, oliwki i białe wino lub bulion, zagotuj.\n5. Zalej sosem kurczaka (skóra ma wystawać ponad sos) i piecz 35 minut w 190°C.\n6. Podawaj z pieczywem lub ryżem, posypane świeżym tymiankiem.',
     ingredients: [{ name: 'Udka z kurczaka', amount: '1 kg', calories: 1900 }, { name: 'Pomidory z puszki', amount: '400 g', calories: 80 }, { name: 'Oliwki czarne', amount: '100 g', calories: 115 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Białe wino wytrawne', amount: '100 ml', calories: 80 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 88 }, { name: 'Czosnek', amount: '4 ząbki', calories: 30 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2373, servings: 4,
@@ -2610,7 +2610,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'm12', name: 'Makaron z cukinią i ricottą', category: 'Makarony', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/m12.webp',
     instructions: '1. Ugotuj makaron (np. fusilli) al dente; odlej szklankę wody z gotowania.\n2. Cukinię zetrzyj na grubej tarce lub pokrój w cienkie półplasterki.\n3. Na oliwie podsmaż czosnek, dodaj cukinię i smaż 5 minut na dużym ogniu, aż lekko się zrumieni.\n4. Dodaj skórkę otartą z cytryny, sól i pieprz.\n5. Wymieszaj makaron z cukinią, ricottą i odrobiną wody z gotowania na kremowy sos.\n6. Posyp parmezanem i listkami mięty lub bazylii.',
     ingredients: [{ name: 'Makaron fusilli', amount: '350 g', calories: 1225 }, { name: 'Cukinia', amount: '2 szt', calories: 102 }, { name: 'Ricotta', amount: '200 g', calories: 350 }, { name: 'Parmezan', amount: '30 g', calories: 120 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 176 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Cytryna (skórka)', amount: '1 szt', calories: 5 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1993, servings: 4,
@@ -2618,7 +2618,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'm13', name: 'Makaron z kurkami w śmietanie', category: 'Makarony', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/m13.webp',
     instructions: '1. Kurki dokładnie oczyść — najlepiej pędzelkiem; mocno zabrudzone krótko opłucz i osusz.\n2. Na maśle zeszklij drobno posiekaną cebulę.\n3. Dodaj kurki i smaż na dużym ogniu 8 minut, aż odparuje woda.\n4. Wlej śmietanę, dopraw solą, pieprzem i gałką muszkatołową; gotuj 3 minuty.\n5. Wymieszaj z ugotowanym makaronem tagliatelle.\n6. Podawaj posypany koperkiem lub natką — to klasyk lata i wczesnej jesieni.',
     ingredients: [{ name: 'Makaron tagliatelle', amount: '350 g', calories: 1225 }, { name: 'Kurki', amount: '400 g', calories: 80 }, { name: 'Śmietana 18%', amount: '200 ml', calories: 370 }, { name: 'Masło', amount: '30 g', calories: 222 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1937, servings: 4,
@@ -2626,7 +2626,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'm14', name: 'Makaron z sosem z pieczonej papryki', category: 'Makarony', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/m14.webp',
     instructions: '1. Paprykę piecz w całości w 220°C przez 25 minut, aż skórka sczernieje; włóż do miski pod folię na 10 minut.\n2. Obierz paprykę ze skórki i usuń pestki.\n3. Zblenduj paprykę z czosnkiem, oliwą, serkiem śmietankowym, wędzoną papryką, solą i pieprzem.\n4. Ugotuj makaron al dente.\n5. Wymieszaj makaron z sosem, w razie potrzeby rozrzedź wodą z gotowania.\n6. Posyp prażonymi pestkami słonecznika i bazylią.',
     ingredients: [{ name: 'Makaron', amount: '350 g', calories: 1225 }, { name: 'Papryka czerwona', amount: '4 szt', calories: 180 }, { name: 'Serek śmietankowy', amount: '100 g', calories: 250 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 176 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Pestki słonecznika', amount: '20 g', calories: 116 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1962, servings: 4,
@@ -2650,7 +2650,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sw12', name: 'Schab pieczony ze śliwką', category: 'Boże Narodzenie', time: '2 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sw12.webp',
     instructions: '1. Schab natrzyj solą, pieprzem, majerankiem i przeciśniętym czosnkiem; najlepiej zostaw na noc w lodówce.\n2. Długim, cienkim nożem zrób w mięsie wzdłuż tunel i nadziej go suszonymi śliwkami.\n3. Obwiąż schab nicią kuchenną, żeby zachował kształt.\n4. Obsmaż ze wszystkich stron na oleju, przełóż do brytfanny, podlej szklanką wody.\n5. Piecz w 180°C ok. 70–80 minut, polewając co jakiś czas sosem z brytfanny (temperatura w środku 68–70°C).\n6. Przed krojeniem odstaw na 15 minut — mięso pozostanie soczyste. Świetny na ciepło i na zimno.',
     ingredients: [{ name: 'Schab bez kości', amount: '1,2 kg', calories: 2100 }, { name: 'Śliwki suszone', amount: '120 g', calories: 288 }, { name: 'Czosnek', amount: '4 ząbki', calories: 30 }, { name: 'Olej', amount: '2 łyżki', calories: 176 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2594, servings: 8,
@@ -2666,7 +2666,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sw14', name: 'Jajka w sosie chrzanowym', category: 'Wielkanoc', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sw14.webp',
     instructions: '1. Jajka ugotuj na twardo (10 minut od zagotowania), przelej zimną wodą i obierz.\n2. Majonez wymieszaj z jogurtem i tartym chrzanem — proporcje dopasuj do tego, jak ostry ma być sos.\n3. Dopraw sos solą, pieprzem i szczyptą cukru.\n4. Jajka przekrój na połówki i ułóż na półmisku wyłożonym sałatą.\n5. Polej sosem chrzanowym.\n6. Posyp szczypiorkiem i rzeżuchą — klasyka wielkanocnego stołu.',
     ingredients: [{ name: 'Jajka', amount: '8 szt', calories: 616 }, { name: 'Majonez', amount: '3 łyżki', calories: 306 }, { name: 'Jogurt naturalny', amount: '150 g', calories: 90 }, { name: 'Chrzan tarty', amount: '2 łyżki', calories: 21 }, { name: 'Sałata', amount: 'kilka liści', calories: 5 }, { name: 'Szczypiorek i rzeżucha', amount: '1 pęczek', calories: 6 }, { name: 'Cukier', amount: 'szczypta', calories: 12 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1056, servings: 4,
@@ -2674,7 +2674,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sw15', name: 'Pascha wielkanocna', category: 'Wielkanoc', time: '30 min + noc',
-    thumbnail: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sw15.webp',
     instructions: '1. Twaróg dwukrotnie przepuść przez maszynkę lub przetrzyj przez sito — pascha musi być idealnie gładka.\n2. Miękkie masło utrzyj z cukrem pudrem i cukrem wanilinowym na puszystą masę.\n3. Dodawaj po jednym żółtku (z jaj sparzonych wrzątkiem), a następnie stopniowo twaróg i śmietankę, cały czas ucierając.\n4. Wmieszaj rodzynki, posiekane bakalie i skórkę pomarańczową.\n5. Durszlak lub specjalną formę wyłóż gazą, przełóż masę, przykryj i obciąż; odstaw do lodówki na noc, by odciekła.\n6. Wyłóż na talerz i udekoruj bakaliami — nie wymaga pieczenia.',
     ingredients: [{ name: 'Twaróg tłusty', amount: '1 kg', calories: 1750 }, { name: 'Masło', amount: '150 g', calories: 1110 }, { name: 'Cukier puder', amount: '150 g', calories: 600 }, { name: 'Żółtka', amount: '3 szt', calories: 173 }, { name: 'Śmietanka 30%', amount: '100 ml', calories: 290 }, { name: 'Rodzynki i bakalie', amount: '150 g', calories: 480 }],
     totalCalories: 4403, servings: 10,
@@ -2690,7 +2690,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sa14', name: 'Sałatka brokułowa z jajkiem', category: 'Sałatki', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sa14.webp',
     instructions: '1. Brokuł podziel na małe różyczki i gotuj na parze lub w osolonej wodzie 3 minuty — ma zostać chrupiący.\n2. Przelej zimną wodą, żeby zachował zielony kolor, i dobrze osącz.\n3. Jajka ugotuj na twardo i pokrój w ósemki.\n4. Czerwoną cebulę pokrój w drobną kostkę, słonecznik upraż na suchej patelni.\n5. Wymieszaj jogurt z łyżką majonezu, czosnkiem, solą i pieprzem.\n6. Połącz brokuł, jajka i cebulę z sosem, posyp słonecznikiem.',
     ingredients: [{ name: 'Brokuł', amount: '1 szt', calories: 170 }, { name: 'Jajka', amount: '4 szt', calories: 308 }, { name: 'Cebula czerwona', amount: '1/2 szt', calories: 20 }, { name: 'Pestki słonecznika', amount: '30 g', calories: 174 }, { name: 'Jogurt naturalny', amount: '150 g', calories: 90 }, { name: 'Majonez', amount: '1 łyżka', calories: 102 }, { name: 'Czosnek', amount: '1 ząbek', calories: 8 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 872, servings: 4,
@@ -2698,7 +2698,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sa15', name: 'Sałatka meksykańska z fasolą i kukurydzą', category: 'Sałatki', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sa15.webp',
     instructions: '1. Fasolę czerwoną i kukurydzę odsącz na sicie i przepłucz.\n2. Paprykę, pomidory i czerwoną cebulę pokrój w kostkę.\n3. Awokado pokrój w kostkę i skrop sokiem z limonki, żeby nie ściemniało.\n4. Dressing: oliwa, sok z limonki, kumin, chili, sól i posiekana kolendra.\n5. Wymieszaj warzywa z dressingiem.\n6. Podawaj z nachosami albo jako dodatek do grillowanego kurczaka.',
     ingredients: [{ name: 'Fasola czerwona z puszki', amount: '400 g', calories: 400 }, { name: 'Kukurydza z puszki', amount: '300 g', calories: 240 }, { name: 'Papryka czerwona', amount: '1 szt', calories: 45 }, { name: 'Pomidory', amount: '2 szt', calories: 45 }, { name: 'Awokado', amount: '1 szt', calories: 240 }, { name: 'Cebula czerwona', amount: '1 szt', calories: 40 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 176 }, { name: 'Limonka', amount: '1 szt', calories: 21 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1207, servings: 4,
@@ -2706,7 +2706,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'sa16', name: 'Sałatka z pieczonym batatem i rukolą', category: 'Sałatki', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/sa16.webp',
     instructions: '1. Batata obierz, pokrój w kostkę, wymieszaj z łyżką oliwy, solą i słodką papryką.\n2. Piecz 25 minut w 200°C, w połowie przemieszaj; ostudź lekko.\n3. Na suchej patelni upraż orzechy włoskie.\n4. Dressing: oliwa, ocet balsamiczny, łyżeczka miodu, musztarda, sól i pieprz.\n5. Na talerzach ułóż rukolę, batata, pokruszony kozi ser (lub fetę) i orzechy.\n6. Polej dressingiem tuż przed podaniem.',
     ingredients: [{ name: 'Batat', amount: '500 g', calories: 430 }, { name: 'Rukola', amount: '100 g', calories: 25 }, { name: 'Ser kozi', amount: '100 g', calories: 290 }, { name: 'Orzechy włoskie', amount: '30 g', calories: 195 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 176 }, { name: 'Ocet balsamiczny', amount: '1 łyżka', calories: 14 }, { name: 'Miód', amount: '1 łyżeczka', calories: 21 }, { name: 'Musztarda', amount: '1 łyżeczka', calories: 10 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1161, servings: 2,
@@ -2722,7 +2722,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'w15', name: 'Kotlety z soczewicy', category: 'Wegetariańskie', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/w15.webp',
     instructions: '1. Soczewicę (zieloną lub brązową) ugotuj do miękkości w osolonej wodzie, ok. 25 minut; dobrze odcedź.\n2. Cebulę i marchew drobno posiekaj i podsmaż na łyżce oleju.\n3. Zmiksuj połowę soczewicy na pastę, drugą zostaw w całości — kotlety będą miały ciekawszą strukturę.\n4. Połącz soczewicę z warzywami, jajkiem, bułką tartą, czosnkiem, kuminem, wędzoną papryką, solą i pieprzem.\n5. Formuj kotlety, obtocz w bułce tartej i smaż na oleju po 3–4 minuty z każdej strony.\n6. Podawaj z sosem jogurtowym i surówką.',
     ingredients: [{ name: 'Soczewica sucha', amount: '250 g', calories: 875 }, { name: 'Marchew', amount: '1 szt', calories: 41 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Jajko', amount: '1 szt', calories: 77 }, { name: 'Bułka tarta', amount: '60 g', calories: 228 }, { name: 'Olej', amount: '3 łyżki', calories: 264 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1540, servings: 4,
@@ -2730,7 +2730,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'w16', name: 'Gulasz warzywny z fasolą', category: 'Wegetariańskie', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/w16.webp',
     instructions: '1. Na oliwie podsmaż pokrojoną cebulę i czosnek.\n2. Dodaj marchew, paprykę i ziemniaki pokrojone w kostkę, smaż 5 minut.\n3. Wsyp słodką i wędzoną paprykę oraz kminek, wymieszaj.\n4. Wlej pomidory z puszki i szklankę bulionu, gotuj pod przykryciem 20 minut.\n5. Dodaj odsączoną fasolę i gotuj jeszcze 5 minut; dopraw solą i pieprzem.\n6. Podawaj z pieczywem lub kaszą, posypany natką.',
     ingredients: [{ name: 'Fasola czerwona z puszki', amount: '400 g', calories: 400 }, { name: 'Ziemniaki', amount: '400 g', calories: 308 }, { name: 'Marchew', amount: '2 szt', calories: 82 }, { name: 'Papryka', amount: '2 szt', calories: 90 }, { name: 'Pomidory z puszki', amount: '400 g', calories: 80 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 176 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1191, servings: 4,
@@ -2738,7 +2738,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'w17', name: 'Zapiekanka z kaszą jaglaną i warzywami', category: 'Wegetariańskie', time: '50 min',
-    thumbnail: 'https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/w17.webp',
     instructions: '1. Kaszę jaglaną przepłucz gorącą wodą (usunie goryczkę) i ugotuj w osolonej wodzie, ok. 15 minut.\n2. Brokuł podziel na różyczki, marchew i paprykę pokrój w kostkę; podsmaż z cebulą na oliwie 5 minut.\n3. Jajka roztrzep ze śmietaną, solą, pieprzem i gałką muszkatołową.\n4. Wymieszaj kaszę z warzywami i przełóż do naczynia żaroodpornego.\n5. Zalej masą jajeczną i posyp startym serem.\n6. Piecz 25 minut w 190°C, aż wierzch się zrumieni.',
     ingredients: [{ name: 'Kasza jaglana', amount: '200 g', calories: 700 }, { name: 'Brokuł', amount: '300 g', calories: 102 }, { name: 'Marchew', amount: '1 szt', calories: 41 }, { name: 'Papryka', amount: '1 szt', calories: 45 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Jajka', amount: '3 szt', calories: 231 }, { name: 'Śmietana 18%', amount: '100 ml', calories: 185 }, { name: 'Ser żółty', amount: '80 g', calories: 280 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 88 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1712, servings: 4,
@@ -2746,7 +2746,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'w18', name: 'Burgery z buraka i kaszy', category: 'Wegetariańskie', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/w18.webp',
     instructions: '1. Kaszę gryczaną ugotuj na sypko; buraka zetrzyj na drobnej tarce i odciśnij nadmiar soku.\n2. Cebulę posiekaj i zeszklij na oleju.\n3. Wymieszaj kaszę, buraka, cebulę, jajko, płatki owsiane, czosnek, majeranek, sól i pieprz; odstaw na 10 minut, by płatki napęczniały.\n4. Uformuj 4 grube kotlety.\n5. Smaż na oleju po 4 minuty z każdej strony albo piecz 20 minut w 200°C.\n6. Podawaj w bułkach z sałatą, ogórkiem kiszonym i sosem czosnkowym.',
     ingredients: [{ name: 'Kasza gryczana', amount: '150 g', calories: 518 }, { name: 'Burak', amount: '1 duży', calories: 108 }, { name: 'Płatki owsiane', amount: '50 g', calories: 185 }, { name: 'Jajko', amount: '1 szt', calories: 77 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Olej', amount: '2 łyżki', calories: 176 }, { name: 'Bułki do burgerów', amount: '4 szt', calories: 756 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1875, servings: 4,
@@ -2754,7 +2754,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'w19', name: 'Tofu smażone z warzywami', category: 'Wegetariańskie', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/w19.webp',
     instructions: '1. Tofu osusz ręcznikiem, pokrój w kostkę i obtocz w mące ziemniaczanej.\n2. Smaż na oleju na dużym ogniu, aż będzie chrupiące ze wszystkich stron; odłóż.\n3. Na tej samej patelni smaż pokrojoną paprykę, marchew w słupkach i brokuł przez 5 minut.\n4. Dodaj czosnek i starty imbir, smaż minutę.\n5. Wlej sos sojowy wymieszany z łyżką miodu i odrobiną wody, wrzuć tofu i wymieszaj.\n6. Podawaj z ryżem, posypane sezamem i szczypiorkiem.',
     ingredients: [{ name: 'Tofu naturalne', amount: '400 g', calories: 480 }, { name: 'Papryka', amount: '1 szt', calories: 45 }, { name: 'Marchew', amount: '1 szt', calories: 41 }, { name: 'Brokuł', amount: '250 g', calories: 85 }, { name: 'Mąka ziemniaczana', amount: '2 łyżki', calories: 68 }, { name: 'Olej', amount: '2 łyżki', calories: 176 }, { name: 'Sos sojowy', amount: '3 łyżki', calories: 27 }, { name: 'Miód', amount: '1 łyżka', calories: 61 }, { name: 'Ryż', amount: '200 g', calories: 690 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Szczypiorek', amount: 'pęczek', calories: 5 }, { name: 'Imbir świeży', amount: '2 cm', calories: 8 }],
     totalCalories: 1701, servings: 3,
@@ -2762,7 +2762,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'p15', name: 'Paszteciki z pieczarkami z ciasta francuskiego', category: 'Przekąski', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/p15.webp',
     instructions: '1. Pieczarki i cebulę drobno posiekaj, smaż na maśle, aż odparuje cała woda.\n2. Dopraw solą, pieprzem i natką; ostudź farsz — ciepły rozmiękczyłby ciasto.\n3. Ciasto francuskie rozwiń i pokrój na prostokąty.\n4. Na połowę każdego prostokąta nałóż farsz, przykryj drugą połową i dociśnij brzegi widelcem.\n5. Posmaruj roztrzepanym jajkiem i ponakłuwaj.\n6. Piecz 20 minut w 200°C na złoto; podawaj do czerwonego barszczu lub jako przekąskę.',
     ingredients: [{ name: 'Ciasto francuskie', amount: '2 opakowania', calories: 2090 }, { name: 'Pieczarki', amount: '500 g', calories: 110 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Masło', amount: '20 g', calories: 148 }, { name: 'Jajko', amount: '1 szt', calories: 77 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2470, servings: 6,
@@ -2770,7 +2770,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'p16', name: 'Chipsy z jarmużu', category: 'Przekąski', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/p16.webp',
     instructions: '1. Jarmuż umyj i bardzo dokładnie osusz — wilgotny nie będzie chrupiący.\n2. Oderwij liście od twardych łodyg i porwij na kawałki wielkości chipsów.\n3. Wymasuj liście z łyżką oliwy i szczyptą soli, opcjonalnie wędzonej papryki.\n4. Rozłóż w jednej warstwie na blasze z papierem do pieczenia.\n5. Susz w 140°C przez 15–20 minut, aż będą kruche — pilnuj, bo szybko się przypalają.\n6. Ostudź na blasze; przechowuj w otwartej misce.',
     ingredients: [{ name: 'Jarmuż', amount: '200 g', calories: 98 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 88 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 186, servings: 2,
@@ -2778,7 +2778,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'p17', name: 'Koreczki z mozzarellą i pomidorkami', category: 'Przekąski', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/p17.webp',
     instructions: '1. Pomidorki koktajlowe umyj i osusz.\n2. Kulki mini mozzarelli odsącz z zalewy.\n3. Na wykałaczki nabijaj na przemian pomidorek, listek bazylii i mozzarellę.\n4. Ułóż na półmisku.\n5. Skrop oliwą i kremem balsamicznym, posyp świeżo mielonym pieprzem i solą.\n6. Podawaj schłodzone — szybka przekąska na imprezę.',
     ingredients: [{ name: 'Pomidorki koktajlowe', amount: '300 g', calories: 54 }, { name: 'Mozzarella mini', amount: '250 g', calories: 625 }, { name: 'Bazylia', amount: '1 pęczek', calories: 5 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 88 }, { name: 'Krem balsamiczny', amount: '1 łyżka', calories: 38 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 810, servings: 6,
@@ -2786,7 +2786,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'p18', name: 'Ogórki faszerowane twarożkiem', category: 'Przekąski', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1509482560494-4126f8225994?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/p18.webp',
     instructions: '1. Ogórki przekrój wzdłuż na pół i łyżeczką usuń gniazda nasienne.\n2. Twaróg rozgnieć widelcem z jogurtem na gładką pastę.\n3. Dodaj posiekany szczypiorek, koperek, przeciśnięty czosnek, sól i pieprz.\n4. Napełnij łódeczki z ogórków pastą.\n5. Pokrój na kawałki długości 4–5 cm.\n6. Udekoruj rzodkiewką lub kiełkami i podawaj od razu.',
     ingredients: [{ name: 'Ogórki gruntowe', amount: '4 szt', calories: 75 }, { name: 'Twaróg półtłusty', amount: '250 g', calories: 325 }, { name: 'Jogurt naturalny', amount: '3 łyżki', calories: 30 }, { name: 'Szczypiorek i koperek', amount: '1 pęczek', calories: 6 }, { name: 'Czosnek', amount: '1 ząbek', calories: 8 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 444, servings: 4,
@@ -2794,7 +2794,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'p19', name: 'Roladki z tortilli z łososiem i serkiem', category: 'Przekąski', time: '15 min + 1 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/p19.webp',
     instructions: '1. Serek śmietankowy wymieszaj z posiekanym koperkiem, sokiem z cytryny i pieprzem.\n2. Każdą tortillę cienko posmaruj serkiem aż do brzegów.\n3. Ułóż plastry wędzonego łososia, liście rukoli lub szpinaku.\n4. Zwiń ciasno w rulon, zawiń w folię spożywczą.\n5. Schłódź w lodówce co najmniej godzinę — roladki łatwiej się pokroją.\n6. Pokrój ostrym nożem na plastry grubości 2 cm i ułóż na półmisku.',
     ingredients: [{ name: 'Tortille pszenne', amount: '4 szt', calories: 720 }, { name: 'Łosoś wędzony', amount: '200 g', calories: 360 }, { name: 'Serek śmietankowy', amount: '200 g', calories: 500 }, { name: 'Rukola', amount: '50 g', calories: 13 }, { name: 'Koperek', amount: '1 pęczek', calories: 8 }, { name: 'Cytryna (sok)', amount: '1/2 szt', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1616, servings: 6,
@@ -2802,7 +2802,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'z24', name: 'Krem z marchewki z imbirem', category: 'Zupy', time: '35 min',
-    thumbnail: 'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/z24.webp',
     instructions: '1. Na łyżce masła zeszklij pokrojoną cebulę i starty imbir.\n2. Dodaj marchew i ziemniaka pokrojone w plasterki, smaż 3 minuty.\n3. Zalej bulionem i gotuj pod przykryciem 20 minut, aż warzywa będą miękkie.\n4. Zblenduj na gładki krem; jeśli jest za gęsty, dolej trochę bulionu.\n5. Dodaj mleczko kokosowe lub śmietankę, dopraw solą, pieprzem i kroplą soku z pomarańczy.\n6. Podawaj z prażonymi pestkami dyni.',
     ingredients: [{ name: 'Marchew', amount: '800 g', calories: 328 }, { name: 'Ziemniak', amount: '1 szt', calories: 116 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Imbir świeży', amount: '3 cm', calories: 12 }, { name: 'Bulion warzywny', amount: '1 l', calories: 50 }, { name: 'Mleczko kokosowe', amount: '100 ml', calories: 180 }, { name: 'Masło', amount: '15 g', calories: 111 }, { name: 'Pestki dyni', amount: '20 g', calories: 112 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 949, servings: 4,
@@ -2810,7 +2810,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'z25', name: 'Zupa porowa z ziemniakami', category: 'Zupy', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/z25.webp',
     instructions: '1. Pory przekrój wzdłuż, dokładnie wypłucz piasek spomiędzy warstw i pokrój w półplasterki (biała i jasnozielona część).\n2. Zeszklij pory na maśle przez 8 minut, aż zmiękną — nie mogą się zrumienić.\n3. Dodaj ziemniaki pokrojone w kostkę i zalej bulionem.\n4. Gotuj 20 minut, aż ziemniaki się rozpadają.\n5. Część zupy zblenduj dla kremowej konsystencji, dodaj śmietanę i dopraw solą, pieprzem i gałką muszkatołową.\n6. Podawaj ze szczypiorkiem i grzankami.',
     ingredients: [{ name: 'Por', amount: '3 szt', calories: 140 }, { name: 'Ziemniaki', amount: '500 g', calories: 385 }, { name: 'Bulion warzywny', amount: '1,2 l', calories: 60 }, { name: 'Masło', amount: '20 g', calories: 148 }, { name: 'Śmietana 18%', amount: '100 ml', calories: 185 }, { name: 'Szczypiorek', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 923, servings: 4,
@@ -2850,7 +2850,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'd36', name: 'Ryba w sosie koperkowym', category: 'Dania główne', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/d36.webp',
     instructions: '1. Filety z mintaja lub dorsza pokrój na porcje, posól i skrop sokiem z cytryny.\n2. Na maśle zasmaż łyżkę mąki, stopniowo wlewaj ciepły bulion, mieszając do gładkości.\n3. Gotuj sos 3 minuty, dodaj śmietanę i dużo posiekanego koperku; dopraw solą i pieprzem.\n4. Włóż rybę do sosu.\n5. Duś pod przykryciem na małym ogniu 8–10 minut, aż ryba będzie się rozwarstwiać.\n6. Podawaj z ziemniakami i surówką z kiszonej kapusty.',
     ingredients: [{ name: 'Filet z mintaja', amount: '600 g', calories: 450 }, { name: 'Bulion warzywny', amount: '300 ml', calories: 15 }, { name: 'Śmietana 18%', amount: '150 ml', calories: 278 }, { name: 'Masło', amount: '20 g', calories: 148 }, { name: 'Mąka pszenna', amount: '1 łyżka', calories: 35 }, { name: 'Koperek', amount: '1 pęczek', calories: 8 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 949, servings: 4,
@@ -2858,7 +2858,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'd37', name: 'Gulasz wołowy z kaszą gryczaną', category: 'Dania główne', time: '2 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/d37.webp',
     instructions: '1. Wołowinę pokrój w kostkę, osusz i obsmaż partiami na oleju na brązowo — za dużo mięsa naraz zacznie się dusić zamiast smażyć.\n2. Dodaj pokrojoną cebulę i smaż 5 minut.\n3. Wsyp słodką paprykę, majeranek, ziele angielskie i liść laurowy, wlej bulion.\n4. Duś pod przykryciem na małym ogniu 1,5 godziny, aż mięso będzie miękkie.\n5. Pod koniec dodaj pokrojoną marchew i paprykę; sos zagęść łyżką mąki rozmieszanej w wodzie.\n6. Podawaj z kaszą gryczaną i ogórkiem kiszonym.',
     ingredients: [{ name: 'Wołowina gulaszowa', amount: '700 g', calories: 1330 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Marchew', amount: '1 szt', calories: 41 }, { name: 'Papryka', amount: '1 szt', calories: 45 }, { name: 'Olej', amount: '2 łyżki', calories: 176 }, { name: 'Mąka pszenna', amount: '1 łyżka', calories: 35 }, { name: 'Kasza gryczana', amount: '250 g', calories: 863 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2570, servings: 4,
@@ -2874,7 +2874,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 's22', name: 'Placuszki jogurtowe z jabłkiem', category: 'Śniadania', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/s22.webp',
     instructions: '1. Jogurt wymieszaj z jajkami i łyżką cukru.\n2. Dodaj mąkę wymieszaną z proszkiem do pieczenia i szczyptą soli — mieszaj tylko do połączenia.\n3. Jabłko zetrzyj na grubej tarce (ze skórką) i wmieszaj do ciasta razem z cynamonem.\n4. Na rozgrzanej patelni z odrobiną oleju nakładaj łyżką niewielkie placuszki.\n5. Smaż na średnim ogniu, aż na wierzchu pojawią się pęcherzyki, potem przewróć i smaż minutę.\n6. Podawaj z jogurtem i miodem.',
     ingredients: [{ name: 'Jogurt naturalny', amount: '300 g', calories: 180 }, { name: 'Mąka pszenna', amount: '200 g', calories: 690 }, { name: 'Jajka', amount: '2 szt', calories: 154 }, { name: 'Jabłka', amount: '2 szt', calories: 156 }, { name: 'Cukier', amount: '1 łyżka', calories: 48 }, { name: 'Olej', amount: '1 łyżka', calories: 88 }, { name: 'Miód', amount: '2 łyżki', calories: 122 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 1438, servings: 3,
@@ -2882,7 +2882,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 's23', name: 'Owsianka pieczona z jabłkiem i cynamonem', category: 'Śniadania', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1517673400267-0251440c45dc?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/s23.webp',
     instructions: '1. Płatki owsiane wymieszaj z proszkiem do pieczenia, cynamonem i szczyptą soli.\n2. Mleko wymieszaj z jajkiem, miodem i roztopionym masłem.\n3. Jabłka pokrój w kostkę i rozłóż na dnie naczynia żaroodpornego.\n4. Wsyp płatki na jabłka i zalej mleczną mieszanką.\n5. Posyp posiekanymi orzechami i piecz 30 minut w 180°C.\n6. Podawaj na ciepło z jogurtem — świetnie odgrzewa się przez kilka dni.',
     ingredients: [{ name: 'Płatki owsiane', amount: '200 g', calories: 740 }, { name: 'Mleko 2%', amount: '500 ml', calories: 250 }, { name: 'Jabłka', amount: '2 szt', calories: 156 }, { name: 'Jajko', amount: '1 szt', calories: 77 }, { name: 'Miód', amount: '2 łyżki', calories: 122 }, { name: 'Masło', amount: '20 g', calories: 148 }, { name: 'Orzechy włoskie', amount: '30 g', calories: 195 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 1688, servings: 4,
@@ -2890,7 +2890,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 's24', name: 'Tost z hummusem i jajkiem', category: 'Śniadania', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/s24.webp',
     instructions: '1. Jajka ugotuj na miękko (6 minut) lub w koszulce.\n2. Kromki chleba opiecz w tosterze.\n3. Posmaruj tosty grubą warstwą hummusu.\n4. Ułóż plasterki pomidora i kilka liści rukoli.\n5. Na wierzch połóż przekrojone jajko.\n6. Posyp płatkami chili, solą, pieprzem i skrop oliwą.',
     ingredients: [{ name: 'Chleb na zakwasie', amount: '4 kromki', calories: 400 }, { name: 'Hummus', amount: '100 g', calories: 270 }, { name: 'Jajka', amount: '2 szt', calories: 154 }, { name: 'Pomidor', amount: '1 szt', calories: 22 }, { name: 'Rukola', amount: '20 g', calories: 5 }, { name: 'Oliwa z oliwek', amount: '1 łyżeczka', calories: 44 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 895, servings: 2,
@@ -2898,7 +2898,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 's25', name: 'Omlet biszkoptowy z dżemem', category: 'Śniadania', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/s25.webp',
     instructions: '1. Oddziel białka od żółtek.\n2. Białka ubij ze szczyptą soli na sztywną pianę, pod koniec dodając cukier.\n3. Żółtka wymieszaj z mąką i delikatnie połącz z pianą szpatułką, żeby nie opadła.\n4. Rozgrzej masło na patelni z pokrywką, wylej masę i wyrównaj.\n5. Smaż pod przykryciem na małym ogniu 6–8 minut, aż wierzch się zetnie.\n6. Posmaruj połowę dżemem, złóż na pół i posyp cukrem pudrem.',
     ingredients: [{ name: 'Jajka', amount: '4 szt', calories: 308 }, { name: 'Mąka pszenna', amount: '2 łyżki', calories: 69 }, { name: 'Cukier', amount: '1 łyżka', calories: 48 }, { name: 'Masło', amount: '10 g', calories: 74 }, { name: 'Dżem', amount: '3 łyżki', calories: 150 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 649, servings: 2,
@@ -2906,7 +2906,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'de15', name: 'Kruche ciasteczka maślane', category: 'Desery', time: '30 min + 30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/de15.webp',
     instructions: '1. Zimne masło posiekaj z mąką na drobną kruszonkę.\n2. Dodaj cukier puder, żółtka, cukier wanilinowy i szczyptę soli; szybko zagnieć gładkie ciasto.\n3. Zawiń w folię i schłódź w lodówce 30 minut.\n4. Rozwałkuj na grubość 4 mm i wykrawaj foremkami ciasteczka.\n5. Ułóż na blasze z papierem i piecz 10–12 minut w 180°C, aż brzegi lekko się zezłocą.\n6. Ostudź na kratce; możesz udekorować lukrem lub czekoladą.',
     ingredients: [{ name: 'Mąka pszenna', amount: '300 g', calories: 1035 }, { name: 'Masło', amount: '200 g', calories: 1480 }, { name: 'Cukier puder', amount: '100 g', calories: 400 }, { name: 'Żółtka', amount: '2 szt', calories: 115 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 3030, servings: 10,
@@ -2914,7 +2914,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'de16', name: 'Placek z rabarbarem i kruszonką', category: 'Desery', time: '1 godz 10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1568571780765-9276ac8b75a2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/de16.webp',
     instructions: '1. Rabarbar umyj, obierz grubsze łodygi i pokrój w kawałki 2 cm; obtocz w łyżce mąki ziemniaczanej.\n2. Masło utrzyj z cukrem, dodawaj po jednym jajku, a potem mąkę z proszkiem do pieczenia.\n3. Ciasto wyłóż na blachę 24×30 cm wyłożoną papierem.\n4. Rozłóż równo rabarbar.\n5. Kruszonka: mąka, cukier i zimne masło rozetrzyj palcami na grudki i posyp ciasto.\n6. Piecz 45 minut w 180°C (suchy patyczek); ostudź przed krojeniem.',
     ingredients: [{ name: 'Rabarbar', amount: '600 g', calories: 126 }, { name: 'Mąka pszenna', amount: '350 g', calories: 1208 }, { name: 'Masło', amount: '200 g', calories: 1480 }, { name: 'Cukier', amount: '200 g', calories: 800 }, { name: 'Jajka', amount: '3 szt', calories: 231 }, { name: 'Mąka ziemniaczana', amount: '1 łyżka', calories: 34 }],
     totalCalories: 3879, servings: 12,
@@ -2922,7 +2922,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'de17', name: 'Mus czekoladowy', category: 'Desery', time: '20 min + 3 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/de17.webp',
     instructions: '1. Czekoladę gorzką połam i roztop w kąpieli wodnej; lekko przestudź.\n2. Śmietankę kremówkę ubij na miękko (nie na sztywno).\n3. Białka ubij ze szczyptą soli, dodając pod koniec cukier, na lśniącą pianę.\n4. Do czekolady wmieszaj żółtka, a następnie partiami bitą śmietanę.\n5. Na końcu delikatnie wmieszaj pianę z białek, aby mus był puszysty.\n6. Przełóż do pucharków i schłódź co najmniej 3 godziny; podawaj z malinami.',
     ingredients: [{ name: 'Czekolada gorzka 70%', amount: '150 g', calories: 870 }, { name: 'Śmietanka 30%', amount: '200 ml', calories: 580 }, { name: 'Jajka', amount: '3 szt', calories: 231 }, { name: 'Cukier', amount: '30 g', calories: 120 }, { name: 'Maliny', amount: '100 g', calories: 52 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 1853, servings: 4,
@@ -2930,7 +2930,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'de18', name: 'Pudding jaglany z kakao', category: 'Desery', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/de18.webp',
     instructions: '1. Kaszę jaglaną przepłucz gorącą wodą.\n2. Ugotuj ją w mleku z odrobiną wody, ok. 20 minut, aż wchłonie płyn i będzie bardzo miękka.\n3. Dodaj kakao, miód i banana.\n4. Zblenduj na gładki, kremowy pudding; w razie potrzeby dolej mleka.\n5. Przełóż do miseczek.\n6. Podawaj na ciepło lub schłodzony, posypany orzechami i owocami.',
     ingredients: [{ name: 'Kasza jaglana', amount: '100 g', calories: 350 }, { name: 'Mleko 2%', amount: '500 ml', calories: 250 }, { name: 'Kakao', amount: '2 łyżki', calories: 46 }, { name: 'Banan', amount: '1 szt', calories: 107 }, { name: 'Miód', amount: '2 łyżki', calories: 122 }, { name: 'Orzechy laskowe', amount: '20 g', calories: 126 }],
     totalCalories: 1001, servings: 4,
@@ -2946,7 +2946,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db26', name: 'Kurczak tandoori z jogurtem', category: 'Dieta białkowa', time: '30 min + 2 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db26.webp',
     instructions: '1. Pierś z kurczaka pokrój na duże kawałki i natnij płytko.\n2. Marynata: jogurt grecki, garam masala, słodka papryka, kurkuma, czosnek, starty imbir, sok z cytryny i sól.\n3. Zamarynuj kurczaka co najmniej 2 godziny (najlepiej na noc).\n4. Ułóż na kratce nad blachą i piecz 20 minut w 220°C lub grilluj.\n5. Na koniec zapiecz 2 minuty pod grillem, by brzegi się przypiekły.\n6. Podawaj z sałatką z ogórka i jogurtu oraz porcją ryżu.',
     ingredients: [{ name: 'Pierś z kurczaka', amount: '800 g', calories: 880 }, { name: 'Jogurt grecki', amount: '200 g', calories: 240 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }, { name: 'Czosnek', amount: '3 ząbki', calories: 23 }, { name: 'Imbir świeży', amount: '2 cm', calories: 8 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1166, servings: 4,
@@ -2954,7 +2954,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db27', name: 'Placuszki proteinowe z twarogu', category: 'Dieta białkowa', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db27.webp',
     instructions: '1. Twaróg rozgnieć widelcem z jajkami na gładką masę.\n2. Dodaj płatki owsiane zmielone na mąkę, szczyptę soli i proszek do pieczenia.\n3. Odstaw na 5 minut, aż masa zgęstnieje.\n4. Smaż na patelni lekko natłuszczonej olejem małe placuszki po 2 minuty z każdej strony.\n5. Nie rób ich za dużych — są delikatne i łatwo się łamią.\n6. Podawaj ze skyrem i owocami — porcja to ok. 35 g białka.',
     ingredients: [{ name: 'Twaróg chudy', amount: '250 g', calories: 248 }, { name: 'Jajka', amount: '2 szt', calories: 154 }, { name: 'Płatki owsiane', amount: '50 g', calories: 185 }, { name: 'Olej', amount: '1 łyżeczka', calories: 44 }, { name: 'Skyr naturalny', amount: '150 g', calories: 98 }, { name: 'Borówki', amount: '100 g', calories: 57 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 786, servings: 2,
@@ -2962,7 +2962,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db28', name: 'Sernik białkowy z piekarnika', category: 'Dieta białkowa', time: '1 godz + chłodzenie',
-    thumbnail: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db28.webp',
     instructions: '1. Twaróg zmiel lub zblenduj ze skyrem na gładką masę.\n2. Dodaj jajka, budyń waniliowy bez cukru (proszek), erytrytol lub ksylitol i skórkę z cytryny; zmiksuj krótko.\n3. Formę 20 cm wyłóż papierem do pieczenia i wlej masę.\n4. Piecz 50 minut w 160°C, aż brzegi się zetną, a środek lekko drży.\n5. Wyłącz piekarnik i zostaw sernik w środku z uchylonymi drzwiczkami na godzinę — nie popęka.\n6. Schłódź w lodówce; podawaj z musem z truskawek.',
     ingredients: [{ name: 'Twaróg półtłusty', amount: '800 g', calories: 1040 }, { name: 'Skyr naturalny', amount: '300 g', calories: 195 }, { name: 'Jajka', amount: '4 szt', calories: 308 }, { name: 'Budyń waniliowy (proszek)', amount: '40 g', calories: 140 }, { name: 'Erytrytol', amount: '80 g', calories: 0 }, { name: 'Truskawki', amount: '200 g', calories: 64 }, { name: 'Skórka z cytryny', amount: '1/2 szt', calories: 0 }],
     totalCalories: 1747, servings: 8,
@@ -2970,7 +2970,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f28', name: 'Sałatka z kurczakiem i truskawkami', category: 'Fit i Dieta', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f28.webp',
     instructions: '1. Pierś z kurczaka posól, popieprz i usmaż na łyżeczce oliwy lub zgrilluj; pokrój w plastry.\n2. Truskawki przekrój na ćwiartki.\n3. Na suchej patelni upraż migdały w płatkach.\n4. Dressing: oliwa, ocet balsamiczny, łyżeczka miodu, sól i pieprz.\n5. Na talerzach ułóż mix sałat, kurczaka, truskawki i pokruszoną fetę.\n6. Polej dressingiem i posyp migdałami.',
     ingredients: [{ name: 'Pierś z kurczaka', amount: '300 g', calories: 330 }, { name: 'Truskawki', amount: '200 g', calories: 64 }, { name: 'Mix sałat', amount: '100 g', calories: 15 }, { name: 'Ser feta', amount: '50 g', calories: 133 }, { name: 'Migdały w płatkach', amount: '20 g', calories: 120 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 88 }, { name: 'Ocet balsamiczny', amount: '1 łyżka', calories: 14 }, { name: 'Miód', amount: '1 łyżeczka', calories: 24 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 788, servings: 2,
@@ -2978,7 +2978,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f29', name: 'Krem z selera z jabłkiem', category: 'Fit i Dieta', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f29.webp',
     instructions: '1. Seler korzeniowy obierz i pokrój w kostkę, jabłko obierz i pokrój, cebulę posiekaj.\n2. Zeszklij cebulę na łyżce oliwy.\n3. Dodaj seler i jabłko, zalej bulionem i gotuj 25 minut do miękkości.\n4. Zblenduj na gładki krem.\n5. Dopraw solą, pieprzem i gałką muszkatołową; zagęść łyżką jogurtu zamiast śmietany.\n6. Podawaj z prażonymi płatkami migdałów.',
     ingredients: [{ name: 'Seler korzeniowy', amount: '600 g', calories: 252 }, { name: 'Jabłko', amount: '1 szt', calories: 78 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Bulion warzywny', amount: '1 l', calories: 50 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 88 }, { name: 'Jogurt naturalny', amount: '100 g', calories: 60 }, { name: 'Migdały w płatkach', amount: '20 g', calories: 120 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 688, servings: 4,
@@ -2986,7 +2986,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f30', name: 'Pieczony batat z twarożkiem', category: 'Fit i Dieta', time: '50 min',
-    thumbnail: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f30.webp',
     instructions: '1. Bataty umyj, ponakłuwaj widelcem i piecz w całości 40–45 minut w 200°C, aż będą miękkie.\n2. Twaróg wymieszaj z jogurtem, szczypiorkiem, rzodkiewką, solą i pieprzem.\n3. Upieczone bataty przekrój wzdłuż i lekko rozgnieć miąższ widelcem.\n4. Nałóż twarożek do środka.\n5. Posyp pestkami słonecznika i papryką.\n6. Sycący, lekki obiad lub kolacja z dużą porcją białka.',
     ingredients: [{ name: 'Batat', amount: '2 szt', calories: 516 }, { name: 'Twaróg chudy', amount: '200 g', calories: 198 }, { name: 'Jogurt naturalny', amount: '100 g', calories: 60 }, { name: 'Rzodkiewki', amount: '5 szt', calories: 12 }, { name: 'Szczypiorek', amount: '1 pęczek', calories: 6 }, { name: 'Pestki słonecznika', amount: '15 g', calories: 87 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 879, servings: 2,
@@ -2996,7 +2996,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   // ── NOWE PRZEPISY (wersja 3.15.0): fit i dieta, Wigilia, Boże Narodzenie — z makro liczonym ze składników ──
   {
     id: 'f31', name: 'Jajka po turecku z jogurtem czosnkowym', category: 'Fit i Dieta', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f31.webp',
     instructions: '1. Jogurt grecki 0% wymieszaj z przeciśniętym czosnkiem, solą i odrobiną koperku; rozsmaruj na dwóch talerzach.\n2. W rondlu zagotuj wodę z łyżką octu, zmniejsz ogień tak, by woda ledwo drżała.\n3. Każde jajko wbij do miseczki, zakręć wodę łyżką i wlej jajko w środek wiru; gotuj 3 minuty.\n4. Wyjmij jajka łyżką cedzakową i ułóż na jogurcie.\n5. Na łyżeczce oliwy podgrzej słodką paprykę i płatki chili przez 20 sekund i polej jajka.\n6. Podawaj z kromką chleba razowego — ok. 25 g białka w porcji.',
     ingredients: [{ name: 'Jajka', amount: '4 szt', calories: 308 }, { name: 'Jogurt grecki 0%', amount: '200 g', calories: 110 }, { name: 'Czosnek', amount: '1 ząbek', calories: 8 }, { name: 'Oliwa z oliwek', amount: '1 łyżeczka', calories: 44 }, { name: 'Chleb razowy', amount: '2 kromki', calories: 161 }, { name: 'Koperek', amount: 'pęczek', calories: 6 }, { name: 'Ocet', amount: '1 łyżka', calories: 3 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 640, servings: 2,
@@ -3004,7 +3004,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f32', name: 'Placuszki owsiano-bananowe bez cukru', category: 'Fit i Dieta', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f32.webp',
     instructions: '1. Dojrzałe banany rozgnieć widelcem na gładką masę — im bardziej dojrzałe, tym słodsze placuszki.\n2. Dodaj jajka, płatki owsiane zmielone na mąkę, szczyptę cynamonu i łyżeczkę proszku do pieczenia.\n3. Odstaw na 5 minut, aż płatki napęcznieją.\n4. Smaż na patelni z odrobiną oleju niewielkie placuszki po 2 minuty z każdej strony na średnim ogniu.\n5. Nie przewracaj za wcześnie — poczekaj, aż brzegi się zetną.\n6. Podawaj ze skyrem i borówkami.',
     ingredients: [{ name: 'Banany dojrzałe', amount: '2 szt', calories: 214 }, { name: 'Jajka', amount: '2 szt', calories: 154 }, { name: 'Płatki owsiane', amount: '60 g', calories: 222 }, { name: 'Olej', amount: '1 łyżeczka', calories: 44 }, { name: 'Skyr naturalny', amount: '150 g', calories: 98 }, { name: 'Borówki', amount: '100 g', calories: 57 }],
     totalCalories: 789, servings: 2,
@@ -3012,7 +3012,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f33', name: 'Muffiny jajeczne z warzywami', category: 'Fit i Dieta', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f33.webp',
     instructions: '1. Paprykę, szpinak i cebulę dymkę drobno posiekaj, pomidorki pokrój w ćwiartki.\n2. Jajka roztrzep z mlekiem, solą, pieprzem i szczyptą słodkiej papryki.\n3. Formę na muffiny natłuść lub wyłóż papilotkami silikonowymi; rozłóż warzywa do 12 otworów.\n4. Zalej masą jajeczną do 3/4 wysokości i posyp pokruszoną fetą light.\n5. Piecz 18–20 minut w 180°C, aż się zetną i lekko wyrosną.\n6. Świetne na śniadanie do pracy — w lodówce wytrzymują 3 dni.',
     ingredients: [{ name: 'Jajka', amount: '8 szt', calories: 616 }, { name: 'Mleko 2%', amount: '100 ml', calories: 50 }, { name: 'Papryka', amount: '1 szt', calories: 45 }, { name: 'Szpinak świeży', amount: '60 g', calories: 14 }, { name: 'Pomidorki koktajlowe', amount: '120 g', calories: 22 }, { name: 'Feta light', amount: '80 g', calories: 144 }, { name: 'Cebula dymka', amount: '2 szt', calories: 12 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 903, servings: 6,
@@ -3020,7 +3020,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f34', name: 'Kurczak z warzywami z woka', category: 'Fit i Dieta', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f34.webp',
     instructions: '1. Pierś z kurczaka pokrój w cienkie paski, wymieszaj z łyżką sosu sojowego i startym imbirem.\n2. Rozgrzej wok (lub dużą patelnię) z łyżką oleju i smaż kurczaka na dużym ogniu 4 minuty; odłóż.\n3. Wrzuć brokuł, paprykę i marchew w słupkach; smaż 4 minuty, ciągle mieszając — warzywa mają zostać chrupiące.\n4. Dodaj czosnek i resztę sosu sojowego, wrzuć kurczaka z powrotem.\n5. Na koniec dodaj kiełki lub szczypiorek i posyp sezamem.\n6. Podawaj z ryżem basmati lub brązowym (w składnikach 150 g na 3 porcje).',
     ingredients: [{ name: 'Pierś z kurczaka', amount: '450 g', calories: 495 }, { name: 'Brokuł', amount: '300 g', calories: 102 }, { name: 'Papryka', amount: '1 szt', calories: 45 }, { name: 'Marchew', amount: '1 szt', calories: 41 }, { name: 'Sos sojowy', amount: '3 łyżki', calories: 27 }, { name: 'Olej', amount: '1 łyżka', calories: 88 }, { name: 'Imbir świeży', amount: '2 cm', calories: 8 }, { name: 'Sezam', amount: '1 łyżka', calories: 57 }, { name: 'Ryż basmati', amount: '150 g', calories: 525 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }],
     totalCalories: 1403, servings: 3,
@@ -3028,7 +3028,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f35', name: 'Łosoś z piekarnika z batatem i fasolką', category: 'Fit i Dieta', time: '35 min',
-    thumbnail: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f35.webp',
     instructions: '1. Batata obierz, pokrój w kostkę, wymieszaj z łyżeczką oliwy, solą i wędzoną papryką; piecz 15 minut w 200°C.\n2. Fasolkę szparagową oczyść z końcówek.\n3. Dosyp fasolkę na blachę, a na środku ułóż filety łososia skórą do dołu, posolone i skropione cytryną.\n4. Piecz razem 12–14 minut, aż łosoś będzie się rozwarstwiać.\n5. Posyp koperkiem i skórką otartą z cytryny.\n6. Kompletny obiad z jednej blachy: białko, zdrowe tłuszcze i węglowodany złożone.',
     ingredients: [{ name: 'Łosoś świeży', amount: '300 g', calories: 600 }, { name: 'Batat', amount: '400 g', calories: 344 }, { name: 'Fasolka szparagowa', amount: '250 g', calories: 78 }, { name: 'Oliwa z oliwek', amount: '1 łyżeczka', calories: 44 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }, { name: 'Koperek', amount: 'garść', calories: 4 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1085, servings: 2,
@@ -3036,7 +3036,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f36', name: 'Spaghetti z cukinii z sosem bolognese z indyka', category: 'Fit i Dieta', time: '35 min',
-    thumbnail: 'https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f36.webp',
     instructions: '1. Na łyżce oliwy zeszklij cebulę, marchew i czosnek.\n2. Dodaj mielonego indyka i smaż, rozbijając grudki, aż straci różowy kolor.\n3. Wlej passatę, dodaj oregano, bazylię, sól i pieprz; duś 15 minut.\n4. Cukinie pokrój spiralizerem lub obieraczką w długie „nitki”.\n5. Wrzuć makaron z cukinii na rozgrzaną patelnię na 2 minuty — dłużej puści wodę.\n6. Nałóż sos na cukinię i posyp parmezanem; porcja ma niecałe 350 kcal.',
     ingredients: [{ name: 'Indyk mielony', amount: '400 g', calories: 600 }, { name: 'Cukinia', amount: '3 szt', calories: 153 }, { name: 'Passata pomidorowa', amount: '500 g', calories: 175 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Marchew', amount: '1 szt', calories: 33 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 88 }, { name: 'Parmezan', amount: '20 g', calories: 80 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1184, servings: 3,
@@ -3052,7 +3052,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f38', name: 'Pieczony kalafior z ciecierzycą i tahini', category: 'Fit i Dieta', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f38.webp',
     instructions: '1. Kalafior podziel na różyczki, ciecierzycę odsącz i osusz.\n2. Wymieszaj warzywa z łyżką oliwy, kuminem, kurkumą, wędzoną papryką i solą.\n3. Piecz na blasze 25–30 minut w 210°C, w połowie przemieszaj — ciecierzyca zrobi się chrupiąca.\n4. Sos: tahini wymieszaj z sokiem z cytryny, czosnkiem i zimną wodą do konsystencji gęstej śmietany.\n5. Ułóż na rukoli i polej sosem.\n6. Posyp pestkami granatu i natką — sycące danie roślinne z dużą ilością błonnika.',
     ingredients: [{ name: 'Kalafior', amount: '1 szt', calories: 175 }, { name: 'Ciecierzyca z puszki', amount: '240 g', calories: 288 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 88 }, { name: 'Tahini', amount: '2 łyżki', calories: 180 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }, { name: 'Rukola', amount: '60 g', calories: 15 }, { name: 'Granat', amount: '1/4 szt', calories: 42 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 823, servings: 2,
@@ -3060,7 +3060,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f39', name: 'Kasza bulgur z warzywami i fetą', category: 'Fit i Dieta', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f39.webp',
     instructions: '1. Bulgur zalej podwójną ilością wrzącego bulionu, przykryj i odstaw na 15 minut.\n2. Ogórka, pomidory, paprykę i czerwoną cebulę pokrój w drobną kostkę.\n3. Natkę i miętę drobno posiekaj.\n4. Dressing: oliwa, sok z cytryny, sól, pieprz i szczypta kuminu.\n5. Wymieszaj przestudzony bulgur z warzywami, ziołami i dressingiem.\n6. Posyp pokruszoną fetą light — dobre na lunch na zimno.',
     ingredients: [{ name: 'Bulgur', amount: '150 g', calories: 510 }, { name: 'Ogórek', amount: '1 szt', calories: 30 }, { name: 'Pomidory', amount: '2 szt', calories: 45 }, { name: 'Papryka', amount: '1 szt', calories: 45 }, { name: 'Feta light', amount: '100 g', calories: 180 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 88 }, { name: 'Natka i mięta', amount: 'pęczek', calories: 11 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }, { name: 'Cebula czerwona', amount: '1/2 szt', calories: 20 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 944, servings: 3,
@@ -3068,7 +3068,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f40', name: 'Makaron z soczewicy z pesto i pomidorkami', category: 'Fit i Dieta', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f40.webp',
     instructions: '1. Makaron z czerwonej soczewicy ugotuj al dente — zwykle 6–8 minut; nie rozgotuj, bo się rozpada.\n2. Pomidorki przekrój na połówki.\n3. Odcedź makaron, zachowując kilka łyżek wody z gotowania.\n4. Wymieszaj makaron z pesto, rozluźniając wodą z gotowania.\n5. Dodaj pomidorki i garść rukoli.\n6. Posyp płatkami parmezanu — porcja to ok. 30 g białka z samego makaronu i sera.',
     ingredients: [{ name: 'Makaron z soczewicy', amount: '160 g', calories: 544 }, { name: 'Pesto bazyliowe', amount: '2 łyżki', calories: 135 }, { name: 'Pomidorki koktajlowe', amount: '200 g', calories: 36 }, { name: 'Rukola', amount: '40 g', calories: 10 }, { name: 'Parmezan', amount: '20 g', calories: 80 }],
     totalCalories: 805, servings: 2,
@@ -3076,7 +3076,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f41', name: 'Zupa krem z pieczonej papryki', category: 'Fit i Dieta', time: '50 min',
-    thumbnail: 'https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f41.webp',
     instructions: '1. Paprykę, pomidory, cebulę i czosnek pokrój na duże kawałki, skrop oliwą i piecz 30 minut w 200°C.\n2. Przełóż warzywa do garnka, zalej bulionem i zagotuj.\n3. Dodaj wędzoną paprykę i szczyptę chili; gotuj 5 minut.\n4. Zblenduj na gładki krem.\n5. Dopraw solą, pieprzem i łyżką soku z cytryny.\n6. Podawaj z łyżką jogurtu greckiego i prażonymi pestkami dyni.',
     ingredients: [{ name: 'Papryka czerwona', amount: '4 szt', calories: 180 }, { name: 'Pomidory', amount: '3 szt', calories: 72 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Czosnek', amount: '3 ząbki', calories: 23 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 88 }, { name: 'Bulion warzywny', amount: '700 ml', calories: 35 }, { name: 'Jogurt grecki 0%', amount: '100 g', calories: 55 }, { name: 'Pestki dyni', amount: '20 g', calories: 112 }, { name: 'Cytryna (sok)', amount: '1/2 szt', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 620, servings: 4,
@@ -3092,7 +3092,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f43', name: 'Kulki mocy z daktyli i kakao', category: 'Fit i Dieta', time: '15 min + 30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f43.webp',
     instructions: '1. Daktyle (bez pestek) zalej na 10 minut gorącą wodą i odsącz.\n2. Zmiksuj w malakserze daktyle z płatkami owsianymi, migdałami i kakao na lepką masę.\n3. Jeśli masa jest za sucha, dodaj łyżkę wody; za mokra — trochę płatków.\n4. Mokrymi dłońmi formuj kulki wielkości orzecha włoskiego (ok. 16 sztuk).\n5. Obtocz w wiórkach kokosowych lub kakao.\n6. Schłódź 30 minut; 2 kulki to słodka przekąska bez dodanego cukru.',
     ingredients: [{ name: 'Daktyle suszone', amount: '200 g', calories: 560 }, { name: 'Płatki owsiane', amount: '80 g', calories: 296 }, { name: 'Migdały', amount: '60 g', calories: 360 }, { name: 'Kakao', amount: '2 łyżki', calories: 46 }],
     totalCalories: 1262, servings: 8,
@@ -3100,7 +3100,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'f44', name: 'Pudding proteinowy ze skyru z kakao', category: 'Fit i Dieta', time: '5 min',
-    thumbnail: 'https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/f44.webp',
     instructions: '1. Skyr przełóż do miseczki.\n2. Dodaj kakao i erytrytol lub łyżeczkę miodu.\n3. Energicznie wymieszaj, aż kakao się rozpuści i masa będzie gładka.\n4. Jeśli lubisz gęstszy deser, dodaj łyżeczkę nasion chia i odstaw na 10 minut.\n5. Udekoruj malinami.\n6. Ok. 25 g białka na porcję — idealne po treningu albo na wieczorną ochotę na słodkie.',
     ingredients: [{ name: 'Skyr naturalny', amount: '200 g', calories: 130 }, { name: 'Kakao', amount: '1 łyżka', calories: 23 }, { name: 'Erytrytol', amount: '1 łyżka', calories: 0 }, { name: 'Chia', amount: '1 łyżeczka', calories: 25 }, { name: 'Maliny', amount: '60 g', calories: 31 }],
     totalCalories: 209, servings: 1,
@@ -3108,7 +3108,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk16', name: 'Dorsz z puree z kalafiora', category: 'Niskokaloryczne', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk16.webp',
     instructions: '1. Kalafior podziel na różyczki i gotuj w osolonej wodzie 12 minut do miękkości; dobrze odcedź.\n2. Zblenduj kalafior z łyżką masła, gałką muszkatołową, solą i pieprzem na gładkie puree.\n3. Filety dorsza osusz, posól i oprósz słodką papryką.\n4. Smaż na łyżeczce oliwy po 3 minuty z każdej strony lub piecz 12 minut w 200°C.\n5. Skrop rybę sokiem z cytryny i posyp koperkiem.\n6. Podawaj z puree i ogórkiem kiszonym — porcja poniżej 300 kcal.',
     ingredients: [{ name: 'Filet z dorsza', amount: '350 g', calories: 273 }, { name: 'Kalafior', amount: '600 g', calories: 150 }, { name: 'Masło', amount: '10 g', calories: 74 }, { name: 'Oliwa z oliwek', amount: '1 łyżeczka', calories: 44 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }, { name: 'Koperek', amount: 'garść', calories: 4 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 560, servings: 2,
@@ -3116,7 +3116,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk17', name: 'Pulpety z indyka w sosie pomidorowym', category: 'Niskokaloryczne', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk17.webp',
     instructions: '1. Mielonego indyka wymieszaj z jajkiem, startą cukinią (odciśniętą), czosnkiem, natką, solą i pieprzem.\n2. Mokrymi dłońmi formuj pulpety wielkości orzecha włoskiego.\n3. Na łyżce oliwy podsmaż cebulę, wlej passatę, dodaj oregano i szczyptę cukru; zagotuj.\n4. Włóż pulpety do sosu, przykryj i duś na małym ogniu 20 minut.\n5. Dopraw sos solą i pieprzem, posyp bazylią.\n6. Podawaj z kaszą bulgur albo dużą porcją warzyw.',
     ingredients: [{ name: 'Indyk mielony', amount: '500 g', calories: 750 }, { name: 'Jajko', amount: '1 szt', calories: 77 }, { name: 'Cukinia', amount: '1 szt', calories: 43 }, { name: 'Passata pomidorowa', amount: '600 g', calories: 210 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 88 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Cukier', amount: 'szczypta', calories: 12 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1240, servings: 4,
@@ -3124,7 +3124,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk18', name: 'Gołąbki z indykiem i kaszą (lekkie)', category: 'Niskokaloryczne', time: '1,5 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk18.webp',
     instructions: '1. Główkę kapusty sparz we wrzątku i ściągaj kolejne liście; zetnij zgrubienia nerwów.\n2. Kaszę gryczaną ugotuj na sypko.\n3. Wymieszaj mielonego indyka z kaszą, zeszkloną cebulą, majerankiem, solą i pieprzem.\n4. Nakładaj farsz na liście i zwijaj ciasno, zakładając boki do środka.\n5. Ułóż w garnku, zalej passatą rozcieńczoną bulionem i duś pod przykryciem 50 minut.\n6. O połowę lżejsze od klasycznych gołąbków z wieprzowiną i ryżem.',
     ingredients: [{ name: 'Kapusta biała', amount: '1 główka', calories: 250 }, { name: 'Indyk mielony', amount: '500 g', calories: 750 }, { name: 'Kasza gryczana', amount: '100 g', calories: 345 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Passata pomidorowa', amount: '500 g', calories: 175 }, { name: 'Bulion warzywny', amount: '300 ml', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1575, servings: 5,
@@ -3132,7 +3132,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk19', name: 'Zupa krem z kalafiora bez śmietany', category: 'Niskokaloryczne', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk19.webp',
     instructions: '1. Na łyżeczce oliwy zeszklij pokrojoną cebulę i por.\n2. Dodaj kalafior podzielony na różyczki i ziemniaka w kostce.\n3. Zalej bulionem i gotuj 20 minut do miękkości.\n4. Zblenduj na aksamitny krem — ziemniak zastępuje śmietanę i zagęszcza zupę.\n5. Dopraw solą, białym pieprzem i gałką muszkatołową.\n6. Podawaj z natką i kilkoma uprażonymi płatkami migdałów.',
     ingredients: [{ name: 'Kalafior', amount: '1 szt', calories: 175 }, { name: 'Ziemniak', amount: '1 szt', calories: 116 }, { name: 'Por', amount: '1 szt', calories: 47 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Bulion warzywny', amount: '1 l', calories: 50 }, { name: 'Oliwa z oliwek', amount: '1 łyżeczka', calories: 44 }, { name: 'Migdały w płatkach', amount: '15 g', calories: 90 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 567, servings: 4,
@@ -3140,7 +3140,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk20', name: 'Zupa z kurczakiem i imbirem po azjatycku', category: 'Niskokaloryczne', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1547592180-85f173990554?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk20.webp',
     instructions: '1. Do garnka wlej bulion, dodaj plasterki imbiru, czosnek i trawę cytrynową (opcjonalnie); zagotuj.\n2. Wrzuć pierś z kurczaka i gotuj 12 minut na małym ogniu; wyjmij i porwij widelcami na włókna.\n3. Do bulionu dodaj pieczarki w plasterkach i marchew w cienkich słupkach; gotuj 5 minut.\n4. Wrzuć kapustę pekińską lub pak choi i kurczaka, gotuj 2 minuty.\n5. Dopraw sosem sojowym i sokiem z limonki.\n6. Podawaj ze szczypiorkiem i chili — rozgrzewa i ma ok. 150 kcal w misce.',
     ingredients: [{ name: 'Pierś z kurczaka', amount: '400 g', calories: 440 }, { name: 'Bulion drobiowy', amount: '1,5 l', calories: 75 }, { name: 'Pieczarki', amount: '200 g', calories: 44 }, { name: 'Marchew', amount: '1 szt', calories: 41 }, { name: 'Kapusta pekińska', amount: '200 g', calories: 50 }, { name: 'Imbir świeży', amount: '4 cm', calories: 16 }, { name: 'Sos sojowy', amount: '2 łyżki', calories: 18 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Szczypiorek', amount: 'pęczek', calories: 5 }],
     totalCalories: 704, servings: 4,
@@ -3148,7 +3148,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk21', name: 'Sałatka z indykiem i awokado', category: 'Niskokaloryczne', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk21.webp',
     instructions: '1. Pierś z indyka posól, popieprz, oprósz ziołami i usmaż na łyżeczce oliwy lub zgrilluj; pokrój w plastry.\n2. Sałatę porwij, pomidorki przekrój, ogórka pokrój w półplasterki.\n3. Awokado pokrój w kostkę i skrop sokiem z cytryny.\n4. Dressing: jogurt naturalny, musztarda, sok z cytryny, sól i pieprz.\n5. Ułóż warzywa na talerzach, na wierzch indyka i awokado.\n6. Polej dressingiem — ok. 35 g białka w porcji.',
     ingredients: [{ name: 'Pierś z indyka', amount: '300 g', calories: 315 }, { name: 'Awokado', amount: '1 szt', calories: 240 }, { name: 'Mix sałat', amount: '120 g', calories: 18 }, { name: 'Pomidorki koktajlowe', amount: '150 g', calories: 27 }, { name: 'Ogórek', amount: '1/2 szt', calories: 23 }, { name: 'Jogurt naturalny', amount: '80 g', calories: 48 }, { name: 'Musztarda', amount: '1 łyżeczka', calories: 10 }, { name: 'Oliwa z oliwek', amount: '1 łyżeczka', calories: 44 }, { name: 'Cytryna (sok)', amount: '1/2 szt', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 740, servings: 2,
@@ -3156,7 +3156,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk22', name: 'Hummus z buraka z warzywami do maczania', category: 'Niskokaloryczne', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1577805947697-89e18249d767?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk22.webp',
     instructions: '1. Upieczonego lub ugotowanego buraka pokrój na kawałki.\n2. Zmiksuj buraka z odsączoną ciecierzycą, tahini, czosnkiem, sokiem z cytryny i kuminem.\n3. Dolewaj po łyżce zimnej wody, aż hummus będzie gładki i kremowy.\n4. Dopraw solą; przełóż do miski i skrop łyżeczką oliwy.\n5. Marchew, ogórka, paprykę i seler naciowy pokrój w słupki.\n6. Podawaj jako kolorową przekąskę — dużo błonnika, mało kalorii.',
     ingredients: [{ name: 'Burak', amount: '1 szt', calories: 86 }, { name: 'Ciecierzyca z puszki', amount: '240 g', calories: 288 }, { name: 'Tahini', amount: '1 łyżka', calories: 90 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }, { name: 'Oliwa z oliwek', amount: '1 łyżeczka', calories: 44 }, { name: 'Marchew', amount: '2 szt', calories: 82 }, { name: 'Ogórek', amount: '1 szt', calories: 30 }, { name: 'Papryka', amount: '1 szt', calories: 45 }, { name: 'Seler naciowy', amount: '2 łodygi', calories: 16 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 711, servings: 4,
@@ -3164,7 +3164,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk23', name: 'Frytki z selera pieczone', category: 'Niskokaloryczne', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk23.webp',
     instructions: '1. Seler korzeniowy obierz i pokrój w słupki jak frytki.\n2. Wymieszaj z łyżką oliwy, słodką papryką, czosnkiem granulowanym i solą.\n3. Rozłóż w jednej warstwie na blasze z papierem — nie mogą na siebie nachodzić.\n4. Piecz 30–35 minut w 220°C, w połowie przewracając.\n5. Posyp rozmarynem.\n6. Podawaj z dipem jogurtowym — 1/3 kalorii zwykłych frytek.',
     ingredients: [{ name: 'Seler korzeniowy', amount: '700 g', calories: 294 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 88 }, { name: 'Jogurt naturalny', amount: '100 g', calories: 60 }, { name: 'Czosnek granulowany', amount: '1 łyżeczka', calories: 0 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 442, servings: 2,
@@ -3180,7 +3180,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'nk25', name: 'Sorbet z mrożonych owoców', category: 'Niskokaloryczne', time: '5 min',
-    thumbnail: 'https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/nk25.webp',
     instructions: '1. Mrożone owoce (truskawki, maliny, mango) wyjmij z zamrażarki na 5 minut.\n2. Przełóż do malaksera lub mocnego blendera.\n3. Dodaj sok z połowy cytryny i łyżkę miodu lub erytrytolu.\n4. Miksuj krótko, przerywając i zgarniając ze ścianek, aż powstanie gładki sorbet.\n5. Podawaj od razu albo zamroź na 30 minut dla twardszej konsystencji.\n6. Deser bez śmietany i z minimalną ilością cukru.',
     ingredients: [{ name: 'Owoce mrożone', amount: '400 g', calories: 180 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }, { name: 'Miód', amount: '1 łyżka', calories: 61 }],
     totalCalories: 256, servings: 2,
@@ -3188,7 +3188,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db29', name: 'Owsianka proteinowa z masłem orzechowym', category: 'Dieta białkowa', time: '10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1517673132405-a56a62b18caf?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db29.webp',
     instructions: '1. Płatki owsiane zalej mlekiem i gotuj 4–5 minut, mieszając.\n2. Zdejmij z ognia i odczekaj minutę — odżywka dodana do wrzącej owsianki zrobi grudki.\n3. Wmieszaj odżywkę białkową (waniliową lub czekoladową) do gładkości.\n4. Przełóż do miski, dodaj plasterki banana.\n5. Na wierzch nałóż łyżeczkę masła orzechowego i posyp cynamonem.\n6. Ok. 40 g białka w misce — mocne śniadanie przed treningiem.',
     ingredients: [{ name: 'Płatki owsiane', amount: '50 g', calories: 185 }, { name: 'Mleko 2%', amount: '250 ml', calories: 125 }, { name: 'Odżywka białkowa', amount: '30 g', calories: 114 }, { name: 'Banan', amount: '1/2 szt', calories: 53 }, { name: 'Masło orzechowe', amount: '1 łyżeczka', calories: 60 }],
     totalCalories: 537, servings: 1,
@@ -3196,7 +3196,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db30', name: 'Kanapki z pastą z tuńczyka i jajka', category: 'Dieta białkowa', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1509482560494-4126f8225994?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db30.webp',
     instructions: '1. Jajka ugotuj na twardo, ostudź i obierz.\n2. Tuńczyka odsącz z zalewy.\n3. Rozgnieć widelcem tuńczyka z jajkami i jogurtem greckim 0%.\n4. Dodaj posiekaną cebulkę, szczypiorek, musztardę, sól i pieprz.\n5. Nałóż pastę na kromki chleba razowego.\n6. Ułóż plasterki pomidora i ogórka — prawie 40 g białka w porcji.',
     ingredients: [{ name: 'Tuńczyk w wodzie', amount: '1 puszka', calories: 132 }, { name: 'Jajka', amount: '2 szt', calories: 154 }, { name: 'Jogurt grecki 0%', amount: '50 g', calories: 28 }, { name: 'Musztarda', amount: '1 łyżeczka', calories: 10 }, { name: 'Chleb razowy', amount: '4 kromki', calories: 322 }, { name: 'Pomidor', amount: '1 szt', calories: 22 }, { name: 'Szczypiorek', amount: 'pęczek', calories: 3 }, { name: 'Cebula dymka', amount: '1 szt', calories: 6 }, { name: 'Ogórek', amount: '1 szt', calories: 23 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 700, servings: 2,
@@ -3204,7 +3204,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db31', name: 'Burger z indyka w liściach sałaty', category: 'Dieta białkowa', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db31.webp',
     instructions: '1. Mielonego indyka wymieszaj z białkiem jaja, czosnkiem, wędzoną papryką, solą i pieprzem.\n2. Uformuj 2 płaskie kotlety — w środku zrób kciukiem płytkie wgłębienie, nie napuchną.\n3. Smaż na patelni grillowej z łyżeczką oleju po 4–5 minut z każdej strony.\n4. Liście sałaty lodowej przygotuj jako „bułki”.\n5. Ułóż na sałacie kotlet, plaster sera light, pomidora, ogórka kiszonego i łyżkę jogurtu z musztardą.\n6. Zawiń w sałatę i jedz od razu — burger bez bułki ma ok. 300 kcal.',
     ingredients: [{ name: 'Indyk mielony', amount: '300 g', calories: 450 }, { name: 'Białko jaja', amount: '1 szt', calories: 17 }, { name: 'Sałata lodowa', amount: '8 liści', calories: 12 }, { name: 'Mozzarella light', amount: '50 g', calories: 80 }, { name: 'Pomidor', amount: '1 szt', calories: 22 }, { name: 'Ogórek kiszony', amount: '1 szt', calories: 7 }, { name: 'Jogurt grecki 0%', amount: '40 g', calories: 22 }, { name: 'Olej', amount: '1 łyżeczka', calories: 44 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Musztarda', amount: '1 łyżeczka', calories: 10 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 679, servings: 2,
@@ -3212,7 +3212,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db32', name: 'Kurczak w sosie paprykowym na jogurcie', category: 'Dieta białkowa', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db32.webp',
     instructions: '1. Pierś z kurczaka pokrój w kostkę, posól i obsmaż na łyżce oleju.\n2. Dodaj cebulę i paprykę w paskach, smaż 5 minut.\n3. Wsyp słodką i ostrą paprykę, dolej pół szklanki bulionu i duś 10 minut.\n4. Zdejmij z ognia i odczekaj 2 minuty.\n5. Wmieszaj jogurt grecki 0% wymieszany z łyżeczką mąki ziemniaczanej — sos będzie kremowy i się nie zważy.\n6. Podawaj z kaszą jaglaną lub ryżem.',
     ingredients: [{ name: 'Pierś z kurczaka', amount: '500 g', calories: 550 }, { name: 'Papryka', amount: '2 szt', calories: 90 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Jogurt grecki 0%', amount: '200 g', calories: 110 }, { name: 'Mąka ziemniaczana', amount: '1 łyżeczka', calories: 17 }, { name: 'Olej', amount: '1 łyżka', calories: 88 }, { name: 'Kasza jaglana', amount: '150 g', calories: 525 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1420, servings: 3,
@@ -3220,7 +3220,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db33', name: 'Indyk z kaszą jaglaną i brokułem', category: 'Dieta białkowa', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1530554764233-e79e16c91d08?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db33.webp',
     instructions: '1. Kaszę jaglaną przepłucz gorącą wodą i ugotuj w osolonej wodzie (15 minut).\n2. Pierś z indyka pokrój na plastry, rozbij lekko, natrzyj ziołami prowansalskimi, solą i czosnkiem.\n3. Smaż na łyżeczce oleju po 3–4 minuty z każdej strony.\n4. Brokuł ugotuj na parze 4–5 minut.\n5. Ułóż na talerzach kaszę, indyka i brokuł; skrop sokiem z cytryny.\n6. Klasyczny posiłek „na masę” i „na redukcję” — ok. 45 g białka w porcji.',
     ingredients: [{ name: 'Pierś z indyka', amount: '350 g', calories: 368 }, { name: 'Kasza jaglana', amount: '100 g', calories: 350 }, { name: 'Brokuł', amount: '400 g', calories: 136 }, { name: 'Olej', amount: '1 łyżeczka', calories: 44 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 928, servings: 2,
@@ -3228,7 +3228,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db34', name: 'Zapiekanka z kurczaka i brokułów', category: 'Dieta białkowa', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db34.webp',
     instructions: '1. Brokuł podziel na różyczki i blanszuj 3 minuty.\n2. Pierś z kurczaka pokrój w kostkę i obsmaż na łyżeczce oleju z czosnkiem.\n3. Jajka roztrzep ze skyrem, solą, pieprzem i gałką muszkatołową.\n4. W naczyniu żaroodpornym ułóż brokuł i kurczaka, zalej masą jajeczną.\n5. Posyp mozzarellą light i piecz 25 minut w 190°C.\n6. Wysokobiałkowy obiad, który dobrze się odgrzewa.',
     ingredients: [{ name: 'Pierś z kurczaka', amount: '500 g', calories: 550 }, { name: 'Brokuł', amount: '500 g', calories: 170 }, { name: 'Jajka', amount: '3 szt', calories: 231 }, { name: 'Skyr naturalny', amount: '200 g', calories: 130 }, { name: 'Mozzarella light', amount: '100 g', calories: 160 }, { name: 'Olej', amount: '1 łyżeczka', calories: 44 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1300, servings: 4,
@@ -3236,7 +3236,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db35', name: 'Pasta z twarogu i wędzonego łososia', category: 'Dieta białkowa', time: '10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1509482560494-4126f8225994?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db35.webp',
     instructions: '1. Twaróg chudy rozgnieć widelcem z jogurtem naturalnym.\n2. Łososia wędzonego pokrój w drobną kostkę.\n3. Dodaj łososia, posiekany koperek, szczypiorek i odrobinę soku z cytryny.\n4. Dopraw pieprzem — sól zwykle nie jest potrzebna, łosoś jest słony.\n5. Wymieszaj na jednolitą pastę.\n6. Podawaj na pieczywie razowym albo z warzywami — ponad 20 g białka w porcji.',
     ingredients: [{ name: 'Twaróg chudy', amount: '250 g', calories: 248 }, { name: 'Łosoś wędzony', amount: '100 g', calories: 180 }, { name: 'Jogurt naturalny', amount: '50 g', calories: 30 }, { name: 'Koperek i szczypiorek', amount: 'pęczek', calories: 9 }, { name: 'Cytryna', amount: '1/4 szt', calories: 7 }, { name: 'Pieprz', amount: 'do smaku', calories: 0 }],
     totalCalories: 474, servings: 3,
@@ -3244,7 +3244,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db36', name: 'Omlet z serkiem wiejskim i szpinakiem', category: 'Dieta białkowa', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db36.webp',
     instructions: '1. Jajka i białka roztrzep ze szczyptą soli i pieprzu.\n2. Na patelni z łyżeczką oleju podsmaż szpinak, aż zwiędnie; wylej na niego jajka.\n3. Smaż na małym ogniu pod przykryciem 3–4 minuty, aż wierzch się zetnie.\n4. Na połowę omletu nałóż serek wiejski i pomidorki.\n5. Złóż omlet na pół i podgrzej jeszcze minutę.\n6. Ponad 40 g białka przy ok. 350 kcal.',
     ingredients: [{ name: 'Jajka', amount: '2 szt', calories: 154 }, { name: 'Białka jaj', amount: '3 szt', calories: 50 }, { name: 'Serek wiejski', amount: '150 g', calories: 150 }, { name: 'Szpinak świeży', amount: '60 g', calories: 14 }, { name: 'Pomidorki koktajlowe', amount: '80 g', calories: 14 }, { name: 'Olej', amount: '1 łyżeczka', calories: 44 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 426, servings: 1,
@@ -3252,7 +3252,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db37', name: 'Polędwica wołowa z warzywami z patelni', category: 'Dieta białkowa', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db37.webp',
     instructions: '1. Polędwicę wołową wyjmij z lodówki 30 minut wcześniej; pokrój w steki grubości 3 cm i osusz.\n2. Natrzyj solą i pieprzem tuż przed smażeniem.\n3. Smaż na bardzo gorącej patelni z łyżeczką oleju po 3 minuty z każdej strony (średnio wysmażone).\n4. Odłóż mięso na 5 minut, żeby soki się rozeszły.\n5. Na tej samej patelni podsmaż cukinię, paprykę i pieczarki z czosnkiem.\n6. Podawaj steki pokrojone w plastry z warzywami.',
     ingredients: [{ name: 'Polędwica wołowa', amount: '350 g', calories: 490 }, { name: 'Cukinia', amount: '1 szt', calories: 51 }, { name: 'Papryka', amount: '1 szt', calories: 45 }, { name: 'Pieczarki', amount: '200 g', calories: 44 }, { name: 'Olej', amount: '2 łyżeczki', calories: 88 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 733, servings: 2,
@@ -3260,7 +3260,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db38', name: 'Pstrąg pieczony z kaszą gryczaną i surówką', category: 'Dieta białkowa', time: '35 min',
-    thumbnail: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db38.webp',
     instructions: '1. Pstrągi oczyść, natrzyj w środku i na zewnątrz solą i pieprzem; do brzucha włóż plastry cytryny i koperek.\n2. Ułóż na blasze z papierem, skrop łyżeczką oliwy.\n3. Piecz 20–25 minut w 200°C, aż skóra się zarumieni.\n4. W tym czasie ugotuj kaszę gryczaną na sypko.\n5. Surówka: starta marchew z jabłkiem i sokiem z cytryny.\n6. Ryba z kaszą to porcja pełnowartościowego białka i kwasów omega-3.',
     ingredients: [{ name: 'Pstrąg (filety lub cały)', amount: '500 g', calories: 600 }, { name: 'Kasza gryczana', amount: '100 g', calories: 345 }, { name: 'Marchew', amount: '2 szt', calories: 82 }, { name: 'Jabłko', amount: '1 szt', calories: 78 }, { name: 'Oliwa z oliwek', amount: '1 łyżeczka', calories: 44 }, { name: 'Cytryna', amount: '1 szt', calories: 29 }, { name: 'Koperek', amount: 'pęczek', calories: 6 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1184, servings: 2,
@@ -3268,7 +3268,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db39', name: 'Krewetki z cukinią i makaronem razowym', category: 'Dieta białkowa', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db39.webp',
     instructions: '1. Makaron razowy ugotuj al dente.\n2. Na łyżeczce oliwy podsmaż czosnek i płatki chili.\n3. Dodaj krewetki i smaż po 2 minuty z każdej strony, aż zróżowieją.\n4. Wrzuć cukinię w półplasterkach i smaż 3 minuty.\n5. Dodaj makaron, sok i skórkę z cytryny oraz łyżkę wody z gotowania; wymieszaj.\n6. Posyp natką — ok. 35 g białka i dużo błonnika.',
     ingredients: [{ name: 'Krewetki surowe', amount: '300 g', calories: 270 }, { name: 'Makaron razowy', amount: '120 g', calories: 408 }, { name: 'Cukinia', amount: '1 szt', calories: 51 }, { name: 'Oliwa z oliwek', amount: '1 łyżka', calories: 88 }, { name: 'Czosnek', amount: '3 ząbki', calories: 23 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 7 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 862, servings: 2,
@@ -3276,7 +3276,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db40', name: 'Serek wiejski z warzywami i pestkami', category: 'Dieta białkowa', time: '5 min',
-    thumbnail: 'https://images.unsplash.com/photo-1509482560494-4126f8225994?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db40.webp',
     instructions: '1. Serek wiejski przełóż do miski.\n2. Rzodkiewki pokrój w plasterki, ogórka w kostkę, szczypiorek posiekaj.\n3. Dodaj warzywa do serka.\n4. Posyp pestkami dyni i słonecznika.\n5. Dopraw pieprzem i odrobiną soli.\n6. Szybka kolacja: ok. 25 g białka, mało węglowodanów.',
     ingredients: [{ name: 'Serek wiejski', amount: '200 g', calories: 200 }, { name: 'Rzodkiewki', amount: '5 szt', calories: 12 }, { name: 'Ogórek', amount: '1/2 szt', calories: 18 }, { name: 'Szczypiorek', amount: 'pęczek', calories: 3 }, { name: 'Pestki dyni', amount: '15 g', calories: 84 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 317, servings: 1,
@@ -3284,7 +3284,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'db41', name: 'Tofu marynowane z ryżem i edamame', category: 'Dieta białkowa', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/db41.webp',
     instructions: '1. Tofu odsącz, owiń ręcznikiem i przyciśnij talerzem na 10 minut, żeby pozbyć się wody.\n2. Pokrój w kostkę i zamarynuj w sosie sojowym z czosnkiem, imbirem i łyżeczką miodu.\n3. Smaż na łyżeczce oleju na dużym ogniu, aż będzie złociste ze wszystkich stron.\n4. Ugotuj ryż brązowy i groszek (lub edamame) przez 4 minuty.\n5. Ułóż w miskach ryż, tofu, groszek i ogórka w plasterkach.\n6. Posyp sezamem i szczypiorkiem — pełnowartościowe białko roślinne.',
     ingredients: [{ name: 'Tofu naturalne', amount: '360 g', calories: 432 }, { name: 'Ryż brązowy', amount: '120 g', calories: 420 }, { name: 'Groszek / edamame', amount: '150 g', calories: 120 }, { name: 'Ogórek', amount: '1/2 szt', calories: 23 }, { name: 'Sos sojowy', amount: '3 łyżki', calories: 27 }, { name: 'Miód', amount: '1 łyżeczka', calories: 21 }, { name: 'Olej', amount: '1 łyżeczka', calories: 44 }, { name: 'Sezam', amount: '1 łyżeczka', calories: 29 }, { name: 'Imbir świeży', amount: '2 cm', calories: 8 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Szczypiorek', amount: 'pęczek', calories: 5 }],
     totalCalories: 1144, servings: 2,
@@ -3300,7 +3300,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg2', name: 'Barszcz czerwony wigilijny na zakwasie', category: 'Wigilia', time: '1,5 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg2.webp',
     instructions: '1. Ugotuj wywar z włoszczyzny (marchew, pietruszka, seler, por, cebula przypieczona na palniku) i namoczonych grzybów suszonych — ok. 40 minut.\n2. Dodaj obrane i pokrojone w plastry buraki, gotuj 30 minut, aż oddadzą kolor.\n3. Przecedź wywar przez gęste sito; grzyby zostaw na farsz do uszek.\n4. Dodaj czosnek przeciśnięty przez praskę, majeranek, sól, pieprz i łyżeczkę cukru.\n5. Zdejmij z ognia i wlej zakwas buraczany — od tej chwili barszcz tylko podgrzewaj, nie zagotowuj, bo straci kolor.\n6. Dopraw kwasowość sokiem z cytryny; podawaj z uszkami z grzybami.',
     ingredients: [{ name: 'Buraki', amount: '1 kg', calories: 430 }, { name: 'Zakwas buraczany', amount: '700 ml', calories: 175 }, { name: 'Marchew', amount: '2 szt', calories: 82 }, { name: 'Pietruszka (korzeń)', amount: '1 szt', calories: 55 }, { name: 'Seler', amount: '1/4 szt', calories: 50 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Grzyby suszone', amount: '20 g', calories: 56 }, { name: 'Czosnek', amount: '3 ząbki', calories: 23 }, { name: 'Cukier', amount: '1 łyżeczka', calories: 20 }, { name: 'Por', amount: '1 szt', calories: 47 }, { name: 'Cytryna (sok)', amount: '1/2 szt', calories: 15 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 993, servings: 8,
@@ -3308,7 +3308,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg3', name: 'Zupa grzybowa wigilijna z łazankami', category: 'Wigilia', time: '1,5 godz + noc',
-    thumbnail: 'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg3.webp',
     instructions: '1. Grzyby suszone (najlepiej borowiki) opłucz i namocz na noc w 1 l zimnej wody.\n2. Ugotuj je w tej samej wodzie do miękkości (ok. 40 minut); wyjmij, pokrój w paski, wywar przecedź przez gazę — na dnie bywa piasek.\n3. Osobno ugotuj wywar z włoszczyzny, przecedź i połącz z grzybowym.\n4. Dodaj pokrojone grzyby, zagotuj, dopraw solą i pieprzem.\n5. Zabiel zupę śmietaną zahartowaną gorącym wywarem (w wersji postnej pomiń lub użyj odrobiny mąki).\n6. Podawaj z łazankami ugotowanymi osobno i posyp natką.',
     ingredients: [{ name: 'Grzyby suszone', amount: '60 g', calories: 168 }, { name: 'Marchew', amount: '2 szt', calories: 82 }, { name: 'Pietruszka (korzeń)', amount: '1 szt', calories: 55 }, { name: 'Seler', amount: '1/4 szt', calories: 50 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Śmietana 18%', amount: '150 ml', calories: 278 }, { name: 'Makaron łazanki', amount: '200 g', calories: 700 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1378, servings: 6,
@@ -3316,7 +3316,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg4', name: 'Zupa rybna wigilijna z karpia', category: 'Wigilia', time: '1 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1547592180-85f173990554?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg4.webp',
     instructions: '1. Głowy, ogony i płetwy karpia (zostają po filetowaniu) opłucz i usuń skrzela — nadają goryczy.\n2. Zalej 2 l zimnej wody, dodaj włoszczyznę, cebulę, liść laurowy i ziele; gotuj na małym ogniu 40 minut.\n3. Przecedź wywar przez sito i gazę, oddziel resztki mięsa od ości.\n4. Do klarownego wywaru dodaj marchew i pietruszkę w kostce oraz ziemniaki; gotuj 15 minut.\n5. Wrzuć pokrojony filet z karpia lub dorsza i gotuj jeszcze 5 minut.\n6. Dopraw solą, pieprzem i sokiem z cytryny; podawaj z koperkiem.',
     ingredients: [{ name: 'Karp (głowy, ogony + filet; ok. 400 g mięsa)', amount: '800 g', calories: 500 }, { name: 'Ziemniaki', amount: '300 g', calories: 231 }, { name: 'Marchew', amount: '2 szt', calories: 82 }, { name: 'Pietruszka (korzeń)', amount: '1 szt', calories: 55 }, { name: 'Seler', amount: '1/4 szt', calories: 50 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }, { name: 'Koperek', amount: 'pęczek', calories: 9 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 982, servings: 6,
@@ -3324,7 +3324,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg5', name: 'Zupa migdałowa z ryżem i rodzynkami', category: 'Wigilia', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1517673400267-0251440c45dc?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg5.webp',
     instructions: '1. Migdały sparz wrzątkiem, obierz ze skórek i zmiel lub zmiksuj z odrobiną mleka na gładką pastę.\n2. Mleko zagotuj z pastą migdałową i odrobiną cukru; gotuj na małym ogniu 10 minut, mieszając.\n3. Przecedź przez gęste sito, wyciskając — zupa ma być gładka.\n4. Ryż ugotuj osobno na sypko, rodzynki sparz i odsącz.\n5. Do zupy dodaj ryż, rodzynki i odrobinę olejku migdałowego lub skórki cytrynowej.\n6. Dawna wigilijna zupa z kresów i Wielkopolski — podawaj na ciepło lub schłodzoną.',
     ingredients: [{ name: 'Migdały', amount: '150 g', calories: 900 }, { name: 'Mleko', amount: '1,2 l', calories: 600 }, { name: 'Ryż', amount: '100 g', calories: 350 }, { name: 'Rodzynki', amount: '60 g', calories: 180 }, { name: 'Cukier', amount: '3 łyżki', calories: 144 }],
     totalCalories: 2174, servings: 6,
@@ -3348,7 +3348,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg8', name: 'Karp w szarym sosie z piernikiem', category: 'Wigilia', time: '1,5 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg8.webp',
     instructions: '1. Ugotuj wywar z włoszczyzny, cebuli, liścia laurowego i ziela; włóż dzwonka karpia i gotuj na małym ogniu 15 minut.\n2. Wyjmij ostrożnie rybę na półmisek; wywar przecedź.\n3. Na maśle zrumień łyżkę mąki na złoty kolor (zasmażka), rozprowadź wywarem.\n4. Dodaj pokruszony piernik, rodzynki, posiekane migdały i odrobinę powideł lub karmelu — sos zgęstnieje i ściemnieje.\n5. Dopraw sokiem z cytryny, solą i odrobiną cukru — ma być słodko-kwaśny.\n6. Polej rybę sosem; dawny przysmak staropolskich wigilii, dziś rzadkość.',
     ingredients: [{ name: 'Karp (ok. 700 g dzwonek)', amount: '1,2 kg', calories: 875 }, { name: 'Marchew', amount: '2 szt', calories: 82 }, { name: 'Pietruszka (korzeń)', amount: '1 szt', calories: 55 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Piernik', amount: '80 g', calories: 280 }, { name: 'Rodzynki', amount: '50 g', calories: 150 }, { name: 'Migdały', amount: '30 g', calories: 180 }, { name: 'Masło', amount: '30 g', calories: 222 }, { name: 'Mąka pszenna', amount: '1 łyżka', calories: 35 }, { name: 'Powidła śliwkowe', amount: '1 łyżka', calories: 60 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }, { name: 'Cukier', amount: 'szczypta', calories: 12 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2006, servings: 6,
@@ -3356,7 +3356,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg9', name: 'Sandacz w galarecie', category: 'Wigilia', time: '1 godz + 4 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg9.webp',
     instructions: '1. Z włoszczyzny, cebuli, przypraw i głowy ryby ugotuj wywar (30 minut); przecedź.\n2. Włóż do wywaru porcje sandacza i gotuj 10 minut na bardzo małym ogniu; wyjmij ostrożnie.\n3. Wywar sklaruj: wlej ubite białko, zagotuj, przecedź przez gazę — galareta będzie przejrzysta.\n4. Rozpuść w ciepłym wywarze namoczoną żelatynę (ok. 20 g na litr), dopraw solą i sokiem z cytryny.\n5. W półmisku ułóż rybę, plasterki marchwi, jajka, natkę i groszek; zalej tężejącym wywarem.\n6. Schłódź co najmniej 4 godziny; podawaj z cytryną lub chrzanem.',
     ingredients: [{ name: 'Sandacz (filety)', amount: '800 g', calories: 680 }, { name: 'Marchew', amount: '2 szt', calories: 82 }, { name: 'Pietruszka (korzeń)', amount: '1 szt', calories: 55 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Żelatyna', amount: '20 g', calories: 68 }, { name: 'Jajka', amount: '2 szt', calories: 154 }, { name: 'Groszek', amount: '50 g', calories: 40 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1139, servings: 6,
@@ -3364,7 +3364,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg10', name: 'Dorsz w sosie chrzanowym', category: 'Wigilia', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg10.webp',
     instructions: '1. Filety dorsza pokrój na porcje, posól, skrop cytryną i ugotuj na parze lub w wywarze warzywnym 8 minut.\n2. Na maśle zasmaż łyżkę mąki, rozprowadź szklanką wywaru i gotuj do zgęstnienia.\n3. Zdejmij z ognia, dodaj śmietanę i tarty chrzan — chrzanu nie gotuj, bo straci ostrość.\n4. Dopraw solą, pieprzem i szczyptą cukru.\n5. Polej rybę sosem.\n6. Lżejsza propozycja dla tych, którzy nie przepadają za karpiem.',
     ingredients: [{ name: 'Filet z dorsza', amount: '700 g', calories: 546 }, { name: 'Chrzan tarty', amount: '3 łyżki', calories: 32 }, { name: 'Śmietana 18%', amount: '150 ml', calories: 278 }, { name: 'Masło', amount: '20 g', calories: 148 }, { name: 'Mąka pszenna', amount: '1 łyżka', calories: 35 }, { name: 'Bulion warzywny', amount: '250 ml', calories: 13 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }, { name: 'Cukier', amount: 'szczypta', calories: 12 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1079, servings: 4,
@@ -3388,7 +3388,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg13', name: 'Śledzie w sosie żurawinowym', category: 'Wigilia', time: '20 min + 12 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1502741338009-cac2772e18bc?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg13.webp',
     instructions: '1. Matjasy wymocz w mleku przez godzinę, osusz i pokrój na kawałki.\n2. Żurawinę suszoną posiekaj, czerwoną cebulę pokrój w drobną kostkę.\n3. Sos: olej wymieszaj z sokiem z pomarańczy, łyżką miodu, odrobiną octu jabłkowego i pieprzem.\n4. Dodaj żurawinę i cebulę.\n5. Przełóż śledzie do słoika, zalej sosem i dokładnie wymieszaj.\n6. Odstaw do lodówki na noc — słodko-kwaśna wersja dla tych, którzy lubią nowe smaki.',
     ingredients: [{ name: 'Śledzie matjasy', amount: '500 g', calories: 1100 }, { name: 'Żurawina suszona', amount: '60 g', calories: 198 }, { name: 'Cebula czerwona', amount: '1 szt', calories: 40 }, { name: 'Olej rzepakowy', amount: '4 łyżki', calories: 352 }, { name: 'Sok pomarańczowy', amount: '50 ml', calories: 23 }, { name: 'Miód', amount: '1 łyżka', calories: 61 }, { name: 'Ocet jabłkowy', amount: '1 łyżka', calories: 3 }, { name: 'Mleko (do namoczenia)', amount: '250 ml', calories: 0 }, { name: 'Pieprz', amount: 'do smaku', calories: 0 }],
     totalCalories: 1777, servings: 6,
@@ -3396,7 +3396,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg14', name: 'Sałatka śledziowa z ziemniakami i jabłkiem', category: 'Wigilia', time: '40 min',
-    thumbnail: 'https://images.unsplash.com/photo-1502741338009-cac2772e18bc?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg14.webp',
     instructions: '1. Ziemniaki ugotuj w mundurkach, ostudź, obierz i pokrój w kostkę.\n2. Śledzie (wymoczone, jeśli bardzo słone) pokrój w kostkę.\n3. Jabłko, ogórki kiszone i czerwoną cebulę pokrój w drobną kostkę.\n4. Wymieszaj majonez z jogurtem, musztardą, solą i pieprzem.\n5. Połącz wszystkie składniki z sosem i posyp koperkiem.\n6. Schłódź godzinę — smaki się przegryzą.',
     ingredients: [{ name: 'Śledzie solone (filety)', amount: '400 g', calories: 640 }, { name: 'Ziemniaki', amount: '500 g', calories: 385 }, { name: 'Jabłko', amount: '1 szt', calories: 78 }, { name: 'Ogórki kiszone', amount: '3 szt', calories: 22 }, { name: 'Cebula czerwona', amount: '1 szt', calories: 40 }, { name: 'Majonez', amount: '3 łyżki', calories: 306 }, { name: 'Jogurt naturalny', amount: '100 g', calories: 60 }, { name: 'Koperek', amount: 'pęczek', calories: 9 }, { name: 'Musztarda', amount: '1 łyżeczka', calories: 10 }, { name: 'Pieprz', amount: 'do smaku', calories: 0 }],
     totalCalories: 1550, servings: 6,
@@ -3420,7 +3420,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg17', name: 'Łazanki z kapustą i grzybami', category: 'Wigilia', time: '1 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg17.webp',
     instructions: '1. Kapustę kiszoną posiekaj i gotuj w niewielkiej ilości wody 30 minut, aż zmięknie; odcedź.\n2. Grzyby suszone namocz, ugotuj i pokrój; pieczarki pokrój w plasterki.\n3. Na oleju zeszklij cebulę, dodaj pieczarki i grzyby, smaż 10 minut.\n4. Dodaj kapustę i smaż razem 10 minut, dopraw pieprzem, majerankiem i solą.\n5. Łazanki ugotuj al dente, odcedź i wymieszaj z kapustą.\n6. Podgrzej razem na patelni kilka minut — świetne też na drugi dzień świąt.',
     ingredients: [{ name: 'Makaron łazanki', amount: '400 g', calories: 1400 }, { name: 'Kapusta kiszona', amount: '600 g', calories: 78 }, { name: 'Grzyby suszone', amount: '20 g', calories: 56 }, { name: 'Pieczarki', amount: '300 g', calories: 66 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Olej', amount: '3 łyżki', calories: 264 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1944, servings: 6,
@@ -3428,7 +3428,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg18', name: 'Gołąbki wigilijne z kaszą i grzybami', category: 'Wigilia', time: '2 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg18.webp',
     instructions: '1. Główkę kapusty sparz i oddziel liście, zetnij zgrubienia.\n2. Kaszę gryczaną ugotuj na sypko; grzyby suszone namocz, ugotuj i posiekaj (wywar zachowaj).\n3. Cebulę zeszklij na oleju, połącz z kaszą i grzybami, dopraw majerankiem, solą i pieprzem.\n4. Nakładaj farsz na liście i zawijaj gołąbki.\n5. Ułóż w garnku wyłożonym liśćmi kapusty, zalej wywarem grzybowym i duś 50 minut.\n6. Podawaj z sosem grzybowym lub pomidorowym — postne gołąbki to dawny zwyczaj wigilijny.',
     ingredients: [{ name: 'Kapusta biała', amount: '1 główka', calories: 300 }, { name: 'Kasza gryczana', amount: '250 g', calories: 863 }, { name: 'Grzyby suszone', amount: '40 g', calories: 112 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Olej', amount: '3 łyżki', calories: 264 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1619, servings: 6,
@@ -3436,7 +3436,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg19', name: 'Fasola Jaś z grzybami', category: 'Wigilia', time: '1,5 godz + noc',
-    thumbnail: 'https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg19.webp',
     instructions: '1. Fasolę Jaś namocz na noc w dużej ilości wody.\n2. Ugotuj ją w świeżej wodzie do miękkości (ok. 1 godziny); posól pod koniec gotowania.\n3. Grzyby suszone namocz, ugotuj i pokrój w paski.\n4. Na oleju zeszklij dużo cebuli, dodaj grzyby i smaż 5 minut.\n5. Wymieszaj z odcedzoną fasolą, dopraw majerankiem, pieprzem i solą.\n6. Tradycyjna potrawa wigilijna wschodniej Polski — jedna z dwunastu potraw.',
     ingredients: [{ name: 'Fasola Jaś (sucha)', amount: '400 g', calories: 1320 }, { name: 'Grzyby suszone', amount: '30 g', calories: 84 }, { name: 'Cebula', amount: '3 szt', calories: 120 }, { name: 'Olej', amount: '4 łyżki', calories: 352 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1876, servings: 6,
@@ -3444,7 +3444,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg20', name: 'Grzyby marynowane w occie', category: 'Wigilia', time: '40 min + 2 tyg.',
-    thumbnail: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg20.webp',
     instructions: '1. Grzyby (podgrzybki, borowiki lub maślaki) oczyść; większe przekrój.\n2. Obgotuj je w osolonej wodzie 15 minut i odcedź.\n3. Zalewa: woda z octem (proporcja 4:1), cukier, sól, liść laurowy, ziele, gorczyca i pieprz — zagotuj.\n4. Ułóż grzyby w wyparzonych słoikach z krążkami cebuli i marchwi.\n5. Zalej gorącą zalewą, zakręć i pasteryzuj 10 minut.\n6. Odstaw na co najmniej 2 tygodnie — idealne na wigilijny stół jako przystawka.',
     ingredients: [{ name: 'Grzyby leśne', amount: '1 kg', calories: 250 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Marchew', amount: '1 szt', calories: 41 }, { name: 'Ocet 10%', amount: '200 ml', calories: 40 }, { name: 'Cukier', amount: '3 łyżki', calories: 144 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 515, servings: 10,
@@ -3452,7 +3452,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg21', name: 'Ćwikła z chrzanem', category: 'Wigilia', time: '1 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg21.webp',
     instructions: '1. Buraki ugotuj lub upiecz w skórce do miękkości; ostudź i obierz.\n2. Zetrzyj na drobnej tarce.\n3. Dodaj świeżo starty chrzan (lub ze słoika), sok z cytryny, cukier i sól.\n4. Wymieszaj dokładnie i dopraw do smaku — ma być wyraziście ostra.\n5. Przełóż do słoików i schłódź.\n6. Podawaj do ryb, pasztetu i wędlin — w lodówce wytrzyma tydzień.',
     ingredients: [{ name: 'Buraki', amount: '1 kg', calories: 430 }, { name: 'Chrzan tarty', amount: '120 g', calories: 84 }, { name: 'Cytryna', amount: '1 szt', calories: 29 }, { name: 'Cukier', amount: '2 łyżki', calories: 96 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 639, servings: 8,
@@ -3476,7 +3476,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg24', name: 'Łamańce z makiem', category: 'Wigilia', time: '1 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg24.webp',
     instructions: '1. Z mąki, wody, łyżki oleju i szczypty soli zagnieć ciasto jak na pierogi, cienko rozwałkuj.\n2. Pokrój w kwadraty i piecz na suchej blasze w 200°C 8–10 minut, aż będą kruche.\n3. Mak sparz, odcedź i zmiel; utrzyj z miodem i cukrem.\n4. Rozcieńcz masę makową przegotowaną wodą lub mlekiem — ma być półpłynna.\n5. Łamańce połam na kawałki i zalej masą makową na godzinę przed podaniem.\n6. Dawny przysmak wigilii na Kresach i Podlasiu.',
     ingredients: [{ name: 'Mąka pszenna', amount: '300 g', calories: 1035 }, { name: 'Mak niebieski', amount: '200 g', calories: 1050 }, { name: 'Miód', amount: '4 łyżki', calories: 243 }, { name: 'Cukier', amount: '2 łyżki', calories: 96 }, { name: 'Olej', amount: '1 łyżka', calories: 88 }, { name: 'Mleko', amount: '300 ml', calories: 150 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 2662, servings: 8,
@@ -3500,7 +3500,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn1', name: 'Indyk pieczony z farszem z jabłek i żurawiny', category: 'Boże Narodzenie', time: '4 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn1.webp',
     instructions: '1. Indyka (ok. 4 kg) dzień wcześniej natrzyj solą, pieprzem, majerankiem i czosnkiem; zostaw w lodówce na noc.\n2. Farsz: bułkę namoczoną w mleku wymieszaj z podsmażoną cebulą, pokrojonymi jabłkami, żurawiną suszoną, jajkiem, natką i majerankiem.\n3. Napełnij indyka farszem (luźno — farsz rośnie) i zaszyj otwór lub spnij wykałaczkami.\n4. Posmaruj skórę roztopionym masłem, ułóż w brytfannie z szklanką wody i przykryj folią.\n5. Piecz w 170°C ok. 3 godzin (45 minut na kilogram), co 30 minut polewając sosem; ostatnie 30 minut bez folii, by skóra się zarumieniła.\n6. Mięso jest gotowe, gdy sok z uda jest przejrzysty (w środku 75°C); odstaw na 20 minut przed krojeniem.',
     ingredients: [{ name: 'Indyk (cały, ok. 2,6 kg mięsa)', amount: '4 kg', calories: 4160 }, { name: 'Bułki pszenne', amount: '3 szt', calories: 546 }, { name: 'Mleko', amount: '200 ml', calories: 100 }, { name: 'Jabłka', amount: '3 szt', calories: 234 }, { name: 'Żurawina suszona', amount: '80 g', calories: 264 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Jajko', amount: '1 szt', calories: 77 }, { name: 'Masło', amount: '80 g', calories: 592 }, { name: 'Czosnek', amount: '4 ząbki', calories: 30 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 6088, servings: 10,
@@ -3516,7 +3516,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn3', name: 'Szynka pieczona w miodzie i musztardzie', category: 'Boże Narodzenie', time: '2,5 godz + noc',
-    thumbnail: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn3.webp',
     instructions: '1. Surową szynkę wieprzową zamarynuj na noc w soli, pieprzu, czosnku, majeranku i zielu angielskim.\n2. Natnij tłuszcz na szynce w kratkę i obwiąż mięso nicią, by zachowało kształt.\n3. Piecz w 160°C pod folią, licząc ok. 60 minut na kilogram; podlewaj wodą.\n4. Glazura: miód wymieszaj z musztardą francuską i odrobiną sosu sojowego.\n5. Na 20 minut przed końcem zdejmij folię, posmaruj szynkę glazurą i piecz w 200°C, aż się skarmelizuje.\n6. Wystudzoną kroj w cienkie plastry — domowa wędlina na świąteczne śniadanie.',
     ingredients: [{ name: 'Szynka wieprzowa surowa', amount: '2 kg', calories: 2800 }, { name: 'Miód', amount: '4 łyżki', calories: 243 }, { name: 'Musztarda francuska', amount: '3 łyżki', calories: 45 }, { name: 'Sos sojowy', amount: '1 łyżka', calories: 9 }, { name: 'Czosnek', amount: '5 ząbków', calories: 38 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 3135, servings: 10,
@@ -3524,7 +3524,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn4', name: 'Rolada z indyka z żurawiną i szpinakiem', category: 'Boże Narodzenie', time: '1,5 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1530554764233-e79e16c91d08?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn4.webp',
     instructions: '1. Pierś z indyka rozetnij motylkowo na duży płat i rozbij przez folię na grubość 1 cm.\n2. Posól, popieprz i posmaruj musztardą.\n3. Rozłóż szpinak podduszony z czosnkiem, pokruszoną fetę i żurawinę suszoną.\n4. Zwiń ciasno w roladę i obwiąż nicią.\n5. Obsmaż na oleju ze wszystkich stron, przełóż do naczynia, podlej bulionem i piecz 50 minut w 180°C.\n6. Odstaw na 10 minut i pokrój w plastry — efektowne danie na świąteczny obiad, lżejsze od pieczeni wieprzowej.',
     ingredients: [{ name: 'Pierś z indyka', amount: '1 kg', calories: 1050 }, { name: 'Szpinak', amount: '300 g', calories: 69 }, { name: 'Feta', amount: '100 g', calories: 265 }, { name: 'Żurawina suszona', amount: '50 g', calories: 165 }, { name: 'Musztarda', amount: '1 łyżka', calories: 15 }, { name: 'Olej', amount: '2 łyżki', calories: 176 }, { name: 'Bulion', amount: '200 ml', calories: 10 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Przyprawy (sól, pieprz, zioła)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1765, servings: 6,
@@ -3564,7 +3564,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn9', name: 'Sernik wiedeński', category: 'Boże Narodzenie', time: '1,5 godz + noc',
-    thumbnail: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn9.webp',
     instructions: '1. Twaróg (tłusty, trzykrotnie zmielony) i wszystkie składniki mają mieć temperaturę pokojową.\n2. Masło utrzyj z cukrem na puszystą masę, dodawaj po jednym żółtku.\n3. Stopniowo dodawaj twaróg, budyń w proszku i skórkę z cytryny, miksując na niskich obrotach.\n4. Białka ubij na sztywno i delikatnie wmieszaj szpatułką.\n5. Wylej do formy 24 cm wyłożonej papierem (bez spodu — to cecha sernika wiedeńskiego) i piecz 60 minut w 160°C.\n6. Studź w uchylonym piekarniku, a po ostudzeniu polej polewą czekoladową; schłódź przez noc.',
     ingredients: [{ name: 'Twaróg tłusty', amount: '1 kg', calories: 1750 }, { name: 'Masło', amount: '150 g', calories: 1110 }, { name: 'Cukier', amount: '250 g', calories: 1000 }, { name: 'Jajka', amount: '6 szt', calories: 462 }, { name: 'Budyń waniliowy (proszek)', amount: '40 g', calories: 140 }, { name: 'Czekolada gorzka', amount: '100 g', calories: 580 }, { name: 'Cytryna (skórka)', amount: '1 szt', calories: 3 }],
     totalCalories: 5045, servings: 14,
@@ -3572,7 +3572,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn10', name: 'Piernik dojrzewający', category: 'Boże Narodzenie', time: '1 godz + 3 tyg.',
-    thumbnail: 'https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn10.webp',
     instructions: '1. Ciasto robi się 3–4 tygodnie przed świętami. Miód, cukier i masło podgrzej do rozpuszczenia, ostudź.\n2. Mąkę wymieszaj z przyprawą do piernika, kakao i sodą; dodaj miód z masłem i jajka.\n3. Wyrób gładkie ciasto, przełóż do miski, przykryj ściereczką i odstaw w chłodne miejsce na 2–3 tygodnie.\n4. Po tym czasie podziel ciasto na 3 części, rozwałkuj i upiecz blaty (15 minut w 180°C).\n5. Przełóż blaty powidłami śliwkowymi, obciąż deską na 2–3 dni.\n6. Polej czekoladą — piernik będzie miękki, wilgotny i aromatyczny jak u babci.',
     ingredients: [{ name: 'Mąka pszenna', amount: '1 kg', calories: 3450 }, { name: 'Miód', amount: '500 g', calories: 1520 }, { name: 'Cukier', amount: '250 g', calories: 1000 }, { name: 'Masło', amount: '200 g', calories: 1480 }, { name: 'Jajka', amount: '3 szt', calories: 231 }, { name: 'Kakao', amount: '2 łyżki', calories: 46 }, { name: 'Powidła śliwkowe', amount: '400 g', calories: 800 }, { name: 'Czekolada gorzka', amount: '150 g', calories: 870 }],
     totalCalories: 9397, servings: 32,
@@ -3580,7 +3580,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn11', name: 'Keks bakaliowy', category: 'Boże Narodzenie', time: '1,5 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1568571780765-9276ac8b75a2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn11.webp',
     instructions: '1. Bakalie (rodzynki, żurawinę, morele, skórkę pomarańczową, orzechy) posiekaj i obtocz w łyżce mąki — nie opadną na dno.\n2. Masło utrzyj z cukrem na puszystą masę, dodawaj po jednym jajku.\n3. Wsyp mąkę z proszkiem do pieczenia i wymieszaj krótko.\n4. Dodaj bakalie i delikatnie wmieszaj.\n5. Przełóż do keksówki wyłożonej papierem i piecz ok. 60 minut w 170°C (do suchego patyczka).\n6. Owinięty w folię dojrzewa i jest coraz lepszy przez kilka dni.',
     ingredients: [{ name: 'Mąka pszenna', amount: '300 g', calories: 1035 }, { name: 'Masło', amount: '200 g', calories: 1480 }, { name: 'Cukier', amount: '180 g', calories: 720 }, { name: 'Jajka', amount: '4 szt', calories: 308 }, { name: 'Rodzynki', amount: '100 g', calories: 300 }, { name: 'Żurawina suszona', amount: '80 g', calories: 264 }, { name: 'Morele suszone', amount: '80 g', calories: 192 }, { name: 'Orzechy włoskie', amount: '80 g', calories: 520 }, { name: 'Skórka pomarańczowa', amount: '50 g', calories: 150 }],
     totalCalories: 4969, servings: 12,
@@ -3588,7 +3588,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn12', name: 'Makowiec japoński (bez ciasta)', category: 'Boże Narodzenie', time: '1 godz 20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn12.webp',
     instructions: '1. Mak sparz, odcedź i zmiel dwukrotnie (lub użyj gotowej masy makowej).\n2. Białka ubij ze szczyptą soli na sztywno, pod koniec dodając cukier.\n3. Żółtka utrzyj z miękkim masłem.\n4. Do maku dodaj żółtka z masłem, bakalie, skórkę pomarańczową i bułkę tartą; na końcu delikatnie wmieszaj pianę.\n5. Przełóż do formy wyłożonej papierem i piecz 50 minut w 170°C.\n6. Polej lukrem lub czekoladą — wilgotny makowiec bez wałkowania ciasta drożdżowego.',
     ingredients: [{ name: 'Mak niebieski', amount: '500 g', calories: 2625 }, { name: 'Jajka', amount: '6 szt', calories: 462 }, { name: 'Cukier', amount: '200 g', calories: 800 }, { name: 'Masło', amount: '150 g', calories: 1110 }, { name: 'Bułka tarta', amount: '3 łyżki', calories: 114 }, { name: 'Rodzynki i orzechy', amount: '150 g', calories: 975 }, { name: 'Skórka pomarańczowa', amount: '50 g', calories: 150 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 6236, servings: 16,
@@ -3596,7 +3596,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn13', name: 'Tort orzechowy z kremem kawowym', category: 'Boże Narodzenie', time: '2 godz + chłodzenie',
-    thumbnail: 'https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn13.webp',
     instructions: '1. Biszkopt: białka ubij na sztywno z cukrem, dodawaj żółtka, a na koniec wmieszaj mąkę z mielonymi orzechami.\n2. Piecz w formie 24 cm 35 minut w 170°C; ostudź i przekrój na 3 blaty.\n3. Krem: miękkie masło utrzyj z cukrem pudrem, dodawaj po łyżce mocnej, zimnej kawy i mielone orzechy.\n4. Blaty nasącz lekko kawą, przełóż kremem.\n5. Boki i wierzch posmaruj kremem i obsyp posiekanymi orzechami.\n6. Schłódź kilka godzin — klasyczny tort na świąteczny stół.',
     ingredients: [{ name: 'Orzechy włoskie', amount: '250 g', calories: 1625 }, { name: 'Jajka', amount: '6 szt', calories: 462 }, { name: 'Cukier', amount: '200 g', calories: 800 }, { name: 'Mąka pszenna', amount: '80 g', calories: 276 }, { name: 'Masło', amount: '250 g', calories: 1850 }, { name: 'Cukier puder', amount: '150 g', calories: 600 }],
     totalCalories: 5613, servings: 14,
@@ -3604,7 +3604,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn14', name: 'Strucla z jabłkami i bakaliami', category: 'Boże Narodzenie', time: '1 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1568571780765-9276ac8b75a2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn14.webp',
     instructions: '1. Jabłka obierz, zetrzyj na grubej tarce i odciśnij sok.\n2. Wymieszaj z rodzynkami, posiekanymi orzechami, cynamonem i odrobiną cukru.\n3. Rozłóż ciasto francuskie, rozsmaruj farsz, zostawiając wolne brzegi.\n4. Zwiń ciasto w rulon, zlepiając końce, i ułóż na blasze łączeniem do dołu.\n5. Posmaruj roztrzepanym jajkiem, natnij ukośnie wierzch i piecz 35 minut w 200°C.\n6. Posyp cukrem pudrem i podawaj na ciepło z lodami lub bitą śmietaną.',
     ingredients: [{ name: 'Ciasto francuskie', amount: '2 opakowania', calories: 2090 }, { name: 'Jabłka', amount: '5 szt', calories: 390 }, { name: 'Rodzynki', amount: '80 g', calories: 240 }, { name: 'Orzechy włoskie', amount: '60 g', calories: 390 }, { name: 'Cukier', amount: '2 łyżki', calories: 96 }, { name: 'Jajko', amount: '1 szt', calories: 77 }],
     totalCalories: 3283, servings: 10,
@@ -3612,7 +3612,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn15', name: 'Kruche pierniczki miodowe do dekorowania', category: 'Boże Narodzenie', time: '1 godz + noc',
-    thumbnail: 'https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn15.webp',
     instructions: '1. Miód podgrzej z masłem do rozpuszczenia, lekko przestudź.\n2. Mąkę wymieszaj z przyprawą do piernika, kakao i sodą.\n3. Połącz z miodem, jajkiem i cukrem pudrem, wyrób gładkie ciasto; zawiń w folię i schłódź przez noc.\n4. Rozwałkuj na grubość 4 mm i wykrawaj gwiazdki, choinki i serca.\n5. Piecz 8–10 minut w 180°C — po wyjęciu są miękkie, twardnieją przy stygnięciu.\n6. Udekoruj lukrem z białka i cukru pudru; w puszce wytrzymają do świąt i dłużej.',
     ingredients: [{ name: 'Mąka pszenna', amount: '500 g', calories: 1725 }, { name: 'Miód', amount: '200 g', calories: 608 }, { name: 'Masło', amount: '100 g', calories: 740 }, { name: 'Cukier puder', amount: '150 g', calories: 600 }, { name: 'Jajko', amount: '1 szt', calories: 77 }, { name: 'Kakao', amount: '1 łyżka', calories: 23 }, { name: 'Białko na lukier', amount: '1 szt', calories: 17 }],
     totalCalories: 3790, servings: 20,
@@ -3620,7 +3620,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn16', name: 'Grzaniec bezalkoholowy z soku jabłkowego', category: 'Boże Narodzenie', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn16.webp',
     instructions: '1. Do garnka wlej sok jabłkowy (najlepiej tłoczony, mętny).\n2. Dodaj laskę cynamonu, goździki, gwiazdkę anyżu i plasterki świeżego imbiru.\n3. Wrzuć plastry pomarańczy i cytryny.\n4. Podgrzewaj na małym ogniu 15 minut, nie dopuszczając do wrzenia.\n5. Dosłódź miodem do smaku.\n6. Podawaj gorący w kubkach — rozgrzewa po kolędowaniu, odpowiedni dla dzieci i kierowców.',
     ingredients: [{ name: 'Sok jabłkowy tłoczony', amount: '1,5 l', calories: 675 }, { name: 'Pomarańcza', amount: '1 szt', calories: 94 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }, { name: 'Imbir świeży', amount: '3 cm', calories: 12 }, { name: 'Miód', amount: '2 łyżki', calories: 122 }],
     totalCalories: 918, servings: 6,
@@ -3630,7 +3630,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   // ── NOWE PRZEPISY (partia: wigilia-2.mjs) — z makro liczonym ze składników ──
   {
     id: 'wg27', name: 'Sos grzybowy z suszonych grzybów', category: 'Wigilia', time: '40 min + noc',
-    thumbnail: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg27.webp',
     instructions: '1. Grzyby suszone (najlepiej borowiki) opłucz i namocz na noc w 500 ml zimnej wody.\n2. Ugotuj je w tej samej wodzie pod przykryciem ok. 30 minut, aż zmiękną; wyjmij, pokrój w drobne paski, wywar przecedź przez gazę — na dnie zostaje piasek.\n3. Cebulę posiekaj drobno i zeszklij na maśle; dodaj grzyby i smaż 3–4 minuty.\n4. Oprósz mąką, wymieszaj i stopniowo wlewaj gorący wywar grzybowy, cały czas mieszając, żeby nie było grudek.\n5. Gotuj na małym ogniu 8–10 minut, aż sos zgęstnieje; dopraw solą, pieprzem i szczyptą majeranku.\n6. Na koniec dodaj śmietanę zahartowaną łyżką gorącego sosu (w wersji postnej pomiń śmietanę i zagęść odrobinę mocniej).\n7. Podawaj do pierogów, uszek, kaszy gryczanej, placków ziemniaczanych albo ziemniaków z koperkiem.',
     ingredients: [{ name: 'Grzyby suszone', amount: '40 g', calories: 112 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Masło', amount: '30 g', calories: 222 }, { name: 'Mąka pszenna', amount: '2 łyżki', calories: 69 }, { name: 'Śmietana 18%', amount: '150 ml', calories: 278 }, { name: 'Woda z namoczenia grzybów', amount: '500 ml', calories: 0 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 721, servings: 6,
@@ -3638,7 +3638,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg28', name: 'Placki ziemniaczane z sosem grzybowym', category: 'Wigilia', time: '50 min',
-    thumbnail: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg28.webp',
     instructions: '1. Ziemniaki obierz i zetrzyj na drobnych oczkach razem z cebulą; odciśnij nadmiar soku na sicie, a skrobię z dna miski dodaj z powrotem.\n2. Wbij jajko, dodaj mąkę, sól i pieprz; wymieszaj na gęstą masę.\n3. Rozgrzej olej na patelni i nakładaj łyżką niewielkie placki, spłaszczając je.\n4. Smaż na średnim ogniu po 3–4 minuty z każdej strony, aż będą złote i chrupiące; odsącz na ręczniku.\n5. W tym czasie podgrzej sos grzybowy z suszonych grzybów (osobny przepis).\n6. Podawaj placki polane gorącym sosem i posypane natką albo koperkiem.',
     ingredients: [{ name: 'Ziemniaki', amount: '1 kg', calories: 770 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Jajko', amount: '1 szt', calories: 77 }, { name: 'Mąka pszenna', amount: '3 łyżki', calories: 104 }, { name: 'Olej rzepakowy', amount: '80 ml', calories: 704 }, { name: 'Grzyby suszone (do sosu)', amount: '30 g', calories: 84 }, { name: 'Śmietana 18% (do sosu)', amount: '100 ml', calories: 185 }, { name: 'Masło (do sosu)', amount: '20 g', calories: 148 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2117, servings: 4,
@@ -3646,7 +3646,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg29', name: 'Grzyby w panierce', category: 'Wigilia', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg29.webp',
     instructions: '1. Użyj dużych kapeluszy grzybów: kani, podgrzybków albo pieczarek portobello; oczyść je na sucho pędzelkiem i odetnij trzonki.\n2. Kapelusze posól i popieprz z obu stron.\n3. Przygotuj trzy talerze: z mąką, z jajkami roztrzepanymi z odrobiną mleka i z bułką tartą.\n4. Obtaczaj grzyby kolejno w mące, jajku i bułce tartej, dociskając panierkę.\n5. Smaż na rozgrzanym oleju po 3–4 minuty z każdej strony, aż panierka będzie złota.\n6. Odsącz na ręczniku i podawaj od razu z cytryną — smakują jak „kotlet” z grzyba, świetna postna alternatywa dla ryby.',
     ingredients: [{ name: 'Duże kapelusze grzybów', amount: '600 g', calories: 150 }, { name: 'Jajka', amount: '2 szt', calories: 154 }, { name: 'Mąka pszenna', amount: '40 g', calories: 138 }, { name: 'Bułka tarta', amount: '80 g', calories: 304 }, { name: 'Olej rzepakowy', amount: '80 ml', calories: 704 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }, { name: 'Mleko', amount: 'odrobina (30 ml)', calories: 15 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1480, servings: 4,
@@ -3654,7 +3654,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg30', name: 'Sałatka z kiszonej kapusty z grzybami', category: 'Wigilia', time: '15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg30.webp',
     instructions: '1. Kapustę kiszoną odciśnij (jeśli jest bardzo kwaśna, przepłucz krótko zimną wodą) i posiekaj nożem.\n2. Grzyby marynowane odsącz i pokrój w paski.\n3. Cebulę pokrój w drobną kostkę, marchew zetrzyj na tarce, jabłko pokrój w cienkie słupki.\n4. Wymieszaj wszystko w misce.\n5. Dopraw olejem lnianym albo rzepakowym, szczyptą cukru, pieprzem i kminkiem.\n6. Odstaw na 30 minut do lodówki, żeby smaki się połączyły — orzeźwiający dodatek do smażonej ryby.',
     ingredients: [{ name: 'Kapusta kiszona', amount: '500 g', calories: 65 }, { name: 'Grzyby marynowane', amount: '200 g', calories: 50 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Marchew', amount: '1 szt', calories: 41 }, { name: 'Jabłko', amount: '1 szt', calories: 78 }, { name: 'Olej', amount: '3 łyżki', calories: 264 }, { name: 'Cukier', amount: '1 łyżeczka', calories: 20 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 558, servings: 6,
@@ -3662,7 +3662,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg31', name: 'Bigos wigilijny z grzybami', category: 'Wigilia', time: '2 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg31.webp',
     instructions: '1. Grzyby suszone namocz na kilka godzin, ugotuj w tej samej wodzie do miękkości i pokrój; wywar zachowaj.\n2. Kapustę kiszoną posiekaj, zalej wodą tak, by była przykryta, i gotuj 30 minut.\n3. Białą kapustę poszatkuj drobno i dodaj do kiszonej razem z wywarem grzybowym; gotuj kolejne 30 minut.\n4. Cebulę zeszklij na oleju, dodaj grzyby i krótko podsmaż; przełóż do kapusty razem z pokrojonymi suszonymi śliwkami.\n5. Dodaj liść laurowy, ziele angielskie i koncentrat pomidorowy; duś na małym ogniu ok. 40 minut, często mieszając.\n6. Dopraw solą, pieprzem i szczyptą cukru — postny bigos bez mięsa, jak najbardziej wigilijny. Najlepszy odgrzany następnego dnia.',
     ingredients: [{ name: 'Kapusta kiszona', amount: '1 kg', calories: 130 }, { name: 'Kapusta biała', amount: '500 g', calories: 125 }, { name: 'Grzyby suszone', amount: '50 g', calories: 140 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Śliwki suszone', amount: '100 g', calories: 240 }, { name: 'Olej', amount: '3 łyżki', calories: 264 }, { name: 'Koncentrat pomidorowy', amount: '2 łyżki', calories: 32 }, { name: 'Cukier', amount: 'szczypta', calories: 12 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1023, servings: 8,
@@ -3670,7 +3670,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg32', name: 'Żur wigilijny z grzybami', category: 'Wigilia', time: '1 godz + noc',
-    thumbnail: 'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg32.webp',
     instructions: '1. Grzyby suszone namocz na noc, następnie ugotuj w tej samej wodzie (ok. 30 minut); wyjmij i pokrój.\n2. Ugotuj wywar z włoszczyzny i cebuli (30 minut), przecedź i połącz z wywarem grzybowym.\n3. Dodaj pokrojone w kostkę ziemniaki i gotuj 15 minut.\n4. Wlej zakwas żytni, cały czas mieszając, i zagotuj; dodaj grzyby, przeciśnięty czosnek i majeranek.\n5. Dopraw solą i pieprzem; postny żur — bez kiełbasy i jajka, tradycyjny na Kujawach i Kurpiach.\n6. Podawaj gorący, posypany majerankiem, z pajdą chleba.',
     ingredients: [{ name: 'Zakwas żytni', amount: '500 ml', calories: 160 }, { name: 'Grzyby suszone', amount: '30 g', calories: 84 }, { name: 'Ziemniaki', amount: '400 g', calories: 308 }, { name: 'Marchew', amount: '1 szt', calories: 41 }, { name: 'Pietruszka (korzeń)', amount: '1 szt', calories: 55 }, { name: 'Seler', amount: '1/4 szt', calories: 50 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Czosnek', amount: '3 ząbki', calories: 23 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 761, servings: 6,
@@ -3678,7 +3678,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg33', name: 'Siemieniotka śląska', category: 'Wigilia', time: '1,5 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg33.webp',
     instructions: '1. Siemię lniane (niemielone) opłucz, zalej 1,5 l wody i gotuj na małym ogniu ok. 1 godziny, aż ziarna popękają.\n2. Przetrzyj ugotowane siemię przez gęste sito albo zmiksuj i przecedź — zupa ma być gładka i lekko kleista.\n3. Na oleju zeszklij drobno pokrojoną cebulę.\n4. Dodaj cebulę do zupy, zagotuj i dopraw solą, pieprzem i odrobiną cukru.\n5. Opcjonalnie zabiel śmietaną albo mlekiem (w wersji postnej pomiń).\n6. Podawaj z kaszą jaglaną, ziemniakami albo grzankami — dawna wigilijna zupa Górnego Śląska.',
     ingredients: [{ name: 'Siemię lniane', amount: '250 g', calories: 1325 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Olej', amount: '2 łyżki', calories: 176 }, { name: 'Kasza jaglana (do podania)', amount: '120 g', calories: 420 }, { name: 'Cukier', amount: '1 łyżeczka', calories: 20 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2021, servings: 6,
@@ -3686,7 +3686,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg34', name: 'Zupa z suszonych śliwek z kluseczkami', category: 'Wigilia', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg34.webp',
     instructions: '1. Śliwki suszone (i opcjonalnie suszone gruszki) opłucz, zalej 1,5 l wody i gotuj 20 minut z laską cynamonu i 2 goździkami.\n2. Dodaj cukier i skórkę z cytryny; gotuj jeszcze 5 minut.\n3. Mąkę ziemniaczaną rozmieszaj w szklance zimnej wody i wlej do zupy, mieszając — lekko zgęstnieje.\n4. Kluseczki: z mąki, jajka i odrobiny wody zagnieć gęste ciasto, rwij małe kawałki do osolonego wrzątku i gotuj do wypłynięcia.\n5. Przełóż kluseczki do zupy albo podawaj osobno w talerzu.\n6. Słodko-kwaśna zupa owocowa, tradycyjna na wigilii w Wielkopolsce i na Kujawach; dobra na ciepło i na zimno.',
     ingredients: [{ name: 'Śliwki suszone', amount: '250 g', calories: 600 }, { name: 'Cukier', amount: '3 łyżki', calories: 144 }, { name: 'Mąka ziemniaczana', amount: '2 łyżki', calories: 68 }, { name: 'Mąka pszenna (kluseczki)', amount: '120 g', calories: 414 }, { name: 'Jajko (kluseczki)', amount: '1 szt', calories: 77 }, { name: 'Cytryna (skórka)', amount: '1/2 szt', calories: 15 }, { name: 'Cynamon, goździki', amount: 'do smaku', calories: 0 }],
     totalCalories: 1318, servings: 6,
@@ -3694,7 +3694,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg35', name: 'Kulebiak z kapustą i grzybami', category: 'Wigilia', time: '2 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg35.webp',
     instructions: '1. Ciasto drożdżowe: drożdże rozpuść w ciepłym mleku z łyżeczką cukru; dodaj mąkę, jajka, roztopione masło i sól, wyrób gładkie ciasto i odstaw na godzinę do wyrośnięcia.\n2. Farsz: kapustę kiszoną ugotuj do miękkości (30 minut), odciśnij i posiekaj.\n3. Namoczone i ugotowane grzyby suszone pokrój; cebulę zeszklij na oleju, dodaj grzyby i kapustę, duś 10 minut; dopraw solą i pieprzem, ostudź.\n4. Wyrośnięte ciasto rozwałkuj na prostokąt grubości 1 cm, nałóż farsz wzdłuż środka i zawiń brzegi, sklejając dokładnie.\n5. Przełóż na blachę złączeniem do dołu, odstaw na 20 minut, posmaruj roztrzepanym jajkiem i ponakłuwaj widelcem.\n6. Piecz ok. 40 minut w 180°C na złoty kolor.\n7. Podawaj w plastrach do barszczu czerwonego albo z sosem grzybowym.',
     ingredients: [{ name: 'Mąka pszenna', amount: '500 g', calories: 1725 }, { name: 'Drożdże świeże', amount: '25 g', calories: 25 }, { name: 'Mleko', amount: '200 ml', calories: 100 }, { name: 'Jajka', amount: '3 szt', calories: 231 }, { name: 'Masło', amount: '60 g', calories: 444 }, { name: 'Kapusta kiszona', amount: '700 g', calories: 91 }, { name: 'Grzyby suszone', amount: '40 g', calories: 112 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Olej', amount: '2 łyżki', calories: 176 }, { name: 'Cukier', amount: '1 łyżeczka', calories: 20 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 3004, servings: 10,
@@ -3702,7 +3702,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg36', name: 'Paszteciki z kapustą i grzybami do barszczu', category: 'Wigilia', time: '1 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg36.webp',
     instructions: '1. Kapustę kiszoną ugotuj do miękkości, odciśnij dokładnie i posiekaj drobno.\n2. Grzyby suszone namocz, ugotuj i posiekaj; cebulę zeszklij na oleju, dodaj grzyby i kapustę, duś 10 minut i dopraw solą oraz pieprzem; ostudź.\n3. Ciasto francuskie rozwiń i pokrój wzdłuż na 3 pasy.\n4. Na każdy pas nałóż wałek farszu, zawiń ciasto i sklej brzegi; pokrój ukośnie na kawałki szerokości 4 cm.\n5. Ułóż na blasze z papierem złączeniem do dołu, posmaruj roztrzepanym jajkiem i posyp kminkiem albo sezamem.\n6. Piecz 20–25 minut w 200°C, aż będą złote i wyrośnięte.\n7. Podawaj ciepłe do czerwonego barszczu — szybsza alternatywa uszek.',
     ingredients: [{ name: 'Ciasto francuskie', amount: '2 opak. (550 g)', calories: 2090 }, { name: 'Kapusta kiszona', amount: '400 g', calories: 52 }, { name: 'Grzyby suszone', amount: '25 g', calories: 70 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Olej', amount: '2 łyżki', calories: 176 }, { name: 'Jajko (do posmarowania)', amount: '1 szt', calories: 77 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2505, servings: 8,
@@ -3710,7 +3710,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg37', name: 'Pierogi z kaszą gryczaną i grzybami', category: 'Wigilia', time: '1,5 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1604152135912-04a022e23696?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg37.webp',
     instructions: '1. Kaszę gryczaną ugotuj na sypko (ok. 15 minut) i ostudź.\n2. Grzyby suszone namocz, ugotuj i posiekaj drobno; cebulę zeszklij na maśle.\n3. Połącz kaszę, grzyby i połowę cebuli; dopraw solą, pieprzem i majerankiem — farsz ma być wyrazisty.\n4. Ciasto: z mąki, ciepłej wody, oleju i soli zagnieć elastyczne ciasto; odstaw pod miską na 20 minut.\n5. Rozwałkuj cienko, wykrawaj krążki, nakładaj farsz i dokładnie sklejaj brzegi.\n6. Gotuj partiami w osolonym wrzątku 2–3 minuty od wypłynięcia.\n7. Podawaj z resztą zeszklonej cebuli albo z sosem grzybowym z suszonych grzybów.',
     ingredients: [{ name: 'Mąka pszenna', amount: '500 g', calories: 1725 }, { name: 'Kasza gryczana', amount: '200 g', calories: 690 }, { name: 'Grzyby suszone', amount: '30 g', calories: 84 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Masło', amount: '50 g', calories: 370 }, { name: 'Olej', amount: '2 łyżki', calories: 176 }, { name: 'Ciepła woda', amount: '250 ml', calories: 0 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 3125, servings: 6,
@@ -3718,7 +3718,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg38', name: 'Pierogi z suszonymi śliwkami', category: 'Wigilia', time: '1 godz 15 min',
-    thumbnail: 'https://images.unsplash.com/photo-1604152135912-04a022e23696?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg38.webp',
     instructions: '1. Śliwki suszone zalej gorącą wodą na 30 minut, odsącz i pokrój na pół (jeśli są z pestkami — usuń je).\n2. Ciasto: z mąki, ciepłej wody, jajka i szczypty soli zagnieć gładkie, elastyczne ciasto; odstaw na 20 minut.\n3. Rozwałkuj cienko i wykrawaj krążki szklanką.\n4. Na każdy krążek połóż kawałek śliwki z odrobiną cukru wymieszanego z cynamonem i dokładnie sklej brzegi.\n5. Gotuj w osolonym wrzątku z łyżeczką cukru 2–3 minuty od wypłynięcia.\n6. Podawaj polane roztopionym masłem z cukrem albo z kwaśną śmietaną — słodkie pierogi na deser wigilijny.',
     ingredients: [{ name: 'Mąka pszenna', amount: '400 g', calories: 1380 }, { name: 'Śliwki suszone', amount: '250 g', calories: 600 }, { name: 'Jajko', amount: '1 szt', calories: 77 }, { name: 'Cukier', amount: '3 łyżki', calories: 144 }, { name: 'Masło (do polania)', amount: '50 g', calories: 370 }, { name: 'Ciepła woda', amount: '200 ml', calories: 0 }, { name: 'Cynamon', amount: 'szczypta', calories: 0 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 2571, servings: 6,
@@ -3726,7 +3726,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg39', name: 'Szczupak faszerowany po żydowsku', category: 'Wigilia', time: '2 godz + 4 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg39.webp',
     instructions: '1. Szczupaka oczyść, zdejmij ostrożnie skórę w całości (albo pokrój rybę w dzwonka i wyjmij mięso, zostawiając skórę na krawędziach).\n2. Mięso oddziel od ości i zmiel razem z cebulą i namoczoną bułką.\n3. Do masy dodaj jajka, sól, pieprz i szczyptę cukru; wyrób gładki farsz — powinien trzymać kształt.\n4. Napełnij farszem skórę (albo dzwonka) i ułóż w szerokim garnku na plastrach marchwi, cebuli i buraka.\n5. Zalej wywarem z głowy i ości ugotowanym z włoszczyzną, przykryj i gotuj na bardzo małym ogniu ok. 1,5 godziny.\n6. Wyjmij rybę na półmisek, ozdób marchewką, polej wywarem i schłódź — wywar zetnie się w galaretę.\n7. Podawaj na zimno z ćwikłą albo chrzanem.',
     ingredients: [{ name: 'Szczupak (ok. 900 g mięsa)', amount: '1,8 kg', calories: 765 }, { name: 'Cebula', amount: '3 szt', calories: 120 }, { name: 'Bułka (namoczona)', amount: '1 szt', calories: 168 }, { name: 'Jajka', amount: '2 szt', calories: 154 }, { name: 'Marchew', amount: '3 szt', calories: 123 }, { name: 'Pietruszka (korzeń)', amount: '1 szt', calories: 55 }, { name: 'Burak', amount: '1 szt', calories: 65 }, { name: 'Cukier', amount: '1 łyżeczka', calories: 20 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1470, servings: 8,
@@ -3734,7 +3734,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg40', name: 'Ryba po polsku z sosem jajecznym', category: 'Wigilia', time: '35 min',
-    thumbnail: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg40.webp',
     instructions: '1. Jajka ugotuj na twardo (10 minut), ostudź i posiekaj drobno.\n2. Filety sandacza albo dorsza pokrój na porcje i ugotuj w wywarze warzywnym z liściem laurowym ok. 8 minut na małym ogniu.\n3. Masło roztop w rondelku aż zacznie lekko brązowieć i pachnieć orzechowo.\n4. Zdejmij z ognia, dodaj posiekane jajka, dużo koperku, sok z cytryny, sól i pieprz.\n5. Rybę wyjmij ostrożnie na talerze i polej gorącym masłem z jajkiem.\n6. Podawaj z ziemniakami — klasyka „po polsku”, delikatna i szybka.',
     ingredients: [{ name: 'Filet z sandacza lub dorsza', amount: '700 g', calories: 595 }, { name: 'Jajka', amount: '3 szt', calories: 231 }, { name: 'Masło', amount: '80 g', calories: 592 }, { name: 'Koperek', amount: 'pęczek', calories: 9 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }, { name: 'Bulion warzywny (do gotowania ryby)', amount: '1 l', calories: 0 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1442, servings: 4,
@@ -3742,7 +3742,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg41', name: 'Łosoś pieczony z koperkiem i cytryną', category: 'Wigilia', time: '30 min',
-    thumbnail: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg41.webp',
     instructions: '1. Piekarnik nagrzej do 200°C; płat łososia ze skórą ułóż na blasze wyłożonej papierem.\n2. Osusz rybę ręcznikiem, posól, popieprz i posmaruj oliwą wymieszaną z przeciśniętym czosnkiem.\n3. Ułóż na wierzchu plasterki cytryny i gałązki koperku.\n4. Piecz 15–18 minut — środek ma być jeszcze lekko szklisty, wtedy łosoś jest soczysty.\n5. W tym czasie wymieszaj jogurt grecki z posiekanym koperkiem, startą skórką z cytryny i szczyptą soli.\n6. Podawaj łososia z sosem koperkowym — nowoczesna, lżejsza ryba na wigilijny stół dla tych, którzy nie jedzą karpia.',
     ingredients: [{ name: 'Łosoś (płat)', amount: '900 g', calories: 1800 }, { name: 'Oliwa z oliwek', amount: '2 łyżki', calories: 176 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Cytryna', amount: '1 szt', calories: 29 }, { name: 'Koperek', amount: 'pęczek', calories: 13 }, { name: 'Jogurt grecki', amount: '200 g', calories: 240 }, { name: 'Przyprawy (sól, pieprz, liść laurowy, ziele angielskie)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2273, servings: 6,
@@ -3750,7 +3750,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg42', name: 'Tatar ze śledzia', category: 'Wigilia', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1502741338009-cac2772e18bc?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg42.webp',
     instructions: '1. Płaty śledzia (matjasa) wymocz, jeśli są bardzo słone, osusz i pokrój w drobną kostkę.\n2. Cebulę czerwoną, ogórki kiszone i grzyby marynowane posiekaj drobno.\n3. Jabłko obierz i pokrój w małą kostkę.\n4. Wymieszaj wszystko z łyżką oleju, musztardą i pieprzem; sól zwykle niepotrzebna.\n5. Uformuj tatar w pierścieniu na talerzu, na środku połóż surowe żółtko przepiórcze albo posiekane jajko na twardo.\n6. Posyp szczypiorkiem i podawaj z ciemnym pieczywem.',
     ingredients: [{ name: 'Śledzie matjas (płaty)', amount: '400 g', calories: 880 }, { name: 'Cebula czerwona', amount: '1 szt', calories: 40 }, { name: 'Ogórki kiszone', amount: '2 szt', calories: 18 }, { name: 'Grzyby marynowane', amount: '80 g', calories: 20 }, { name: 'Jabłko', amount: '1 szt', calories: 78 }, { name: 'Jajko', amount: '1 szt', calories: 77 }, { name: 'Olej', amount: '1 łyżka', calories: 88 }, { name: 'Musztarda', amount: '1 łyżeczka', calories: 10 }, { name: 'Szczypiorek', amount: 'pęczek', calories: 5 }, { name: 'Przyprawy (sól, pieprz)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1216, servings: 6,
@@ -3758,7 +3758,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg43', name: 'Śledzie w sosie miodowo-musztardowym', category: 'Wigilia', time: '15 min + 12 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1502741338009-cac2772e18bc?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg43.webp',
     instructions: '1. Płaty śledzi wymocz w zimnej wodzie 1–2 godziny (jeśli są solone), osusz i pokrój na kawałki szerokości 2 cm.\n2. Sos: wymieszaj musztardę francuską z ziarnami, miód, olej, łyżkę octu jabłkowego i szczyptę pieprzu.\n3. Cebulę pokrój w cienkie piórka.\n4. Układaj w słoiku warstwami śledzie i cebulę, każdą warstwę polewając sosem.\n5. Zamknij i odstaw do lodówki na co najmniej 12 godzin.\n6. Podawaj z pieczywem albo ziemniakami w mundurkach — słodko-ostra odmiana, którą lubią też dzieci.',
     ingredients: [{ name: 'Śledzie (płaty)', amount: '500 g', calories: 800 }, { name: 'Musztarda francuska', amount: '3 łyżki', calories: 45 }, { name: 'Miód', amount: '2 łyżki', calories: 122 }, { name: 'Olej', amount: '4 łyżki', calories: 352 }, { name: 'Ocet jabłkowy', amount: '1 łyżka', calories: 3 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Pieprz', amount: 'do smaku', calories: 0 }],
     totalCalories: 1362, servings: 6,
@@ -3766,7 +3766,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg44', name: 'Śledzie w curry z jabłkiem', category: 'Wigilia', time: '20 min + 12 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1502741338009-cac2772e18bc?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg44.webp',
     instructions: '1. Płaty śledzi wymocz, jeśli są bardzo słone, osusz i pokrój na kawałki.\n2. Cebulę pokrój w kostkę i podsmaż krótko na łyżce oleju z przyprawą curry — przyprawa uwolni aromat; ostudź.\n3. Jabłko obierz i zetrzyj na tarce albo pokrój w kostkę; dodaj rodzynki.\n4. Wymieszaj majonez z cebulą w curry, jabłkiem, rodzynkami i odrobiną soku z cytryny.\n5. Połącz sos ze śledziami i przełóż do słoika albo miseczki.\n6. Odstaw do lodówki na noc — kolorowa, lekko słodka sałatka śledziowa.',
     ingredients: [{ name: 'Śledzie (płaty)', amount: '500 g', calories: 800 }, { name: 'Majonez', amount: '150 g', calories: 1020 }, { name: 'Jabłko', amount: '1 szt', calories: 78 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Rodzynki', amount: '40 g', calories: 120 }, { name: 'Olej', amount: '1 łyżka', calories: 88 }, { name: 'Curry', amount: '2 łyżeczki', calories: 0 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }],
     totalCalories: 2161, servings: 6,
@@ -3774,7 +3774,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'wg45', name: 'Kisiel żurawinowy', category: 'Wigilia', time: '25 min',
-    thumbnail: 'https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/wg45.webp',
     instructions: '1. Żurawinę (świeżą albo mrożoną) zalej 1 l wody i gotuj 10 minut, aż owoce popękają.\n2. Przetrzyj owoce przez sito razem z płynem — skórki zostaną na sicie.\n3. Dodaj cukier i ponownie zagotuj; spróbuj — kisiel ma być wyraźnie kwaskowy.\n4. Mąkę ziemniaczaną rozmieszaj w szklance zimnej wody i wlewaj cienkim strumieniem do gotującego się soku, energicznie mieszając.\n5. Gotuj jeszcze minutę, aż kisiel zgęstnieje i stanie się przejrzysty.\n6. Podawaj na ciepło w szklankach albo schłodzony — dawny napój wigilijny z kresów, przyjemnie gasi pragnienie po rybach i śledziach.',
     ingredients: [{ name: 'Żurawina (świeża lub mrożona)', amount: '400 g', calories: 180 }, { name: 'Cukier', amount: '120 g', calories: 480 }, { name: 'Mąka ziemniaczana', amount: '4 łyżki', calories: 136 }, { name: 'Woda', amount: '1,2 l', calories: 0 }],
     totalCalories: 796, servings: 6,
@@ -3784,7 +3784,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   // ── NOWE PRZEPISY (partia: boze-narodzenie-2.mjs) — z makro liczonym ze składników ──
   {
     id: 'bn17', name: 'Pasztet drobiowy z żurawiną', category: 'Boże Narodzenie', time: '2 godz + noc',
-    thumbnail: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn17.webp',
     instructions: '1. Udka i wątróbki drobiowe oczyść; udka gotuj z włoszczyzną i przyprawami 40 minut, wątróbki dodaj na ostatnie 5 minut.\n2. Wyjmij mięso, oddziel od kości; bułkę namocz w szklance wywaru.\n3. Cebulę zeszklij na maśle; zmiel dwukrotnie mięso, wątróbki, odciśniętą bułkę, cebulę i ugotowaną marchew.\n4. Dodaj jajka, sól, pieprz, gałkę muszkatołową i majeranek; wyrób gładką masę, na koniec wmieszaj suszoną żurawinę.\n5. Przełóż do keksówki wyłożonej papierem, wyrównaj i piecz ok. 1 godziny w 180°C, aż wierzch się zrumieni.\n6. Ostudź w formie i schłódź przez noc — dopiero wtedy kroi się równo. Podawaj z chrzanem albo konfiturą z żurawiny.',
     ingredients: [{ name: 'Udka z kurczaka bez skóry', amount: '1 kg', calories: 1200 }, { name: 'Wątróbki drobiowe', amount: '300 g', calories: 360 }, { name: 'Marchew', amount: '2 szt', calories: 82 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Bułka', amount: '1 szt', calories: 168 }, { name: 'Jajka', amount: '3 szt', calories: 231 }, { name: 'Masło', amount: '40 g', calories: 296 }, { name: 'Żurawina suszona', amount: '60 g', calories: 198 }, { name: 'Przyprawy (sól, pieprz, majeranek)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2615, servings: 12,
@@ -3792,7 +3792,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn18', name: 'Pasztet z soczewicy i grzybów', category: 'Boże Narodzenie', time: '1,5 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn18.webp',
     instructions: '1. Soczewicę zieloną opłucz i ugotuj do miękkości (ok. 25 minut); odcedź.\n2. Grzyby suszone namocz i ugotuj, pieczarki pokrój; cebulę i marchew zeszklij na oleju, dodaj grzyby i smaż 10 minut.\n3. Zmiksuj soczewicę z warzywami i grzybami na gęstą masę; dodaj bułkę tartą, siemię lniane i jajka (w wersji wegańskiej 3 łyżki siemienia zalane wodą).\n4. Dopraw solą, pieprzem, majerankiem, wędzoną papryką i odrobiną sosu sojowego — masa ma być wyrazista.\n5. Przełóż do keksówki wyłożonej papierem i piecz ok. 50 minut w 180°C.\n6. Ostudź i schłódź przed krojeniem — świąteczny pasztet dla wegetarian, dobry też na kanapki.',
     ingredients: [{ name: 'Soczewica zielona (sucha)', amount: '250 g', calories: 875 }, { name: 'Pieczarki', amount: '300 g', calories: 66 }, { name: 'Grzyby suszone', amount: '20 g', calories: 56 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Marchew', amount: '1 szt', calories: 41 }, { name: 'Bułka tarta', amount: '50 g', calories: 190 }, { name: 'Siemię lniane', amount: '2 łyżki', calories: 106 }, { name: 'Jajka', amount: '2 szt', calories: 154 }, { name: 'Olej', amount: '3 łyżki', calories: 264 }, { name: 'Sos sojowy', amount: '1 łyżka', calories: 9 }, { name: 'Przyprawy (sól, pieprz, majeranek)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1841, servings: 10,
@@ -3800,7 +3800,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn19', name: 'Galantyna z kurczaka', category: 'Boże Narodzenie', time: '2 godz + noc',
-    thumbnail: 'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn19.webp',
     instructions: '1. Kurczaka natnij wzdłuż grzbietu i ostrożnie wytrybuj — oddziel mięso od kości, zostawiając skórę w całości.\n2. Część mięsa z piersi pokrój w paski, resztę zmiel z namoczoną bułką, jajkiem i przyprawami.\n3. Rozłóż skórę z mięsem na folii, posmaruj farszem, ułóż paski piersi, ugotowaną marchew, groszek i jajka na twardo.\n4. Zwiń ciasno w roladę, owiń gazą lub folią do pieczenia i zwiąż sznurkiem.\n5. Gotuj w wywarze z włoszczyzny na małym ogniu ok. 1,5 godziny.\n6. Ostudź pod lekkim obciążeniem i schłódź przez noc; podawaj w plastrach z galaretką z wywaru i chrzanem.',
     ingredients: [{ name: 'Kurczak (ok. 1,2 kg mięsa ze skórą)', amount: '1 szt (2 kg)', calories: 1980 }, { name: 'Bułka', amount: '1 szt', calories: 168 }, { name: 'Jajka (1 do farszu, 3 na twardo)', amount: '4 szt', calories: 308 }, { name: 'Marchew', amount: '2 szt', calories: 82 }, { name: 'Groszek', amount: '100 g', calories: 80 }, { name: 'Pietruszka (korzeń)', amount: '1 szt', calories: 55 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Przyprawy (sól, pieprz, majeranek)', amount: 'do smaku', calories: 0 }],
     totalCalories: 2713, servings: 10,
@@ -3808,7 +3808,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn20', name: 'Polędwiczki wieprzowe w sosie śliwkowym', category: 'Boże Narodzenie', time: '45 min',
-    thumbnail: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn20.webp',
     instructions: '1. Polędwiczki oczyść z błon, pokrój na medaliony grubości 3 cm i lekko rozbij dłonią; posól i popieprz.\n2. Obsmaż na rozgrzanym oleju po 2 minuty z każdej strony; przełóż na talerz.\n3. Na tej samej patelni zeszklij posiekaną cebulę, dodaj pokrojone suszone śliwki i wlej bulion.\n4. Dodaj powidła, odrobinę octu balsamicznego i szczyptę cynamonu; gotuj 5 minut, aż sos zgęstnieje.\n5. Włóż medaliony z powrotem i duś pod przykryciem 8–10 minut — środek ma zostać lekko różowy.\n6. Podawaj z kopytkami, kluskami śląskimi albo kaszą; śliwka to klasyka świątecznego stołu.',
     ingredients: [{ name: 'Polędwiczki wieprzowe', amount: '700 g', calories: 1015 }, { name: 'Śliwki suszone', amount: '120 g', calories: 288 }, { name: 'Powidła śliwkowe', amount: '2 łyżki', calories: 120 }, { name: 'Cebula', amount: '1 szt', calories: 40 }, { name: 'Bulion', amount: '250 ml', calories: 13 }, { name: 'Olej', amount: '2 łyżki', calories: 176 }, { name: 'Ocet balsamiczny', amount: '1 łyżka', calories: 3 }, { name: 'Przyprawy (sól, pieprz, majeranek)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1655, servings: 4,
@@ -3816,7 +3816,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn21', name: 'Karkówka pieczona z czosnkiem i majerankiem', category: 'Boże Narodzenie', time: '2 godz + noc',
-    thumbnail: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn21.webp',
     instructions: '1. Karkówkę w kawałku natrzyj solą, pieprzem, majerankiem, przeciśniętym czosnkiem i musztardą.\n2. Owiń folią i zostaw w lodówce na noc.\n3. Mięso obsmaż ze wszystkich stron na rozgrzanym oleju, żeby zamknąć soki.\n4. Przełóż do naczynia żaroodpornego na pokrojoną cebulę, podlej szklanką wody albo bulionu, przykryj.\n5. Piecz ok. 1,5 godziny w 170°C, polewając co jakiś czas sosem; ostatnie 15 minut bez przykrycia.\n6. Odstaw na 10 minut przed krojeniem; podawaj na ciepło z sosem albo na zimno w plastrach — świetna na świąteczne kanapki.',
     ingredients: [{ name: 'Karkówka wieprzowa', amount: '1,5 kg', calories: 3450 }, { name: 'Czosnek', amount: '6 ząbków', calories: 45 }, { name: 'Musztarda', amount: '2 łyżki', calories: 30 }, { name: 'Cebula', amount: '2 szt', calories: 80 }, { name: 'Olej', amount: '2 łyżki', calories: 176 }, { name: 'Przyprawy (sól, pieprz, majeranek)', amount: 'do smaku', calories: 0 }],
     totalCalories: 3781, servings: 8,
@@ -3824,7 +3824,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn22', name: 'Rolada boczkowa pieczona', category: 'Boże Narodzenie', time: '2,5 godz + noc',
-    thumbnail: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn22.webp',
     instructions: '1. Płat surowego boczku bez kości natnij od strony mięsa, aby dał się rozłożyć na równą płaszczyznę.\n2. Natrzyj solą, pieprzem, majerankiem, czosnkiem i papryką; zostaw w lodówce na noc.\n3. Rozłóż na płacie ząbki czosnku, natkę i ewentualnie suszone śliwki; zwiń ciasno skórą na zewnątrz i zwiąż sznurkiem.\n4. Piecz w rękawie lub przykryte w 160°C ok. 2 godzin.\n5. Na koniec zdejmij przykrycie, zwiększ temperaturę do 220°C i piecz 15 minut, aż skórka będzie chrupiąca.\n6. Ostudź, zdejmij sznurek i krój cienko; podawaj na zimno z chrzanem i ćwikłą.',
     ingredients: [{ name: 'Boczek surowy (płat)', amount: '1,5 kg', calories: 5100 }, { name: 'Czosnek', amount: '1 główka', calories: 75 }, { name: 'Natka pietruszki', amount: 'pęczek', calories: 11 }, { name: 'Śliwki suszone', amount: '80 g', calories: 192 }, { name: 'Przyprawy (sól, pieprz, majeranek)', amount: 'do smaku', calories: 0 }],
     totalCalories: 5378, servings: 12,
@@ -3832,7 +3832,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn23', name: 'Kurczak faszerowany bułką i natką', category: 'Boże Narodzenie', time: '2 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn23.webp',
     instructions: '1. Kurczaka umyj, osusz i natrzyj solą, pieprzem i papryką; delikatnie oddziel skórę od piersi palcami.\n2. Farsz: bułki namocz w mleku i odciśnij; wymieszaj z jajkami, miękkim masłem, dużą ilością posiekanej natki, solą, pieprzem i gałką muszkatołową.\n3. Część farszu wsuń pod skórę na piersi, resztą wypełnij brzuch; zszyj otwór albo spnij wykałaczkami.\n4. Ułóż w naczyniu, posmaruj masłem i podlej szklanką wody.\n5. Piecz ok. 1,5 godziny w 180°C, polewając sosem co 20 minut, aż skórka będzie złota, a sok przy kości przejrzysty.\n6. Odstaw na 10 minut, pokrój i podawaj z farszem — staropolski sposób na świątecznego kurczaka.',
     ingredients: [{ name: 'Kurczak (ok. 1,2 kg mięsa)', amount: '1 szt (1,8 kg)', calories: 1980 }, { name: 'Bułki', amount: '3 szt', calories: 504 }, { name: 'Mleko', amount: '150 ml', calories: 75 }, { name: 'Jajka', amount: '2 szt', calories: 154 }, { name: 'Masło', amount: '60 g', calories: 444 }, { name: 'Natka pietruszki', amount: '2 pęczki', calories: 22 }, { name: 'Przyprawy (sól, pieprz, majeranek)', amount: 'do smaku', calories: 0 }],
     totalCalories: 3179, servings: 6,
@@ -3840,7 +3840,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn24', name: 'Polędwica wołowa Wellington', category: 'Boże Narodzenie', time: '2 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn24.webp',
     instructions: '1. Polędwicę oczyść, posól, popieprz i obsmaż mocno ze wszystkich stron na bardzo gorącej patelni (2–3 minuty); ostudź i posmaruj musztardą.\n2. Duxelles: pieczarki posiekaj bardzo drobno z szalotką i smaż na maśle, aż odparuje cały płyn i powstanie gęsta pasta; dopraw i ostudź.\n3. Na folii ułóż na zakładkę plastry szynki, rozsmaruj na nich pieczarki, połóż polędwicę i zwiń ciasno w folii; schłódź 20 minut.\n4. Rozwałkuj ciasto francuskie, zdejmij folię i zawiń mięso w ciasto, sklejając brzegi; posmaruj żółtkiem i natnij delikatnie wierzch.\n5. Piecz 25–30 minut w 210°C, aż ciasto będzie złote (wewnątrz 52–54°C dla mięsa średnio wysmażonego).\n6. Odstaw na 10 minut przed krojeniem — efektowne danie na świąteczny obiad.',
     ingredients: [{ name: 'Polędwica wołowa', amount: '1 kg', calories: 1400 }, { name: 'Ciasto francuskie', amount: '1 opak. (275 g)', calories: 1045 }, { name: 'Pieczarki', amount: '500 g', calories: 110 }, { name: 'Szynka (plastry)', amount: '120 g', calories: 132 }, { name: 'Szalotka', amount: '2 szt', calories: 32 }, { name: 'Masło', amount: '30 g', calories: 222 }, { name: 'Musztarda', amount: '2 łyżki', calories: 30 }, { name: 'Żółtko', amount: '1 szt', calories: 64 }, { name: 'Przyprawy (sól, pieprz, majeranek)', amount: 'do smaku', calories: 0 }],
     totalCalories: 3035, servings: 6,
@@ -3848,7 +3848,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn25', name: 'Sałatka z selera z orzechami i rodzynkami', category: 'Boże Narodzenie', time: '20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn25.webp',
     instructions: '1. Seler obierz i zetrzyj na tarce o grubych oczkach; od razu skrop sokiem z cytryny, żeby nie ściemniał.\n2. Jabłka obierz i zetrzyj albo pokrój w cienkie słupki.\n3. Orzechy włoskie podpraż na suchej patelni i posiekaj; rodzynki sparz wrzątkiem i odsącz.\n4. Wymieszaj majonez z jogurtem naturalnym, solą, pieprzem i szczyptą cukru.\n5. Połącz wszystkie składniki z sosem.\n6. Schłódź godzinę przed podaniem — klasyczna świąteczna sałatka do mięs i pasztetów.',
     ingredients: [{ name: 'Seler (korzeń)', amount: '1 szt (600 g)', calories: 252 }, { name: 'Jabłka', amount: '2 szt', calories: 156 }, { name: 'Orzechy włoskie', amount: '80 g', calories: 520 }, { name: 'Rodzynki', amount: '60 g', calories: 180 }, { name: 'Majonez', amount: '100 g', calories: 680 }, { name: 'Jogurt naturalny', amount: '100 g', calories: 60 }, { name: 'Cytryna', amount: '1/2 szt', calories: 15 }, { name: 'Cukier', amount: 'szczypta', calories: 12 }, { name: 'Przyprawy (sól, pieprz, majeranek)', amount: 'do smaku', calories: 0 }],
     totalCalories: 1875, servings: 6,
@@ -3856,7 +3856,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn26', name: 'Sałatka gyros warstwowa', category: 'Boże Narodzenie', time: '40 min + 3 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn26.webp',
     instructions: '1. Pierś z kurczaka pokrój w paski, obtocz w przyprawie gyros i usmaż na oleju; ostudź.\n2. Kapustę pekińską poszatkuj, ogórki kiszone, paprykę i pomidory pokrój w kostkę, kukurydzę odsącz.\n3. Sos: wymieszaj majonez z jogurtem, przeciśniętym czosnkiem i szczyptą soli.\n4. W szklanej misce układaj warstwami: kurczak, sos, ogórki, kukurydza, papryka, pomidory, kapusta pekińska.\n5. Na wierzch wyłóż resztę sosu i wyrównaj.\n6. Schłódź co najmniej 3 godziny — jedna z najpopularniejszych sałatek na święta i imprezy.',
     ingredients: [{ name: 'Pierś z kurczaka', amount: '600 g', calories: 660 }, { name: 'Kapusta pekińska', amount: '1/2 główki (400 g)', calories: 60 }, { name: 'Ogórki kiszone', amount: '4 szt', calories: 36 }, { name: 'Kukurydza', amount: '1 puszka (220 g)', calories: 176 }, { name: 'Papryka czerwona', amount: '1 szt', calories: 54 }, { name: 'Pomidory', amount: '2 szt', calories: 45 }, { name: 'Majonez', amount: '150 g', calories: 1020 }, { name: 'Jogurt naturalny', amount: '150 g', calories: 90 }, { name: 'Olej', amount: '2 łyżki', calories: 176 }, { name: 'Czosnek', amount: '2 ząbki', calories: 15 }, { name: 'Przyprawa gyros', amount: '2 łyżki', calories: 0 }],
     totalCalories: 2332, servings: 10,
@@ -3864,7 +3864,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn27', name: 'Seromakowiec', category: 'Boże Narodzenie', time: '1,5 godz + chłodzenie',
-    thumbnail: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn27.webp',
     instructions: '1. Spód: z mąki, masła, cukru pudru i żółtka zagnieć kruche ciasto, wylep nim dno tortownicy i podpiecz 12 minut w 180°C.\n2. Masa makowa: gotową masę makową wymieszaj z jajkiem i bakaliami; rozsmaruj na podpieczonym spodzie.\n3. Masa serowa: twaróg zmiel, utrzyj z masłem i cukrem, dodawaj po jednym żółtku, potem budyń w proszku.\n4. Białka ubij na sztywno i delikatnie wmieszaj w masę serową; wyłóż ją na mak.\n5. Piecz ok. 60 minut w 160°C; studź w uchylonym piekarniku, żeby ser nie opadł.\n6. Polej czekoladą rozpuszczoną ze śmietanką i schłódź — dwa świąteczne ciasta w jednym.',
     ingredients: [{ name: 'Twaróg tłusty (zmielony)', amount: '1 kg', calories: 1750 }, { name: 'Mak (gotowa masa makowa)', amount: '500 g', calories: 2625 }, { name: 'Mąka pszenna', amount: '200 g', calories: 690 }, { name: 'Masło', amount: '200 g', calories: 1480 }, { name: 'Cukier', amount: '200 g', calories: 800 }, { name: 'Jajka', amount: '6 szt', calories: 462 }, { name: 'Budyń waniliowy (proszek)', amount: '1 opak. (40 g)', calories: 140 }, { name: 'Bakalie', amount: '80 g', calories: 360 }, { name: 'Czekolada gorzka', amount: '100 g', calories: 580 }, { name: 'Śmietanka 30%', amount: '50 ml', calories: 145 }],
     totalCalories: 9032, servings: 16,
@@ -3872,7 +3872,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn28', name: 'Tiramisu piernikowe', category: 'Boże Narodzenie', time: '30 min + 6 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn28.webp',
     instructions: '1. Zaparz mocną kawę, dodaj do niej łyżeczkę przyprawy do piernika i ostudź.\n2. Mascarpone zmiksuj krótko z cukrem pudrem; śmietankę ubij na sztywno i połącz delikatnie z mascarpone.\n3. Pierniczki (albo biszkopty i kawałki piernika) maczaj krótko w kawie i ułóż ciasno na dnie naczynia.\n4. Wyłóż połowę kremu, potem drugą warstwę nasączonych pierniczków i resztę kremu.\n5. Wyrównaj i oprósz grubo kakao wymieszanym z cynamonem.\n6. Schłódź co najmniej 6 godzin, najlepiej przez noc — korzenny, świąteczny deser bez pieczenia.',
     ingredients: [{ name: 'Mascarpone', amount: '500 g', calories: 2150 }, { name: 'Śmietanka 30%', amount: '250 ml', calories: 725 }, { name: 'Pierniczki lub piernik', amount: '250 g', calories: 875 }, { name: 'Cukier puder', amount: '60 g', calories: 240 }, { name: 'Kawa', amount: '300 ml', calories: 0 }, { name: 'Kakao', amount: '2 łyżki', calories: 35 }, { name: 'Przyprawa do piernika, cynamon', amount: 'do smaku', calories: 0 }],
     totalCalories: 4025, servings: 8,
@@ -3880,7 +3880,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn29', name: 'Ciasto piernikowe z jabłkami', category: 'Boże Narodzenie', time: '1 godz 20 min',
-    thumbnail: 'https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn29.webp',
     instructions: '1. Jabłka obierz, pokrój w kostkę i krótko podduś z łyżką cukru i cynamonem; ostudź.\n2. Miód podgrzej z masłem i cukrem do rozpuszczenia; ostudź do letniej temperatury.\n3. Mąkę wymieszaj z sodą, kakao i przyprawą do piernika.\n4. Do masy miodowej dodaj jajka i mleko, potem suche składniki; wymieszaj na gładkie ciasto.\n5. Połowę ciasta wylej do formy, rozłóż jabłka, przykryj resztą ciasta.\n6. Piecz ok. 50 minut w 170°C do suchego patyczka; po ostudzeniu oprósz cukrem pudrem albo polej czekoladą.',
     ingredients: [{ name: 'Mąka pszenna', amount: '350 g', calories: 1208 }, { name: 'Jabłka', amount: '4 szt', calories: 312 }, { name: 'Miód', amount: '150 g', calories: 456 }, { name: 'Masło', amount: '120 g', calories: 888 }, { name: 'Cukier', amount: '120 g', calories: 480 }, { name: 'Jajka', amount: '3 szt', calories: 231 }, { name: 'Mleko', amount: '200 ml', calories: 100 }, { name: 'Kakao', amount: '2 łyżki', calories: 35 }, { name: 'Soda, przyprawa do piernika', amount: 'po 1 łyżeczce', calories: 0 }],
     totalCalories: 3710, servings: 12,
@@ -3888,7 +3888,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn30', name: 'Trufle czekoladowe z orzechami', category: 'Boże Narodzenie', time: '30 min + 3 godz',
-    thumbnail: 'https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn30.webp',
     instructions: '1. Śmietankę podgrzej prawie do wrzenia i zalej nią połamaną czekoladę; odstaw na 2 minuty, potem mieszaj, aż masa będzie gładka.\n2. Dodaj masło i odrobinę skórki pomarańczowej albo kilka kropel aromatu rumowego.\n3. Schłódź masę w lodówce ok. 3 godzin, aż stężeje.\n4. Orzechy laskowe upraż na suchej patelni, obierz ze skórek i posiekaj drobno.\n5. Formuj łyżeczką małe kulki, w środek każdej możesz wcisnąć całego orzecha.\n6. Obtaczaj w kakao, posiekanych orzechach albo wiórkach kokosowych i trzymaj w lodówce — dobre na prezent w pudełku.',
     ingredients: [{ name: 'Czekolada gorzka', amount: '300 g', calories: 1740 }, { name: 'Śmietanka 30%', amount: '150 ml', calories: 435 }, { name: 'Masło', amount: '30 g', calories: 222 }, { name: 'Orzechy laskowe', amount: '100 g', calories: 630 }, { name: 'Kakao (do obtoczenia)', amount: '3 łyżki', calories: 46 }],
     totalCalories: 3073, servings: 10,
@@ -3896,7 +3896,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn31', name: 'Kokosanki', category: 'Boże Narodzenie', time: '35 min',
-    thumbnail: 'https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn31.webp',
     instructions: '1. Białka ubij z szczyptą soli na sztywną pianę.\n2. Dodawaj stopniowo cukier, ubijając, aż piana będzie gęsta i lśniąca.\n3. Delikatnie wmieszaj szpatułką wiórki kokosowe i łyżkę mąki ziemniaczanej.\n4. Formuj łyżką albo mokrymi dłońmi małe stożki i układaj na blasze z papierem.\n5. Piecz ok. 20 minut w 150°C, aż się lekko zarumienią, ale w środku zostaną wilgotne.\n6. Po ostudzeniu możesz zanurzyć spody w roztopionej czekoladzie — świetny sposób na białka, które zostały po świątecznych wypiekach.',
     ingredients: [{ name: 'Wiórki kokosowe', amount: '250 g', calories: 1650 }, { name: 'Białka jaj', amount: '4 szt', calories: 70 }, { name: 'Cukier', amount: '180 g', calories: 720 }, { name: 'Mąka ziemniaczana', amount: '1 łyżka', calories: 34 }, { name: 'Czekolada gorzka (opcjonalnie)', amount: '50 g', calories: 290 }, { name: 'Sól', amount: 'szczypta', calories: 0 }],
     totalCalories: 2764, servings: 10,
@@ -3904,7 +3904,7 @@ export const POLISH_RECIPES: PolishRecipe[] = [
   },
   {
     id: 'bn32', name: 'Gorąca czekolada z cynamonem', category: 'Boże Narodzenie', time: '10 min',
-    thumbnail: 'https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=400',
+    thumbnail: 'https://beagleapps.pl/apps/kulinapp/zdjecia/bn32.webp',
     instructions: '1. Mleko podgrzej w rondelku razem z laską cynamonu i skórką z pomarańczy — nie dopuść do wrzenia.\n2. Wyjmij cynamon i skórkę.\n3. Dodaj posiekaną czekoladę i kakao; mieszaj trzepaczką, aż czekolada się rozpuści.\n4. Dosłódź do smaku cukrem albo miodem.\n5. Dla gęstszej konsystencji wmieszaj łyżeczkę mąki ziemniaczanej rozmieszanej w odrobinie zimnego mleka i zagotuj na chwilę.\n6. Podawaj w kubkach z bitą śmietaną i szczyptą cynamonu — na zimowe wieczory i ubieranie choinki.',
     ingredients: [{ name: 'Mleko', amount: '1 l', calories: 500 }, { name: 'Czekolada gorzka', amount: '100 g', calories: 580 }, { name: 'Kakao', amount: '2 łyżki', calories: 35 }, { name: 'Cukier', amount: '2 łyżki', calories: 96 }, { name: 'Śmietanka 30% (do podania)', amount: '100 ml', calories: 290 }, { name: 'Cynamon, skórka pomarańczy', amount: 'do smaku', calories: 0 }],
     totalCalories: 1501, servings: 4,

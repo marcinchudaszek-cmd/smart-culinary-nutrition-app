@@ -1,0 +1,565 @@
+[
+ {
+  "n": 1,
+  "ids": [
+   "wg33",
+   "wg34",
+   "wg35",
+   "wg36",
+   "wg37",
+   "wg38"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. gładka szarawo-kremowa zupa z siemienia lnianego z porcją kaszy jaglanej w głębokim talerzu, 2. ciemna zupa z suszonych śliwek z małymi kluseczkami w misce, 3. kulebiak drożdżowy pokrojony w grube plastry, widoczny farsz z kiszonej kapusty i grzybów; dolny rząd od lewej: 4. złote paszteciki z ciasta francuskiego obok filiżanki czerwonego barszczu, 5. pierogi z kaszą gryczaną i grzybami ze zeszkloną cebulką na talerzu, 6. słodkie pierogi z suszonymi śliwkami polane roztopionym masłem i posypane cukrem."
+ },
+ {
+  "n": 2,
+  "ids": [
+   "wg39",
+   "wg40",
+   "wg41",
+   "wg42",
+   "wg43",
+   "wg44"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. plastry faszerowanego szczupaka z plasterkami marchewki w lekkiej galarecie na półmisku, 2. filet z sandacza polany brązowym masłem z posiekanym jajkiem i koperkiem, z ziemniakami, 3. pieczony płat łososia z plastrami cytryny i koperkiem na blasze; dolny rząd od lewej: 4. tatar ze śledzia z drobno posiekaną cebulą i ogórkiem kiszonym uformowany w krąg na talerzu, 5. kawałki śledzi w sosie miodowo-musztardowym z ziarnami gorczycy i cebulką na talerzyku, 6. śledzie w żółtym sosie curry z jabłkiem i rodzynkami w miseczce."
+ },
+ {
+  "n": 3,
+  "ids": [
+   "wg45",
+   "bn17",
+   "bn18",
+   "bn19",
+   "bn20",
+   "bn21"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. czerwony kisiel żurawinowy w dwóch szklankach, 2. pasztet drobiowy z suszoną żurawiną pokrojony w plastry na desce, 3. wegetariański pasztet z soczewicy i grzybów w plastrach; dolny rząd od lewej: 4. plastry galantyny z kurczaka z marchewką, groszkiem i jajkiem w środku na półmisku, 5. medaliony z polędwiczki wieprzowej w ciemnym sosie śliwkowym na talerzu, 6. pieczona karkówka pokrojona w plastry z ząbkami czosnku."
+ },
+ {
+  "n": 4,
+  "ids": [
+   "bn22",
+   "bn23",
+   "bn24",
+   "bn25",
+   "bn26",
+   "bn27"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. pieczona rolada boczkowa pokrojona w plastry z chrupiącą skórką na desce, 2. cały pieczony kurczak faszerowany bułką i natką, kawałek farszu obok, 3. polędwica wołowa Wellington w złotym cieście francuskim przekrojona, różowe mięso w środku; dolny rząd od lewej: 4. sałatka z tartego selera z orzechami włoskimi i rodzynkami w misce, 5. warstwowa sałatka gyros w szklanej misie z widocznymi warstwami, 6. kawałek seromakowca z warstwą maku i sernika polany czekoladą."
+ },
+ {
+  "n": 5,
+  "ids": [
+   "bn28",
+   "bn29",
+   "bn30",
+   "bn31",
+   "bn32",
+   "wg2"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. tiramisu piernikowe w szklanym naczyniu oprószone kakao, 2. kawałek ciasta piernikowego z warstwą jabłek, 3. trufle czekoladowe obtoczone w kakao i posiekanych orzechach na talerzyku; dolny rząd od lewej: 4. kokosanki ułożone na talerzu, 5. dwa kubki gorącej czekolady z bitą śmietaną i cynamonem, 6. Barszcz czerwony wigilijny na zakwasie (buraki, zakwas buraczany, marchew)."
+ },
+ {
+  "n": 6,
+  "ids": [
+   "wg3",
+   "wg4",
+   "wg5",
+   "wg8",
+   "wg9",
+   "wg10"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Zupa grzybowa wigilijna z łazankami (makaron łazanki, śmietana 18%, grzyby suszone), 2. Zupa rybna wigilijna z karpia (karp, ziemniaki, marchew), 3. Zupa migdałowa z ryżem i rodzynkami (migdały, mleko, ryż); dolny rząd od lewej: 4. Karp w szarym sosie z piernikiem (karp, piernik, masło), 5. Sandacz w galarecie (sandacz, jajka, marchew), 6. Dorsz w sosie chrzanowym (filet z dorsza, śmietana 18%, masło)."
+ },
+ {
+  "n": 7,
+  "ids": [
+   "wg13",
+   "wg14",
+   "wg17",
+   "wg18",
+   "wg19",
+   "wg20"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Śledzie w sosie żurawinowym (śledzie matjasy, olej rzepakowy, żurawina suszona), 2. Sałatka śledziowa z ziemniakami i jabłkiem (śledzie solone, ziemniaki, majonez), 3. Łazanki z kapustą i grzybami (makaron łazanki, olej, cebula); dolny rząd od lewej: 4. Gołąbki wigilijne z kaszą i grzybami (kasza gryczana, kapusta biała, olej), 5. Fasola Jaś z grzybami (fasola jaś, olej, cebula), 6. Grzyby marynowane w occie (grzyby leśne, cukier, marchew)."
+ },
+ {
+  "n": 8,
+  "ids": [
+   "wg21",
+   "wg24",
+   "bn1",
+   "bn3",
+   "bn4",
+   "bn9"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Ćwikła z chrzanem (buraki, cukier, chrzan tarty), 2. Łamańce z makiem (mak niebieski, mąka pszenna, miód), 3. Indyk pieczony z farszem z jabłek i żurawiny (indyk, masło, bułki pszenne); dolny rząd od lewej: 4. Szynka pieczona w miodzie i musztardzie (szynka wieprzowa surowa, miód, musztarda francuska), 5. Rolada z indyka z żurawiną i szpinakiem (pierś z indyka, feta, olej), 6. Sernik wiedeński (twaróg tłusty, masło, cukier)."
+ },
+ {
+  "n": 9,
+  "ids": [
+   "bn10",
+   "bn11",
+   "bn12",
+   "bn13",
+   "bn14",
+   "bn15"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Piernik dojrzewający (mąka pszenna, miód, masło), 2. Keks bakaliowy (masło, mąka pszenna, cukier), 3. Makowiec japoński (bez ciasta) (mak niebieski, masło, rodzynki i orzechy); dolny rząd od lewej: 4. Tort orzechowy z kremem kawowym (masło, orzechy włoskie, cukier), 5. Strucla z jabłkami i bakaliami (ciasto francuskie, jabłka, orzechy włoskie), 6. Kruche pierniczki miodowe do dekorowania (mąka pszenna, masło, miód)."
+ },
+ {
+  "n": 10,
+  "ids": [
+   "bn16",
+   "de6",
+   "p1",
+   "p2",
+   "p3",
+   "p6"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Grzaniec bezalkoholowy z soku jabłkowego (sok jabłkowy tłoczony, miód, pomarańcza), 2. Budyń domowy waniliowy (mleko, cukier, mąka ziemniaczana), 3. Twarożek z rzodkiewką (chleb, twaróg, śmietana); dolny rząd od lewej: 4. Jajka faszerowane (jajka, majonez, śmietana), 5. Zapiekanka z pieczarkami (ser żółty, bagietka, masło), 6. Bruschetta z pomidorami (bagietka, oliwa z oliwek, pomidory)."
+ },
+ {
+  "n": 11,
+  "ids": [
+   "p8",
+   "db1",
+   "db2",
+   "db3",
+   "db4",
+   "db5"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Mini kanapki na imprezę (chleb tostowy, ser żółty, szynka), 2. Grillowana pierś z kurczaka z brokułami (pierś z kurczaka, oliwa z oliwek, brokuły), 3. Omlet białkowy z warzywami (białka jajek, oliwa z oliwek, pieczarki); dolny rząd od lewej: 4. Pieczony łosoś ze szparagami (filet łososia, oliwa z oliwek, szparagi), 5. Bowl z tuńczykiem i brązowym ryżem (brązowy ryż, tuńczyk w wodzie, awokado), 6. Kotlet z indyka na parze z kaszą (mięso z indyka mielone, kasza gryczana, jajko)."
+ },
+ {
+  "n": 12,
+  "ids": [
+   "db6",
+   "db7",
+   "db8",
+   "db9",
+   "db10",
+   "db12"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Jajecznica z łososiem wędzonym (jajka, łosoś wędzony, masło), 2. Sałatka z grillowanym kurczakiem i komosą (pierś z kurczaka, komosa ryżowa, oliwa z oliwek), 3. Wołowina duszona z brokułami (polędwica wołowa, ryż, oliwa z oliwek); dolny rząd od lewej: 4. Twarożek z siemieniem lnianym i orzechami (twaróg chudy, orzechy włoskie, siemię lniane), 5. Shake bananowo-białkowy (masło orzechowe, mleko 2%, jogurt grecki), 6. Kurczak teriyaki z ryżem (udka kurczaka bez skóry, ryż biały, miód)."
+ },
+ {
+  "n": 13,
+  "ids": [
+   "db13",
+   "db15",
+   "f1",
+   "f2",
+   "f3",
+   "f4"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Pierś indycza nadziewana szpinakiem (pierś indycza, oliwa z oliwek, twaróg chudy), 2. Steki z tuńczyka z sałatą nicejską (stek z tuńczyka, jajka, oliwa z oliwek), 3. Owsianka jagodowa fit (płatki owsiane, orzechy, miód); dolny rząd od lewej: 4. Smoothie bowl zielone (granola, banan, mrożone mango), 5. Krem z dyni bez śmietany (oliwa z oliwek, dynia, cebula), 6. Wrap z warzywami i hummusem (tortilla razowa, hummus, ser feta)."
+ },
+ {
+  "n": 14,
+  "ids": [
+   "f6",
+   "f7",
+   "f8",
+   "f10",
+   "f11",
+   "f12"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Naleśniki fit z twarogiem i truskawkami (mąka owsiana, twaróg chudy, jajka), 2. Bowl z komosą ryżową i warzywami (komosa ryżowa, ciecierzyca z puszki, oliwa z oliwek), 3. Zupa minestrone z pełnoziarnistym makaronem (makaron pełnoziarnisty, fasola z puszki, oliwa z oliwek); dolny rząd od lewej: 4. Budyń chia z owocami (nasiona chia, mleko migdałowe, miód), 5. Sałatka z kaszą gryczaną i burakami (kasza gryczana, orzechy, oliwa z oliwek), 6. Krem brokułowy (oliwa z oliwek, brokuły, pestki słonecznika)."
+ },
+ {
+  "n": 15,
+  "ids": [
+   "f13",
+   "f14",
+   "f15",
+   "f16",
+   "lc1",
+   "lc2"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Pieczone warzywa z hummusem (hummus, batat, oliwa z oliwek), 2. Koktajl detox zielony (jabłko, szpinak, cytryna), 3. Zupa z soczewicy z kurkumą (soczewica czerwona, oliwa z oliwek, bulion warzywny); dolny rząd od lewej: 4. Jogurt grecki z granolą i owocami (granola, jogurt grecki 0%, truskawki), 5. Sernik ze skyru bez pieczenia (orzechy nerkowca, skyr naturalny, daktyle), 6. Naleśniki ze skyru z owocami (mąka owsiana, skyr naturalny, jajka)."
+ },
+ {
+  "n": 16,
+  "ids": [
+   "lc4",
+   "lc6",
+   "lc7",
+   "lc8",
+   "lc9",
+   "lc11"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Lody bananowe jednoskladnikowe (banany dojrzałe, masło orzechowe), 2. Overnight oats z mango (płatki owsiane, orzechy, nasiona chia), 3. Brownie z czarnej fasoli (fasola czarna z puszki, miód, olej kokosowy); dolny rząd od lewej: 4. Zupa krem z cukinii ze skyrem (oliwa z oliwek, cukinia, skyr naturalny), 5. Sałatka z papają i krewetkami (oliwa z oliwek, krewetki, awokado), 6. Tortilla z tuńczykiem i warzywami (tuńczyk w wodzie, tortilla razowa, jogurt grecki 0%)."
+ },
+ {
+  "n": 17,
+  "ids": [
+   "lc12",
+   "z13",
+   "d31",
+   "d17",
+   "d18",
+   "d20"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Pieczone jabłka z cynamonem i skyrem (jabłka, orzechy włoskie, rodzynki), 2. Krem z pieczonych pomidorów (oliwa z oliwek, pomidory, cebula), 3. Żeberka w miodzie i czosnku (żeberka wieprzowe, miód, olej); dolny rząd od lewej: 4. Zrazy wieprzowe z kaszą gryczaną (schab wieprzowy, kasza gryczana, boczek), 5. Pstrąg z piekarnika z ziołami (pstrąg, ziemniaki, oliwa z oliwek), 6. Kaczka pieczona z jabłkami (kaczka, kasza, jabłka)."
+ },
+ {
+  "n": 18,
+  "ids": [
+   "s10",
+   "s11",
+   "s12",
+   "z17",
+   "z22",
+   "z23"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Grzanki francuskie z owocami (chleb tostowy, masło, jajka), 2. Kasza manna z malinami (kasza manna, mleko, masło), 3. Szakszuka z warzywami (jajka, oliwa z oliwek, pomidory z puszki); dolny rząd od lewej: 4. Zupa ziemniaczana z kiełbasą (ziemniaki, kiełbasa wiejska, olej), 5. Zupa botwinkowa z jajkiem (jajka, śmietana, ziemniaki), 6. Zupa cebulowa domowa (masło, ser żółty, cebula)."
+ },
+ {
+  "n": 19,
+  "ids": [
+   "d21",
+   "d22",
+   "d25",
+   "d26",
+   "d28",
+   "d30"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Schab duszony w sosie własnym (schab wieprzowy, ziemniaki, olej), 2. Wątróbka drobiowa z cebulą (wątróbka drobiowa, ziemniaki, masło), 3. Roladki wieprzowe z farszem (schab wieprzowy, boczek wędzony, jajka); dolny rząd od lewej: 4. Pieczona kaczka z pomarańczą (kaczka, ziemniaki, pomarańcza), 5. Faszerowana papryka z kaszą (mięso mielone, kasza gryczana, olej), 6. Ryż z kurczakiem po polsku (ryż długoziarnisty, pierś z kurczaka, olej)."
+ },
+ {
+  "n": 20,
+  "ids": [
+   "s13",
+   "s14",
+   "s15",
+   "s16",
+   "s18",
+   "s20"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Jajka w koszulce na toście (chleb tostowy, jajko, oliwa z oliwek), 2. Tosty francuskie z cynamonem (chleb tostowy, masło, jajka), 3. Kasza manna z owocami (kasza manna, mleko, cukier); dolny rząd od lewej: 4. Budyń ryżowy z cynamonem (ryż okrągły, mleko, cukier), 5. Zapiekanka śniadaniowa z jajkami (ser żółty, jajka, szynka gotowana), 6. Müsli domowe z orzechami (płatki owsiane, orzechy mieszane, olej kokosowy)."
+ },
+ {
+  "n": 21,
+  "ids": [
+   "sa8",
+   "sa12",
+   "m6",
+   "m7",
+   "m8",
+   "m9"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Sałatka z kaszą gryczaną (kasza gryczana, oliwa z oliwek, pestki dyni), 2. Sałatka z buraka i fety (ser feta, orzechy włoskie, oliwa z oliwek), 3. Makaron z brokułem i czosnkiem (makaron spaghetti, oliwa z oliwek, parmezan); dolny rząd od lewej: 4. Farfalle z pieczarkami i śmietaną (makaron farfalle, śmietana 18%, masło), 5. Makaron z krewetkami i czosnkiem (makaron linguine, oliwa z oliwek, krewetki obrane), 6. Tagliatelle w sosie serowym (makaron tagliatelle, ser gorgonzola, śmietana 30%)."
+ },
+ {
+  "n": 22,
+  "ids": [
+   "w8",
+   "w10",
+   "w11",
+   "w12",
+   "w13",
+   "w14"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Curry dyniowe z ryżem (ryż basmati, mleko kokosowe, dynia), 2. Zupa z soczewicy po polsku (soczewica czerwona, oliwa z oliwek, ziemniaki), 3. Tarta warzywna z serem (masło, mąka pszenna, ser żółty); dolny rząd od lewej: 4. Shakshuka wegetariańska (ciecierzyca z puszki, jajka, oliwa z oliwek), 5. Quinoa z warzywami i fetą (komosa ryżowa, ser feta, oliwa z oliwek), 6. Naleśniki z bananami i orzechami (masło orzechowe, mąka pszenna, banany)."
+ },
+ {
+  "n": 23,
+  "ids": [
+   "de7",
+   "de8",
+   "de9",
+   "de13",
+   "p11",
+   "p13"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Lody domowe waniliowe (śmietanka 36%, cukier, żółtka jaj), 2. Ciasto czekoladowe wilgotne (czekolada gorzka, masło, cukier), 3. Muffiny bananowe (mąka pszenna, masło, cukier); dolny rząd od lewej: 4. Ciasteczka owsiane z orzechami (masło, płatki owsiane, orzechy mieszane), 5. Roladki z szynką i serem (ser żółty w plastrach, szynka gotowana w plastrach, kremowy serek), 6. Crostini z pastą z wątróbki (bagietka, masło, wątróbka drobiowa)."
+ },
+ {
+  "n": 24,
+  "ids": [
+   "p14",
+   "db17",
+   "db18",
+   "db19",
+   "db20",
+   "db21"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Kanapki z pastą jajeczną (majonez, jajka, chleb żytni), 2. Kurczak w ziołach z kaszą bulgur (pierś z kurczaka, kasza bulgur, oliwa z oliwek), 3. Makaron razowy z tuńczykiem (makaron razowy, oliwa z oliwek, tuńczyk w wodzie); dolny rząd od lewej: 4. Ryba z piekarnika z cytryną (filet z dorsza, oliwa, brokuły), 5. Miso z łososiem (filet z łososia, ryż, tofu twarde), 6. Pancakes białkowe bananowe (jajka, banan, jogurt grecki)."
+ },
+ {
+  "n": 25,
+  "ids": [
+   "db23",
+   "db24",
+   "db25",
+   "f18",
+   "f19",
+   "f21"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Indyk z warzywami w sosie curry (pierś z indyka, ryż, mleko kokosowe), 2. Pstrąg pieczony z rozmarynem (pstrąg tęczowy, ziemniaki, oliwa z oliwek), 3. Sałatka z grillowanym łososiem (filet z łososia, awokado, oliwa z oliwek); dolny rząd od lewej: 4. Kasza jaglana fit z warzywami (kasza jaglana, oliwa z oliwek, pestki słonecznika), 5. Zupa detox warzywna (brokuły, oliwa z oliwek, bulion), 6. Sałatka z jabłkiem i orzechami (orzechy włoskie, oliwa z oliwek, gorgonzola)."
+ },
+ {
+  "n": 26,
+  "ids": [
+   "f24",
+   "f26",
+   "gr1",
+   "gr2",
+   "gr5",
+   "gr6"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Miseczka açaí z owocami (granola, mrożone borówki, banan), 2. Ryżowe z warzywami po azjatycku (ryż basmati, olej, warzywa mieszane), 3. Grillowany kurczak z ziołami (kurczak, oliwa z oliwek, olej); dolny rząd od lewej: 4. Żeberka BBQ (żeberka wieprzowe, ketchup, brązowy cukier), 5. Grillowany łosoś z cytryną i koperkiem (filet z łososia, ryż, oliwa), 6. Burger wołowy z grilla (mielona wołowina 20%, bułki do burgerów, ser cheddar)."
+ },
+ {
+  "n": 27,
+  "ids": [
+   "gr7",
+   "gr8",
+   "gr9",
+   "gr10",
+   "kr1",
+   "kr5"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Grillowane warzywa z halloumi (ser halloumi, oliwa z oliwek, warzywa mieszane), 2. Szaszłyki wieprzowe z cebulą (karkówka wieprzowa, kapusta, cebula), 3. Skrzydełka z grilla w sosie miodowo-czosnkowym (skrzydełka kurczaka, miód, marchew); dolny rząd od lewej: 4. Grillowana kukurydza z masłem ziołowym (masło, kukurydza, oliwa z oliwek), 5. Bigos myśliwski (kiełbasa myśliwska, resztki mięs pieczonych, boczek wędzony), 6. Żurek śląski z jajkiem i kiełbasą (biała kiełbasa, boczek wędzony, jajka)."
+ },
+ {
+  "n": 28,
+  "ids": [
+   "kr6",
+   "kr7",
+   "kr8",
+   "sw2",
+   "sw3",
+   "sw4"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Oscypek z grilla z żurawiną (oscypek, dżem żurawinowy, zioła), 2. Czernina (zupa z kaczki) (podroby z kaczki, morele suszone, śliwki suszone), 3. Potrawa grzybowa z leśnych grzybów (kasza, śmietana 30%, masło); dolny rząd od lewej: 4. Karp po żydowsku w galarecie (karp, migdały, rodzynki), 5. Śledź w śmietanie z cebulą (filety śledziowe, śmietana kwaśna, majonez), 6. Piernik staropolski (mąka pszenna, masło, miód)."
+ },
+ {
+  "n": 29,
+  "ids": [
+   "sw5",
+   "sw6",
+   "sw9",
+   "sm3",
+   "sm4",
+   "sm7"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Makowiec tradycyjny (mąka pszenna, mak mielony, miód i cukier), 2. Kutia wigilijna (pszenica kutia, orzechy, migdały i rodzynki, mak), 3. Żurek wielkanocny z jajkiem i kiełbasą (biała kiełbasa, jajka, zakwas żytni); dolny rząd od lewej: 4. Łosoś z cytryną i ziołami (filet z łososia, oliwa z oliwek, cytryna), 5. Dorsz z oliwkami i kaparami (filet z dorsza, ryż, oliwa z oliwek), 6. Bakłażan pieczony z fetą (feta, oliwa z oliwek, bakłażan)."
+ },
+ {
+  "n": 30,
+  "ids": [
+   "sm10",
+   "nk3",
+   "nk4",
+   "nk5",
+   "nk6",
+   "nk7"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Sałatka z soczewicą i fetą (soczewica zielona, oliwa z oliwek, orzechy), 2. Omlet ze szpinakiem i pomidorami (jajka, szpinak, pomidorki cherry), 3. Sałatka z tuńczykiem i fasolką (tuńczyk w wodzie, jajka, oliwa); dolny rząd od lewej: 4. Kurczak cytrynowy pieczony (filet z kurczaka, oliwa, cytryna), 5. Sałatka z grillowanym kurczakiem (filet z kurczaka, awokado, oliwa), 6. Pieczone warzywa z fetą (feta, oliwa, papryka)."
+ },
+ {
+  "n": 31,
+  "ids": [
+   "nk8",
+   "nk10",
+   "f27",
+   "pp9",
+   "pp10",
+   "pp12"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Wrap z tuńczykiem i warzywami (tortilla pszenna, tuńczyk w wodzie, awokado), 2. Dorsz pieczony na parze z warzywami (filet z dorsza, brokuły, marchew), 3. Jogurt z granolą i owocami leśnymi (granola, jogurt grecki 2%, owoce leśne mieszane); dolny rząd od lewej: 4. Bitki wołowe w sosie własnym (wołowina, olej, mąka pszenna), 5. Pieczeń rzymska z jajkiem (mięso mielone wieprzowo-wołowe, jajka, bułka pszenna), 6. Kaszanka z cebulą i jabłkiem (kaszanka, olej, cebula)."
+ },
+ {
+  "n": 32,
+  "ids": [
+   "pp14",
+   "pp15",
+   "pp17",
+   "pp20",
+   "pp21",
+   "pp24"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Dorsz w panierce (olej, filet z dorsza, bułka tarta), 2. Kurczak słodko-kwaśny z ryżem (ryż, pierś z kurczaka, olej), 3. Tortilla z kurczakiem gyros (domowy kebab) (tortilla pszenna, pierś z kurczaka, olej); dolny rząd od lewej: 4. Ziemniaki opiekane z czosnkiem i rozmarynem (ziemniaki, oliwa z oliwek, czosnek), 5. Buraczki zasmażane (buraki, śmietana 18%, masło), 6. Zupa koperkowa (śmietana 18%, ziemniaki, masło)."
+ },
+ {
+  "n": 33,
+  "ids": [
+   "pp27",
+   "pp30",
+   "pp33",
+   "pp40",
+   "pp41",
+   "pp42"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Zupa serowa z porem i mięsem mielonym (mięso mielone wieprzowe, serek topiony, ziemniaki), 2. Murzynek (masło, mąka pszenna, cukier), 3. Brownie czekoladowe (masło, czekolada gorzka, cukier); dolny rząd od lewej: 4. Sałatka makaronowa z kurczakiem (makaron świderki, majonez, ser żółty), 5. Śledzie po kaszubsku (śledzie matjasy, olej, cebula), 6. Pasta z wędzonej makreli (makrela wędzona, twaróg półtłusty, majonez)."
+ },
+ {
+  "n": 34,
+  "ids": [
+   "pp43",
+   "kr9",
+   "gr11",
+   "gr12",
+   "gr13",
+   "gr14"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Pancakes (naleśniki amerykańskie) z borówkami (mąka pszenna, masło, syrop klonowy), 2. Prażonki (kociołek) z boczkiem (ziemniaki, kiełbasa, boczek wędzony), 3. Szaszłyki z łososia i cukinii (łosoś świeży, oliwa z oliwek, jogurt naturalny); dolny rząd od lewej: 4. Krewetki z grilla z czosnkiem i limonką (krewetki surowe, bagietka, oliwa z oliwek), 5. Pieczarki faszerowane z grilla (ser feta, ser żółty, pieczarki duże), 6. Grillowany bakłażan z jogurtem czosnkowym (oliwa z oliwek, jogurt grecki, bakłażan)."
+ },
+ {
+  "n": 35,
+  "ids": [
+   "gr15",
+   "nk11",
+   "nk12",
+   "nk14",
+   "nk15",
+   "sm12"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Kiełbaski z grilla z cebulą i musztardą (kiełbasa śląska, bułki, cebula), 2. Cukinia faszerowana indykiem (indyk mielony, cukinia, parmezan), 3. Dorsz w pomidorach z ziołami (filet z dorsza, oliwa z oliwek, pomidory z puszki); dolny rząd od lewej: 4. Leczo z cukinii i indyka (pierś z indyka, papryka, olej), 5. Sałatka z ogórkiem, rzodkiewką i jogurtem (jogurt naturalny, ogórki, rzodkiewki), 6. Kurczak po prowansalsku z oliwkami (udka z kurczaka, oliwki czarne, oliwa z oliwek)."
+ },
+ {
+  "n": 36,
+  "ids": [
+   "m12",
+   "m13",
+   "m14",
+   "sw12",
+   "sw14",
+   "sw15"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Makaron z cukinią i ricottą (makaron fusilli, ricotta, oliwa z oliwek), 2. Makaron z kurkami w śmietanie (makaron tagliatelle, śmietana 18%, masło), 3. Makaron z sosem z pieczonej papryki (makaron, serek śmietankowy, papryka czerwona); dolny rząd od lewej: 4. Schab pieczony ze śliwką (schab bez kości, śliwki suszone, olej), 5. Jajka w sosie chrzanowym (jajka, majonez, jogurt naturalny), 6. Pascha wielkanocna (twaróg tłusty, masło, cukier puder)."
+ },
+ {
+  "n": 37,
+  "ids": [
+   "sa14",
+   "sa15",
+   "sa16",
+   "w15",
+   "w16",
+   "w17"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Sałatka brokułowa z jajkiem (jajka, pestki słonecznika, brokuł), 2. Sałatka meksykańska z fasolą i kukurydzą (fasola czerwona z puszki, kukurydza z puszki, awokado), 3. Sałatka z pieczonym batatem i rukolą (batat, ser kozi, orzechy włoskie); dolny rząd od lewej: 4. Kotlety z soczewicy (soczewica sucha, olej, bułka tarta), 5. Gulasz warzywny z fasolą (fasola czerwona z puszki, ziemniaki, oliwa z oliwek), 6. Zapiekanka z kaszą jaglaną i warzywami (kasza jaglana, ser żółty, jajka)."
+ },
+ {
+  "n": 38,
+  "ids": [
+   "w18",
+   "w19",
+   "p15",
+   "p16",
+   "p17",
+   "p18"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Burgery z buraka i kaszy (bułki do burgerów, kasza gryczana, płatki owsiane), 2. Tofu smażone z warzywami (ryż, tofu naturalne, olej), 3. Paszteciki z pieczarkami z ciasta francuskiego (ciasto francuskie, masło, pieczarki); dolny rząd od lewej: 4. Chipsy z jarmużu (jarmuż, oliwa z oliwek), 5. Koreczki z mozzarellą i pomidorkami (mozzarella mini, oliwa z oliwek, pomidorki koktajlowe), 6. Ogórki faszerowane twarożkiem (twaróg półtłusty, ogórki gruntowe, jogurt naturalny)."
+ },
+ {
+  "n": 39,
+  "ids": [
+   "p19",
+   "z24",
+   "z25",
+   "d36",
+   "d37",
+   "s22"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Roladki z tortilli z łososiem i serkiem (tortille pszenne, serek śmietankowy, łosoś wędzony), 2. Krem z marchewki z imbirem (marchew, mleczko kokosowe, ziemniak), 3. Zupa porowa z ziemniakami (ziemniaki, śmietana 18%, masło); dolny rząd od lewej: 4. Ryba w sosie koperkowym (filet z mintaja, śmietana 18%, masło), 5. Gulasz wołowy z kaszą gryczaną (wołowina gulaszowa, kasza gryczana, olej), 6. Placuszki jogurtowe z jabłkiem (mąka pszenna, jogurt naturalny, jabłka)."
+ },
+ {
+  "n": 40,
+  "ids": [
+   "s23",
+   "s24",
+   "s25",
+   "de15",
+   "de16",
+   "de17"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Owsianka pieczona z jabłkiem i cynamonem (płatki owsiane, mleko 2%, orzechy włoskie), 2. Tost z hummusem i jajkiem (chleb na zakwasie, hummus, jajka), 3. Omlet biszkoptowy z dżemem (jajka, dżem, masło); dolny rząd od lewej: 4. Kruche ciasteczka maślane (masło, mąka pszenna, cukier puder), 5. Placek z rabarbarem i kruszonką (masło, mąka pszenna, cukier), 6. Mus czekoladowy (czekolada gorzka 70%, śmietanka 30%, jajka)."
+ },
+ {
+  "n": 41,
+  "ids": [
+   "de18",
+   "db26",
+   "db27",
+   "db28",
+   "f28",
+   "f29"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Pudding jaglany z kakao (kasza jaglana, mleko 2%, orzechy laskowe), 2. Kurczak tandoori z jogurtem (pierś z kurczaka, jogurt grecki, czosnek), 3. Placuszki proteinowe z twarogu (twaróg chudy, płatki owsiane, jajka); dolny rząd od lewej: 4. Sernik białkowy z piekarnika (twaróg półtłusty, jajka, skyr naturalny), 5. Sałatka z kurczakiem i truskawkami (pierś z kurczaka, ser feta, migdały w płatkach), 6. Krem z selera z jabłkiem (seler korzeniowy, migdały w płatkach, oliwa z oliwek)."
+ },
+ {
+  "n": 42,
+  "ids": [
+   "f30",
+   "f31",
+   "f32",
+   "f33",
+   "f34",
+   "f35"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Pieczony batat z twarożkiem (batat, twaróg chudy, pestki słonecznika), 2. Jajka po turecku z jogurtem czosnkowym (jajka, chleb razowy, jogurt grecki 0%), 3. Placuszki owsiano-bananowe bez cukru (płatki owsiane, banany dojrzałe, jajka); dolny rząd od lewej: 4. Muffiny jajeczne z warzywami (jajka, feta light, mleko 2%), 5. Kurczak z warzywami z woka (ryż basmati, pierś z kurczaka, brokuł), 6. Łosoś z piekarnika z batatem i fasolką (łosoś świeży, batat, fasolka szparagowa)."
+ },
+ {
+  "n": 43,
+  "ids": [
+   "f36",
+   "f38",
+   "f39",
+   "f40",
+   "f41",
+   "f43"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Spaghetti z cukinii z sosem bolognese z indyka (indyk mielony, passata pomidorowa, cukinia), 2. Pieczony kalafior z ciecierzycą i tahini (ciecierzyca z puszki, tahini, kalafior), 3. Kasza bulgur z warzywami i fetą (bulgur, feta light, oliwa z oliwek); dolny rząd od lewej: 4. Makaron z soczewicy z pesto i pomidorkami (makaron z soczewicy, pesto bazyliowe, parmezan), 5. Zupa krem z pieczonej papryki (papryka czerwona, pestki dyni, oliwa z oliwek), 6. Kulki mocy z daktyli i kakao (daktyle suszone, migdały, płatki owsiane)."
+ },
+ {
+  "n": 44,
+  "ids": [
+   "f44",
+   "nk16",
+   "nk17",
+   "nk18",
+   "nk19",
+   "nk20"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Pudding proteinowy ze skyru z kakao (skyr naturalny, maliny, chia), 2. Dorsz z puree z kalafiora (filet z dorsza, kalafior, masło), 3. Pulpety z indyka w sosie pomidorowym (indyk mielony, passata pomidorowa, oliwa z oliwek); dolny rząd od lewej: 4. Gołąbki z indykiem i kaszą (lekkie) (indyk mielony, kasza gryczana, kapusta biała), 5. Zupa krem z kalafiora bez śmietany (kalafior, ziemniak, migdały w płatkach), 6. Zupa z kurczakiem i imbirem po azjatycku (pierś z kurczaka, bulion drobiowy, kapusta pekińska)."
+ },
+ {
+  "n": 45,
+  "ids": [
+   "nk21",
+   "nk22",
+   "nk23",
+   "nk25",
+   "db29",
+   "db30"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Sałatka z indykiem i awokado (pierś z indyka, awokado, jogurt naturalny), 2. Hummus z buraka z warzywami do maczania (ciecierzyca z puszki, tahini, burak), 3. Frytki z selera pieczone (seler korzeniowy, oliwa z oliwek, jogurt naturalny); dolny rząd od lewej: 4. Sorbet z mrożonych owoców (owoce mrożone, miód, cytryna), 5. Owsianka proteinowa z masłem orzechowym (płatki owsiane, mleko 2%, odżywka białkowa), 6. Kanapki z pastą z tuńczyka i jajka (chleb razowy, jajka, tuńczyk w wodzie)."
+ },
+ {
+  "n": 46,
+  "ids": [
+   "db31",
+   "db32",
+   "db33",
+   "db34",
+   "db35",
+   "db36"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Burger z indyka w liściach sałaty (indyk mielony, mozzarella light, olej), 2. Kurczak w sosie paprykowym na jogurcie (pierś z kurczaka, kasza jaglana, jogurt grecki 0%), 3. Indyk z kaszą jaglaną i brokułem (pierś z indyka, kasza jaglana, brokuł); dolny rząd od lewej: 4. Zapiekanka z kurczaka i brokułów (pierś z kurczaka, jajka, brokuł), 5. Pasta z twarogu i wędzonego łososia (twaróg chudy, łosoś wędzony, jogurt naturalny), 6. Omlet z serkiem wiejskim i szpinakiem (jajka, serek wiejski, białka jaj)."
+ },
+ {
+  "n": 47,
+  "ids": [
+   "db37",
+   "db38",
+   "db39",
+   "db40",
+   "db41"
+  ],
+  "prompt": "Kolaż 3 kolumny × 2 rzędy: sześć osobnych, autentycznych zdjęć domowych potraw, równe pola oddzielone cienką białą linią, bez żadnych napisów ani tekstu. Każde pole: naturalne zdjęcie jak zrobione telefonem w polskiej domowej kuchni, cała potrawa w kadrze, zwykły talerz, miska lub naczynie, drewniany stół albo lniany obrus, miękkie światło dzienne, realistyczne porcje, lekkie niedoskonałości. Górny rząd od lewej: 1. Polędwica wołowa z warzywami z patelni (polędwica wołowa, olej, cukinia), 2. Pstrąg pieczony z kaszą gryczaną i surówką (pstrąg, kasza gryczana, marchew), 3. Krewetki z cukinią i makaronem razowym (makaron razowy, krewetki surowe, oliwa z oliwek); dolny rząd od lewej: 4. Serek wiejski z warzywami i pestkami (serek wiejski, pestki dyni, ogórek), 5. Tofu marynowane z ryżem i edamame (tofu naturalne, ryż brązowy, groszek / edamame), 6. talerz domowych pierogów z cebulką."
+ }
+]

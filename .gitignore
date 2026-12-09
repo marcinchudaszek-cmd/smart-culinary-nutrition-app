@@ -47,3 +47,7 @@ android/app/src/main/assets/public/
 keystore.properties
 key.properties
 .env
+
+# zbiorcze siatki z Dreaminy (duże PNG) — zdjęcia przepisów są w scripts/zdjecia/ai
+scripts/zdjecia/siatki/dreamina-*.png
+scripts/zdjecia/siatki/*.out

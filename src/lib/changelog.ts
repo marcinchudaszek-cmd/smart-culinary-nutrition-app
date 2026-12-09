@@ -8,6 +8,13 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '3.21.0',
+    date: 'grudzień 2026',
+    items: [
+      'Każdy z 476 przepisów ma teraz własne zdjęcie potrawy — także wszystkie potrawy wigilijne i świąteczne',
+    ],
+  },
+  {
     version: '3.20.1',
     date: 'grudzień 2026',
     items: [
