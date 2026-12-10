@@ -8,6 +8,15 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '3.22.0',
+    date: 'grudzień 2026',
+    items: [
+      'Wybierz, na ile porcji gotujesz — np. zupę na 2 zamiast 8; ilości składników przeliczą się i zaokrąglą (250 g, ½ szt)',
+      'Przeliczone ilości widać też w trybie gotowania',
+      'Dziennik: wybierz, ile porcji zjadłeś (½, 1, 1½, 2)',
+    ],
+  },
+  {
     version: '3.21.0',
     date: 'grudzień 2026',
     items: [

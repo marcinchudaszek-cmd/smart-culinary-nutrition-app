@@ -11,6 +11,7 @@ import { todayISO } from '../lib/date';
 import { onImgError, RECIPE_FALLBACK } from '../lib/images';
 import { useCookingTimer, useTimerLeft, fmtTimer } from '../lib/cookingTimer';
 import { creditFor } from '../data/photoCredits';
+import { scaleAmount } from '../lib/scaleAmount';
 
 // ─── Meal diary ──────────────────────────────────────────────────────────────
 type MealType = 'breakfast' | 'lunch' | 'dinner' | 'snack';
@@ -49,17 +50,6 @@ function estimateMacros(calories: number, category: string) {
   };
 }
 
-// ─── Portion scaler ──────────────────────────────────────────────────────────
-function scaleAmount(amount: string, multiplier: number): string {
-  if (multiplier === 1) return amount;
-  return amount.replace(/(\d+(?:[.,]\d+)?)/g, (match) => {
-    const num = parseFloat(match.replace(',', '.'));
-    const scaled = num * multiplier;
-    if (scaled % 1 === 0) return String(scaled);
-    return parseFloat(scaled.toFixed(1)).toString().replace('.', ',');
-  });
-}
-
 const TIMER_PRESETS = [5, 10, 15, 20, 30];
 
 // ─── Main component ───────────────────────────────────────────────────────────
@@ -76,7 +66,9 @@ export default function RecipeDetailView() {
 
   const [showFull, setShowFull]           = useState(false);
   const [mealPickerOpen, setMealPickerOpen] = useState(false);
+  // Zjedzone porcje (do dziennika) — osobno od liczby porcji, na którą przeliczamy przepis.
   const [multiplier, setMultiplier]       = useState(1);
+  const [cookServings, setCookServings]   = useState<number | null>(null);
   const [cookingOpen, setCookingOpen]     = useState(false);
 
   // Minutnik — wspólny dla całej aplikacji (lib/cookingTimer): liczy od godziny końca,
@@ -99,13 +91,19 @@ export default function RecipeDetailView() {
     if (!selectedRecipe) setActiveView('home');
   }, [selectedRecipe, setActiveView]);
 
+  // Inny przepis → wracamy do jego oryginalnej liczby porcji.
+  useEffect(() => { setCookServings(null); setMultiplier(1); }, [selectedRecipe?.id]);
+
   if (!selectedRecipe) return null;
 
   const photoCredit = creditFor(selectedRecipe.thumbnail);
   const isSaved    = myRecipes.some((r) => r.id === selectedRecipe.id);
   const isFavorite = favoriteIds.includes(selectedRecipe.id);
   const basePerServing = Math.round(selectedRecipe.totalCalories / selectedRecipe.servings);
-  const perServing = Math.round(basePerServing * multiplier);
+  const baseServings = selectedRecipe.servings || 1;
+  const servingsN = cookServings ?? baseServings;
+  const factor = servingsN / baseServings; // przeliczenie składników na wybraną liczbę porcji
+  const perServing = Math.round(basePerServing * multiplier); // kcal zjedzonych porcji (dziennik)
   const timerPct   = timerTotal > 0 ? ((timerTotal - timerLeft) / timerTotal) * 100 : 0;
 
   // Makro na wybraną liczbę porcji: dokładne, gdy przepis ma je policzone ze
@@ -113,22 +111,21 @@ export default function RecipeDetailView() {
   const exactMacros = !!selectedRecipe.macros;
   const portionMacros = selectedRecipe.macros
     ? {
-        protein: Math.round(selectedRecipe.macros.protein / selectedRecipe.servings * multiplier * 10) / 10,
-        carbs:   Math.round(selectedRecipe.macros.carbs   / selectedRecipe.servings * multiplier * 10) / 10,
-        fat:     Math.round(selectedRecipe.macros.fat     / selectedRecipe.servings * multiplier * 10) / 10,
+        protein: Math.round(selectedRecipe.macros.protein / selectedRecipe.servings * 10) / 10,
+        carbs:   Math.round(selectedRecipe.macros.carbs   / selectedRecipe.servings * 10) / 10,
+        fat:     Math.round(selectedRecipe.macros.fat     / selectedRecipe.servings * 10) / 10,
       }
-    // perServing jest już przemnożone przez liczbę porcji — bez ponownego mnożenia.
-    : estimateMacros(perServing, selectedRecipe.category);
+    : estimateMacros(basePerServing, selectedRecipe.category);
 
   const addToDiary = (mealType: MealType) => {
     const macros = portionMacros;
     addFoodEntry({
       id: `entry-${Date.now()}`,
-      name: selectedRecipe.name + (multiplier > 1 ? ` (×${multiplier})` : ''),
+      name: selectedRecipe.name + (multiplier !== 1 ? ` (×${String(multiplier).replace('.', ',')})` : ''),
       calories: perServing,
-      protein: macros.protein,
-      carbs:   macros.carbs,
-      fat:     macros.fat,
+      protein: Math.round(macros.protein * multiplier * 10) / 10,
+      carbs:   Math.round(macros.carbs   * multiplier * 10) / 10,
+      fat:     Math.round(macros.fat     * multiplier * 10) / 10,
       amount:  multiplier,
       unit:    'porcja',
       date:    todayISO(),
@@ -255,19 +252,19 @@ export default function RecipeDetailView() {
         <div className="bg-white rounded-2xl p-4 shadow-sm flex justify-around mb-4">
           <div className="text-center">
             <Flame size={16} className="text-orange-500 mx-auto mb-1" />
-            <p className="text-lg font-bold text-gray-800">{selectedRecipe.totalCalories}</p>
+            <p className="text-lg font-bold text-gray-800">{Math.round(selectedRecipe.totalCalories * factor)}</p>
             <p className="text-xs text-gray-400">kcal total</p>
           </div>
           <div className="w-px bg-gray-100" />
           <div className="text-center">
             <Users size={16} className="text-blue-500 mx-auto mb-1" />
-            <p className="text-lg font-bold text-gray-800">{selectedRecipe.servings}</p>
+            <p className="text-lg font-bold text-gray-800">{servingsN}</p>
             <p className="text-xs text-gray-400">porcje</p>
           </div>
           <div className="w-px bg-gray-100" />
           <div className="text-center">
             <Clock size={16} className="text-green-500 mx-auto mb-1" />
-            <p className="text-lg font-bold text-gray-800">{perServing}</p>
+            <p className="text-lg font-bold text-gray-800">{basePerServing}</p>
             <p className="text-xs text-gray-400">kcal/porcja</p>
           </div>
         </div>
@@ -276,7 +273,7 @@ export default function RecipeDetailView() {
         <div className="bg-white rounded-2xl px-4 py-3 shadow-sm mb-4">
           <div className="flex items-center justify-between mb-2">
             <span className="text-sm font-semibold text-gray-700">
-              Makro {multiplier > 1 ? `(×${multiplier})` : 'na porcję'}
+              Makro na porcję
             </span>
             <span className={`text-[11px] px-2 py-0.5 rounded-full ${exactMacros ? 'bg-green-50 text-green-700' : 'bg-gray-100 text-gray-500'}`}>
               {exactMacros ? 'liczone ze składników' : 'szacunkowo'}
@@ -296,46 +293,53 @@ export default function RecipeDetailView() {
           </div>
         </div>
 
-        {/* ── Portion multiplier ── */}
+        {/* ── Liczba porcji: przelicza składniki, kalorie całości i tryb gotowania ── */}
         <div className="bg-white rounded-2xl p-4 shadow-sm mb-4">
-          <div className="flex items-center justify-between">
+          <div className="flex items-center justify-between gap-2">
             <span className="text-sm font-semibold text-gray-700 flex items-center gap-2">
-              <Users size={16} className="text-orange-400" /> Porcje
+              <Users size={16} className="text-orange-400" /> Gotuję na
             </span>
             <div className="flex items-center gap-3">
               <button
-                onClick={() => setMultiplier((m) => Math.max(1, m - 1))}
-                disabled={multiplier === 1}
+                onClick={() => setCookServings(Math.max(1, servingsN - 1))}
+                disabled={servingsN <= 1}
+                aria-label="Mniej porcji"
                 className="w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center disabled:opacity-30 active:scale-90 transition-all"
               >
                 <Minus size={16} className="text-gray-700" />
               </button>
-              <div className="text-center min-w-[52px]">
-                <p className="text-xl font-bold text-orange-500">×{multiplier}</p>
-                <p className="text-[10px] text-gray-400">{perServing} kcal</p>
+              <div className="text-center min-w-[64px]">
+                <p className="text-xl font-bold text-orange-500">{servingsN}</p>
+                <p className="text-[10px] text-gray-400">{servingsN === 1 ? 'porcja' : servingsN < 5 ? 'porcje' : 'porcji'}</p>
               </div>
               <button
-                onClick={() => setMultiplier((m) => Math.min(10, m + 1))}
-                disabled={multiplier === 10}
+                onClick={() => setCookServings(Math.min(40, servingsN + 1))}
+                disabled={servingsN >= 40}
+                aria-label="Więcej porcji"
                 className="w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center disabled:opacity-30 active:scale-90 transition-all"
               >
                 <Plus size={16} className="text-gray-700" />
               </button>
             </div>
-            <div className="flex gap-1.5">
-              {[1, 2, 4].map((m) => (
-                <button
-                  key={m}
-                  onClick={() => setMultiplier(m)}
-                  className={`w-8 h-8 rounded-full text-xs font-bold transition-all active:scale-90 ${
-                    multiplier === m ? 'bg-orange-500 text-white' : 'bg-gray-100 text-gray-600'
-                  }`}
-                >
-                  {m}×
-                </button>
-              ))}
-            </div>
           </div>
+          <div className="flex gap-1.5 mt-3 flex-wrap">
+            {[...new Set([1, 2, 4, 6, 8, baseServings])].sort((x, y) => x - y).map((n) => (
+              <button
+                key={n}
+                onClick={() => setCookServings(n)}
+                className={`min-w-9 h-8 px-2.5 rounded-full text-xs font-bold transition-all active:scale-90 ${
+                  servingsN === n ? 'bg-orange-500 text-white' : 'bg-gray-100 text-gray-600'
+                }`}
+              >
+                {n}{n === baseServings ? ' ★' : ''}
+              </button>
+            ))}
+          </div>
+          <p className="text-[11px] text-gray-400 mt-2">
+            {servingsN === baseServings
+              ? `Przepis oryginalnie na ${baseServings} ${baseServings === 1 ? 'porcję' : baseServings < 5 ? 'porcje' : 'porcji'} — wybierz inną liczbę, a ilości składników się przeliczą.`
+              : <>Ilości przeliczone z {baseServings} na {servingsN} {servingsN === 1 ? 'porcję' : servingsN < 5 ? 'porcje' : 'porcji'} i zaokrąglone. <button onClick={() => setCookServings(null)} className="text-orange-500 font-semibold">Przywróć {baseServings}</button></>}
+          </p>
         </div>
 
         {/* Save + Diary buttons */}
@@ -355,11 +359,23 @@ export default function RecipeDetailView() {
             onClick={() => setMealPickerOpen(true)}
             className="w-full py-3.5 rounded-2xl font-semibold flex items-center justify-center gap-2 transition-all active:scale-95 mb-4 bg-green-500 text-white shadow-lg shadow-green-200"
           >
-            <PlusCircle size={18} /> Dodaj do dziennika ({perServing} kcal{multiplier > 1 ? ` · ×${multiplier}` : ''})
+            <PlusCircle size={18} /> Dodaj do dziennika ({basePerServing} kcal/porcja)
           </button>
         ) : (
           <div className="bg-green-50 border border-green-200 rounded-2xl p-4 mb-4">
-            <p className="text-sm font-semibold text-green-700 mb-3 text-center">Wybierz posiłek</p>
+            <div className="flex items-center justify-center gap-2 mb-3">
+              <span className="text-sm text-green-700">Zjedzone porcje:</span>
+              {[0.5, 1, 1.5, 2].map((m) => (
+                <button
+                  key={m}
+                  onClick={() => setMultiplier(m)}
+                  className={`h-7 px-2.5 rounded-full text-xs font-bold ${multiplier === m ? 'bg-green-600 text-white' : 'bg-white border border-green-200 text-green-700'}`}
+                >
+                  {m === 0.5 ? '½' : m === 1.5 ? '1½' : m}
+                </button>
+              ))}
+            </div>
+            <p className="text-xs text-green-700/80 mb-3 text-center">{perServing} kcal · wybierz posiłek</p>
             <div className="grid grid-cols-2 gap-2">
               {(Object.entries(MEAL_LABELS) as [MealType, string][]).map(([type, label]) => (
                 <button
@@ -381,9 +397,9 @@ export default function RecipeDetailView() {
         <div className="bg-white rounded-2xl p-4 shadow-sm mb-4">
           <div className="flex items-center justify-between mb-3">
             <h2 className="font-bold text-gray-800 text-base flex items-center gap-2">🥦 Składniki</h2>
-            {multiplier > 1 && (
+            {servingsN !== baseServings && (
               <span className="text-xs bg-orange-100 text-orange-600 px-2 py-0.5 rounded-full font-semibold">
-                ×{multiplier} porcji
+                na {servingsN} {servingsN === 1 ? 'porcję' : servingsN < 5 ? 'porcje' : 'porcji'}
               </span>
             )}
           </div>
@@ -409,9 +425,9 @@ export default function RecipeDetailView() {
                     <span className="text-gray-700 text-sm font-medium">{ing.name}</span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <span className="text-gray-500 text-sm">{scaleAmount(ing.amount, multiplier)}</span>
+                    <span className="text-gray-500 text-sm">{scaleAmount(ing.amount, factor)}</span>
                     <span className="text-orange-500 text-xs font-semibold bg-orange-50 px-2 py-0.5 rounded-full">
-                      ~{Math.round(ing.calories * multiplier)} kcal
+                      ~{Math.round(ing.calories * factor)} kcal
                     </span>
                   </div>
                 </div>
@@ -575,7 +591,7 @@ export default function RecipeDetailView() {
           name={selectedRecipe.name}
           instructions={instructions}
           ingredients={selectedRecipe.ingredients}
-          scaleAmount={(a) => scaleAmount(a, multiplier)}
+          scaleAmount={(a) => scaleAmount(a, factor)}
           onClose={() => setCookingOpen(false)}
         />
       )}
